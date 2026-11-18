@@ -45,6 +45,14 @@ Le *trimming* peut être vu comme un sous-ensemble du *pruning*. En effet, comme
 Néanmoins la spécificité de cette méthode est que nous nous **focalisons uniquement sur les parties de l'architecture en lien avec le vocabulaire**, là où dans le cadre du *pruning* nous modifions généralement plutôt les poids/couches du reste de l'architecture (i.e. le *backbone*).  
 Ainsi, **pour le *trimming*, nous supprimons des *tokens* dans le vocabulaire original du modèle** (et par conséquent devons par la même occasion actualiser le *tokenizer*) **mais modifions également la couche d'*embedding* finale gérant la distribution de probabilité du vocabulaire du modèle** (de même pour la couche d'entrée si les *embeddings* sont partagés).
 
+<div class="notice--info" style="line-height:1.25;">
+  <p style="font-size:0.9rem;"><strong>📝 Note</strong></p>
+  <p style="font-size:0.9rem;">
+    La terminologie n'est pas encore fixée dans la littérature. Le terme <em>vocabulary trimming</em> a été popularisé par <a href="https://arxiv.org/abs/2305.15020">USHIO, ZHOU et CAMACHO-COLLADOS</a> (2023), mais la même opération est aussi désignée sous les noms de <em>vocabulary pruning</em> (<a href="https://arxiv.org/abs/2203.15996">YANG, CUI et CHEN, 2022</a> ; <a href="https://dl.acm.org/doi/10.1145/3539618.3591644">NAIR et al., 2023</a> ; <a href="https://www.isca-archive.org/interspeech_2025/do25_interspeech.html">DO, NGUYEN et NGUYEN, 2025</a>), <em>vocabulary reduction</em> (<a href="https://aclanthology.org/2025.coling-industry.64/">NOZAKI et al., 2025</a>), <em>embedding pruning</em> (<a href="https://aclanthology.org/2025.bsnlp-1.7/">PETRIK et NGUYEN, 2025</a>) ou encore <em>token pruning</em> (<a href="https://arxiv.org/abs/2604.16235">KIM et KIM, 2026</a>), un terme qui désigne habituellement une autre famille de méthodes.<br>
+    À l'inverse, le <em>token pruning</em> de <a href="https://arxiv.org/abs/2507.04636">WANG et al.</a> (2025) réduit bien le vocabulaire, mais sélectionne les <em>tokens</em> via un score d'importance calculé sur la couche d'<em>embedding</em> plutôt que via un minage de <em>tokens</em> sur un corpus, ce qui le rapproche davantage du <em>pruning</em> que du <em>trimming</em> tel que défini ici.
+  </p>
+</div>
+
 <br>
 
 **À quoi sert le *trimming* ?**  
@@ -298,6 +306,8 @@ Prenons un exemple théorique. Si nous ramenons la taille de vocabulaire de **50
 Le nombre de paramètres total passe alors de **124 439 808** à **111 008 256**. C'est une réduction de **10,79 %**.  
 Nous verrons dans la section suivante que pour certains modèles, cette réduction peut être beaucoup plus importante.
 
+Comme le notent [KWEK et YIN](https://arxiv.org/abs/2509.06836) (2025), les couches d'*embedding* dominent le nombre de paramètres des petits modèles alors que ce sont les couches FFN qui dominent dans les grands : le *trimming* est donc particulièrement intéressant pour les petits modèles. [S. KIM](https://blog.squeezebits.com/vocabulary-trimming-methods) (2025) souligne en outre que cette part augmente encore une fois le modèle quantifié avec des méthodes comme GPTQ ou AWQ, qui ne quantifient que le *backbone* et laissent les couches d'*embedding* intactes.
+
 <br>
 
 Une question que nous pouvons alors nous poser est : *quel est l'impact de cette réduction de paramètres sur les performances du modèle ?*    
@@ -311,10 +321,13 @@ Plusieurs auteurs se sont intéressés au problème ces dernières années, et p
 - `smaller-transformers` de Geotrend permettant de trimmer un mBERT, la version multilingue du [BERT](https://arxiv.org/abs/1810.04805) de DEVLIN et al. (2018). Une publication est disponible [ici](https://arxiv.org/abs/2010.05609) par ABDAOUI et al. (2021), de même qu'un répertoire [GitHub](https://github.com/Geotrend-research/smaller-transformers) et certains modèles bilingues/*n*-lingues sur leur [compte Hugging Face](https://huggingface.co/Geotrend). Mais leur approche se limite à ce modèle et les vocabulaires sont de tailles différentes en fonction de la langue considérée et jamais un multiple de 64.
 - David DALE dans un [article Medium](https://towardsdatascience.com/how-to-adapt-a-multilingual-t5-model-for-a-single-language-b9f94f3d9c90/) (2021) montre comment trimmer un mT5 pour ne garder que l’anglais et le russe. Une approche manuelle pour un contrôle total, mais encore une fois, cela se limite à un modèle particulier.
 - Aditya SRIVASTAVA a développé la librairie [`hf-trim`](https://github.com/IamAdiSri/hf-trim) (2022) où il annonce prendre en compte le mT5 et mBART mais il y a plusieurs limitations en pratique. La plus grande est qu'il n'est pas possible de contrôler la taille finale du vocabulaire souhaitée. Il devrait être possible de résoudre cela en modifiant le code source.  
+- [`TextPruner`](https://github.com/airaria/TextPruner) (2022) de [YANG, CUI et CHEN](https://arxiv.org/abs/2203.15996), une boîte à outils de *pruning* qui, en plus du *pruning* structuré, propose un module de *vocabulary pruning* directement inspiré d'ABDAOUI et al. Le papier ne porte que sur XLM-RoBERTa (le répertoire liste aussi quelques autres encodeurs et encodeurs-décodeurs, dont le mT5), la partie vocabulaire n'est pas documentée et la librairie n'est plus maintenue.
 - [`lm-vocab-trimmer`](https://github.com/asahi417/lm-vocab-trimmer) (2023) par [USHIO, ZHOU et CAMACHO-COLLADOS](https://arxiv.org/abs/2305.15020) gère le mT5, mBART et XLM-RoBERTa. Cette librairie est probablement la plus aboutie sur le sujet mais a quelques faiblesses, comme le fait que l’argument `target_vocab_size` ne donne pas le résultat attendu (si vous voulez un multiple de 64). Il n’est pas possible de réduire à *n* langues (un modèle bilingue, par exemple). Finalement tous les modèles gérés reposent sur un *tokenizer* [sentencepiece](https://arxiv.org/abs/1808.06226) de KUDO et RICHARDSON (2018).
 - Antoine LOUIS via ce [Space](https://huggingface.co/spaces/antoinelouis/mtem-pruner) (2024), propose de *trimmer* des modèles d’*embeddings* déjà finetunés (en utilisant un tokenizer *sentencepiece*) comme le mE5, le BGE ou le GTE. Il n’est pas possible de sélectionner le nombre souhaité de *tokens* dans le vocabulaire final, et il ne prend en charge que 6 langues. 
 
 L'ensemble de ces outils se focalisent uniquement sur des modèles basés sur un tokenizer *sentencepiece*, des encodeurs ou encodeurs-décodeurs, et permettent très difficilement ou sinon pas du tout de gérer la taille du vocabulaire souhaitée.  
+
+Au-delà de ces outils, le *trimming* a été utilisé dans de nombreux travaux, souvent comme une étape d'un pipeline de compression plus large et avec peu de détails d'implémentation : traduction automatique ([LIU et NIEHUES, 2021](https://aclanthology.org/2021.wmt-1.51/)), TAL juridique ([MAROUDAS et al., 2022](https://aclanthology.org/2022.nllp-1.8/)), recherche d'information interlingue ([NAIR et al., 2023](https://dl.acm.org/doi/10.1145/3539618.3591644)), détection d'intention ([ZHANG, LAM et WU, 2024](https://arxiv.org/abs/2407.09943)), compression de LLM ([QIAO et al., 2024](https://arxiv.org/abs/2405.05957) ; [KWEK et YIN, 2025](https://arxiv.org/abs/2509.06836)), modèles de code ([YANG et al., 2024](https://arxiv.org/abs/2412.15921)), langues peu dotées ([GURGUROV et al., 2025](https://arxiv.org/abs/2505.16956)) ou encore parole ([DO, NGUYEN et NGUYEN, 2025](https://www.isca-archive.org/interspeech_2025/do25_interspeech.html)). Nous renvoyons à ces travaux aux endroits pertinents tout au long de cet article, et un panorama est disponible dans la section **En savoir plus 📚** à la fin.  
 Ainsi, dans le cadre de cette introduction au *trimming*, nous avons voulu traiter des modèles basés sur d'autres tokenizers (notamment le [BPE](https://arxiv.org/abs/1508.07909) de SENNRICH, HADDOW et BIRCH (2015), sur d'autres architectures, sur d'autres modalités, et être capable de choisir la taille du nouveau vocabulaire.  
 Dans ce qui suit, nous testons l'ensemble des modèles sur une diversité de langue afin d'évaluer la robustesse de la méthode par des évaluateurs indépendants et dont la langue n'utilise pas forcément l'alphabet latin (coréen, tamoul, arabe entre autres).
 
@@ -955,7 +968,7 @@ Dans le tableau ci-dessus, et pour l'ensemble de l'article, nous donnons des chi
 
 <br>
 
-Nous pouvons constater que globalement le *trimming* permet de maintenir les performances du modèle original tout en ayant des modèles plus petits. Dans 5 cas sur 8, nous avons même un modèle de 32 768 *tokens* qui est légèrement meilleur que le modèle original. Notre hypothèse est que la suppression de *tokens* parasites bénéficie au modèle.    
+Nous pouvons constater que globalement le *trimming* permet de maintenir les performances du modèle original tout en ayant des modèles plus petits. Dans 5 cas sur 8, nous avons même un modèle de 32 768 *tokens* qui est légèrement meilleur que le modèle original. Notre hypothèse est que la suppression de *tokens* parasites bénéficie au modèle. Cette hypothèse est également avancée par [GURGUROV et al.](https://arxiv.org/abs/2505.16956) (2025), qui observent de légers gains après *trimming* pour certaines langues peu dotées.    
 Notons un problème néanmoins, la détérioration des performances de l'embeddinggemma. Nous pensions initialement avoir fait une erreur dans notre code, mais avons exclu cette possibilité lorsque nous nous sommes intéressés au gemma-3 (voir les parties sur les décodeurs et les VLM) qui utilise le même *tokenizer* et où nous n'observons pas de baisse de performances (il s'agit même probablement d'un des modèles les plus robustes au *trimming*).
 L'explication que nous avançons, et nous avons donc laissé ce modèle pour illustrer ce phénomène, est que le *trimming* ne fonctionne que si la couche d'*embedding* est la dernière couche du réseau (ou également la première en cas d'*embeddings* partagés). Là où cette couche d'*embedding* est bien la dernière (hors *pooling*) pour tous les autres modèles présentés, pour l'embeddinggemma, il y a [deux couches *denses* supplémentaires](https://huggingface.co/google/embeddinggemma-300m/tree/main). 
   
@@ -1361,6 +1374,8 @@ Comme pour l'anglais, nous pouvons constater que le *trimming* matche voire perm
 
 Un résultat encore plus intéressant est que si l'on conserve davantage de *tokens* (50 002 par les auteurs du MTEB-NL, mais nous pouvons penser que 50 048 serait un nombre plus pertinent vis-à-vis du matériel), le gain monte entre 0,4 et 0,6 point pour les mE5. Sans aucun réentraînement.  
 Si en plus, nous finetunons le modèle trimmé, nous pouvons constater que le gain monte alors de 2,5 à 3,1 points par rapport au modèle original.  
+
+La même recette a depuis été appliquée au slovaque par [ŠUPPA et al.](https://arxiv.org/abs/2606.13647) (2026) avec SkMTEB : leurs modèles e5-sk (60 000 *tokens*) trimmés puis finetunés dépassent légèrement le mE5 original, ainsi qu'un BERT slovaque monolingue finetuné sur les mêmes données. Pour les modèles de recherche parcimonieux (*sparse retrieval*), [NAIR et al.](https://dl.acm.org/doi/10.1145/3539618.3591644) (2023) s'appuient également sur un mBERT trimmé dans BLADE pour construire des modèles bilingues dont l'entraînement est environ 30 % plus rapide.
 
 <div class="notice--info" style="line-height:1.25;">
   <p style="font-size:0.9rem;"><strong>📝 Note</strong></p>
@@ -1809,6 +1824,8 @@ Nous pouvons observer des résultats similaires entre les deux corpus, quel que 
 Pour notre part, et ceci pour l'ensemble des résultats présentés dans cet article ainsi que pour les 5526 modèles générés, nous avons utilisé Fineweb 2.  
 Ce choix s'est imposé uniquement d'un point de vue pratique. En effet, Fineweb 2 est disponible directement sur le Hub d'Hugging Face regroupant toutes les langues et fichiers en un unique endroit requêtable de manière automatisée. Là où pour le Leipzig Corpora, il est nécessaire de télécharger les corpus manuellement.  
 
+Notons que si la source du corpus importe peu, le minage en lui-même compte : [BOGOYCHEV et al.](https://aclanthology.org/2024.insights-1.17/) (2024) constatent que construire le vocabulaire à partir d'un corpus donne de bien meilleurs résultats que de sélectionner les *tokens* selon les plages Unicode des systèmes d'écriture, et [MAROUDAS et al.](https://aclanthology.org/2022.nllp-1.8/) (2022) observent que conserver les *tokens* fréquents dans les données d'entraînement surpasse nettement une suppression aléatoire de *tokens*. Le filtrage Unicode peut néanmoins venir en complément du minage, comme chez [S. KIM](https://blog.squeezebits.com/vocabulary-trimming-methods) (2025).
+
 <br>
 
 • Impact du nombre de textes lors du minage :
@@ -1936,7 +1953,7 @@ Le nombre choisi a cependant un impact sur le temps d'exécution du minage. En e
 <div class="notice--info" style="line-height:1.25;">
   <p style="font-size:0.9rem;"><strong>📝 Note</strong></p>
   <p style="font-size:0.9rem;">
-Nous nous focalisions ici sur des textes génériques issus de Fineweb 2. Nous n'avons pas eu le temps d'effectuer l'expérience, mais le fait que seuls 20 000 textes soient nécessaires pour le <i>trimming</i> ouvre la porte à un minage sur des données spécialisées sur un domaine donné (médecine, banque, industrie, etc.) qui sont généralement moins nombreuses que les généralistes. Cela permettrait de ne garder que les <i>tokens</i> indispensables au domaine et qu'ils soient alignés avec le jeu de données nécessaire pour réaliser l'adaptation au domaine via un pré-entraînement supplémentaire.
+Nous nous focalisions ici sur des textes génériques issus de Fineweb 2. Nous n'avons pas eu le temps d'effectuer l'expérience, mais le fait que seuls 20 000 textes soient nécessaires pour le <i>trimming</i> ouvre la porte à un minage sur des données spécialisées sur un domaine donné (médecine, banque, industrie, etc.) qui sont généralement moins nombreuses que les généralistes. Cela permettrait de ne garder que les <i>tokens</i> indispensables au domaine et qu'ils soient alignés avec le jeu de données nécessaire pour réaliser l'adaptation au domaine via un pré-entraînement supplémentaire. <a href="https://aclanthology.org/2025.coling-industry.64/">NOZAKI et al.</a> (2025) ont mené une expérience proche en minant des données médicales : ils n'observent aucune perte de performance à 64k <i>tokens</i> sur Llama3-8B (mais une perte à 32k). <a href="https://arxiv.org/abs/2405.10625">PANG et VULIĆ</a> (2024) poussent cette logique à l'extrême en ne conservant que 327 <i>tokens</i> pour la prédiction de réactions chimiques.
   </p>
 </div>
 
@@ -2034,6 +2051,8 @@ Pour le français, il existe une version entraînée de zéro du modernBERT : le
 Nous pouvons clairement voir que le modèle monolingue entraîné de zéro surpasse le modèle multilingue original ainsi que sa version trimmée.  
 Dès lors, lorsqu'il existe une version monolingue d'un modèle dans votre langue, nous conseillons de l'utiliser.   Dans le cas contraire, une version trimmée peut être une alternative simple en attendant un modèle monolingue entraîné de zéro.  
 Accessoirement, vous profiterez également d'une optimisation du nombre de *tokens* par mot (1,42 pour moderncamembert contre 1,58 pour la version trimmée).
+
+[DORKIN, PURASON et SIRTS](https://arxiv.org/abs/2501.02631) (2025) parviennent à la même conclusion pour la NER en estonien avec mDeBERTa-v3 : le *trimming* préserve les performances originales (et le ratio de *tokens* par mot), réentraîner le tokenizer coûte 3 à 4 points, et un modèle monolingue dédié reste meilleur. [FUADI, WIBAWA et SUMPENO](https://ieeexplore.ieee.org/document/11460136) (2026) rapportent, pour l'indonésien avec un mDeBERTa-v3 trimmé à 20k-30k *tokens*, une réduction du stockage d'environ 60 % pour une perte d'au plus un point en NER et en analyse de sentiments, un vocabulaire hybride indonésien/anglais étant le plus robuste.
 
 <br>
 
@@ -2146,7 +2165,7 @@ Une autre observation est que le modèle trimmé à 67 476 *tokens*, ayant le m�
 La différence fondamentale est le temps nécessaire pour obtenir les deux modèles. Pour la version distillée, les auteurs indiquent que le modèle a tourné 18j sur un GPU Titan RTX.  
 De notre côté, nous avons obtenu la version trimmée en 8 min 56s sur un CPU Intel(R) Core(TM) Ultra 7 255H (2.00 GHz) pour l'ensemble du processus.  
 
-Accessoirement le modèle trimmé gère une taille de contexte 16 fois plus longue.
+Accessoirement le modèle trimmé gère une taille de contexte 16 fois plus longue. Cette observation rejoint le travail fondateur d'ABDAOUI et al. (2020), dont les mBERT trimmés égalaient le modèle original sur XNLI tout en surpassant distilmBERT.
 
 <br>
 
@@ -2684,6 +2703,8 @@ Le mBART se comporte moins bien que le mT5 puisque nous pouvons constater une d�
 Pour les mT5, nous pouvons observer une légère dégradation pour la version `small` (surtout en version 16 384 *tokens*) et un match voire une légère amélioration pour la version `base`.  
 
 Pour le mBART, au lieu de générer la version 16 384 *tokens*, nous avons choisi de réaliser une autre expérience. Profitant du fait que le modèle trimmé est plus petit que l'original et que le *finetuning* s'exécute alors plus rapidement, nous avons poursuivi l'entraînement. Cela permet alors de ne pas faire une comparaison à nombre d'*epochs* équivalentes (5 pour chaque modèle pour 58,45 vs 58,77), mais à temps d'exécution équivalent (50 min pour chaque). Nous pouvons alors observer un gain de 1,76 point de BLEU à budget temps similaire.
+
+D'autres travaux rapportent des constats similaires sur les encodeurs-décodeurs. [PETRIK et NGUYEN](https://aclanthology.org/2025.bsnlp-1.7/) (2025) obtiennent des résultats identiques en résumé avec un mT5-small trimmé sur le slovaque ou l'anglais, qu'ils conservent 100k ou seulement 1k *tokens*, et [ALZAMZAMI et KHODRA](https://www.proquest.com/openview/35665f25b9bef718ecf37f666fb8dabd/1?pq-origsite=gscholar&cbl=316223) (2024) trimment un mBART-large-50 pour le parsing AMR en indonésien sans perte de performance et avec un *finetuning* 40 % plus rapide. En traduction automatique, [LIU et NIEHUES](https://aclanthology.org/2021.wmt-1.51/) (2021) ont trimmé M2M-100 aux *tokens* de leurs données de *finetuning* pour WMT 2021, tandis que [COGNETTA et al.](https://aclanthology.org/2024.insights-1.7/) (2024) observent des dégradations en allemand→anglais lorsqu'ils conservent 7k à 14k *tokens*, mais des résultats similaires ou meilleurs à partir de 16k-20k *tokens*, ce qui est cohérent avec les tailles de vocabulaire retenues dans cet article.
 
 <div class="notice--success" style="line-height:1.25;">
   <p style="font-size:0.9rem;"><strong>🧠 À retenir</strong></p>
@@ -3662,6 +3683,9 @@ Sur ce point du fond, notez que les modèles montrés ici servent à illustrer l
 Pour le coréen, nous observons que nous obtenons des résultats similaires aux modèles originaux à une exception : le granite 4.0-h où nous avons une dégradation de 3 points (ce que nous n'avons pas sur le néerlandais). Nous pouvons voir que c'est dû au jeu de données `boolq` sur lequel nous perdons 12 points. En analysant les résultats, il s'avère que le modèle trimmé s'effondre sur cette tâche sans que nous réussissions à modifier ce comportement (via le *prompt*, un changement des labels à trouver, ou encore de nombre de *shots*).  
 De toutes nos expériences (environ 90 modèles trimmés testés), c'est le seul modèle où nous observons une dégradation non attendue. C'est donc un cas isolé mais pouvant illustrer un cas limite du *trimming*.
 
+[KIM et KIM](https://arxiv.org/abs/2604.16235) (2026) ont mené une étude bien plus vaste sur le coréen (Qwen3, Gemma 3, Llama 3 et Aya, 14 tailles allant jusqu'à 12B paramètres) et trouvent eux aussi des résultats comparables voire légèrement meilleurs après *trimming*, notamment en conservant les *tokens* chinois en plus du coréen et de l'anglais. [S. KIM](https://blog.squeezebits.com/vocabulary-trimming-methods) (2025) n'observe aucune perte sur Qwen3-0.6B, Gemma-3-1b et Llama-3.2-1B jusqu'à 32-42 % de réduction des paramètres, à l'exception du bilingue EXAONE-3.5 dont le vocabulaire est déjà spécialisé sur ses deux langues. Les résultats sont moins favorables pour les décodeurs monolingues anglais : [NOZAKI et al.](https://aclanthology.org/2025.coling-industry.64/) (2025) observent des dégradations en trimmant Llama3-8B (en partie récupérées par *finetuning*), ce qui n'est pas surprenant puisque le vocabulaire d'un modèle monolingue contient bien moins de *tokens* superflus.  
+À plus grande échelle, le *trimming* est généralement une étape parmi d'autres : [QIAO et al.](https://arxiv.org/abs/2405.05957) (2024) trimment OpenBA-V2 de 260k à 120k *tokens* sans aucun changement dans les résultats, [YANG et al.](https://arxiv.org/abs/2412.15921) (2024) le combinent à du *pruning* de couches et de FFN pour des LLM de code dans Flab-Pruner, [KWEK et YIN](https://arxiv.org/abs/2509.06836) (2025) à du *pruning* de FFN dans COMPACT, et la [Fanar Team](https://arxiv.org/abs/2501.13944) (2025) a trimmé Gemma-2-9B à 128k *tokens* avant un pré-entraînement continu sur l'arabe.
+
 <div class="notice--success" style="line-height:1.25;">
   <p style="font-size:0.9rem;"><strong>🧠 À retenir</strong></p>
   <p style="font-size:0.9rem;">
@@ -4217,6 +4241,8 @@ Une observation intéressante se situe au niveau de la trace. Celle du modèle t
 C'est le phénomène que nous décrivions dans la section précédente pour les Qwen3.  
 Notons que la trace de l'exemple du Qwen 3.5 4B en français a été générée en anglais et non en français. Ainsi, comme pour les décodeurs, il apparaît comme possible de générer des traces dans la langue du modèle trimmé mais que la consistance de cette génération n'est pas acquise. Nous aurions souhaité pouvoir mener des expériences plus poussées sur le sujet en faisant varier les langues, les types de questions et les tailles de modèles pour savoir si, par exemple, à partir d'une certaine taille, ce phénomène deviendrait possible de manière systématique.
 
+Pour un point de comparaison quantitatif sur un modèle multimodal, [TAGHADOUINI, CAVAILLÈS et AUBERTIN](https://arxiv.org/abs/2601.14251) (2026) rapportent en annexe du papier de LightOnOCR (un VLM d'OCR de 1B dont le décodeur est un Qwen3) des expériences de *trimming* pour l'anglais/français : 75,4 sur OlmOCR-Bench avec 16k *tokens* contre 76,1 avec le vocabulaire original de 151k *tokens*.
+
 <div style="line-height:1.25; background:#f8deda; color:#111827; padding:1rem; border-radius:4px;">
   <p style="font-size:0.9rem;"><strong>⚠️ Vigilance</strong></p>
   <p style="font-size:0.9rem;">
@@ -4672,7 +4698,7 @@ Faisons un test sur le tamoul avec les classes பூனைகள் (Chats), �
 Nous avons laissé délibérément tous les chiffres pour illustrer que le *trimming* est extrêmement robuste sur les *embeddings* visuels.
 Nous pouvons voir qu'il n'y a aucune dégradation entre modèle original (FP32) et ses variantes trimmées en 32 768 et 16 384 *tokens*. Le passage en BF16 dégrade très légèrement les résultats mais pas de quoi remettre en cause les conclusions de la classification.  
 Si l'on compare le *trimming* à la quantification, il apparaît que pour ces types de modèles, le *trimming* est plus intéressant. En effet, nous passons de 1486,42 MB à 189,68 MB pour le *trimming* soit 87,24% de réduction de la taille mémoire, contre une réduction de 50% pour le BF16 (passage de 1486,42 MB à 743.21 MB).  
-Mais en combinant les deux approches, *trimming* et quantification permettent de se ramener à seulement 94,84 MB soit 93,62% de réduction !
+Mais en combinant les deux approches, *trimming* et quantification permettent de se ramener à seulement 94,84 MB soit 93,62% de réduction ! Cette complémentarité est également observée par [NOZAKI et al.](https://aclanthology.org/2025.coling-industry.64/) (2025), et le *trimming* est combiné à la quantification dans les pipelines de compression de [MAROUDAS et al.](https://aclanthology.org/2022.nllp-1.8/) (2022) et de [WANG et al.](https://arxiv.org/abs/2507.04636) (2025).
 
 
 Cet exemple laisse supposer que le *trimming* sur les CLIP donne des résultats identiques au modèle original. C'est un exemple extrême avec le tamoul qui nécessite peu de *tokens* minés pour cette tâche (voir la partie **Nombre de *tokens* à conserver** ci-après). En recommençant la même chose mais cette fois avec le français, nous obtenons :
@@ -4989,22 +5015,24 @@ Au-delà du nombre de *tokens* dans le vocabulaire nécessaire à couvrir la bas
 Cette combinaison langue / modèle / tâche en aval apparaît envisageable pour un cas d’usage précis, auquel cas nous pouvons avoir un modèle avec un vocabulaire personnalisé. Si l’on souhaite un modèle généraliste, cela semble plus compliqué car nous ne connaissons pas forcément toutes les tâches en aval.
 Dans le cas de modèles *n*-lingues et non pas monolingues, l’interaction entre les différentes langues peut aussi être délicat. Il faut s’assurer d’avoir un équilibre entre les langues pour qu’une ne prenne pas le pas sur les autres, anticiper que des *tokens* seront en commun entre *n* langues, etc.  
 
+La littérature illustre à quel point ce nombre varie : 1k *tokens* suffisent pour du résumé avec un mT5-small d'après [PETRIK et NGUYEN](https://aclanthology.org/2025.bsnlp-1.7/) (2025), [ZHANG, LAM et WU](https://arxiv.org/abs/2407.09943) (2024) conservent 2k *tokens* pour de la détection d'intention en *few-shot* et [WANG et al.](https://arxiv.org/abs/2507.04636) (2025) 3 072 (48 × 64) pour un BERT embarqué. À l'inverse, [GURGUROV et al.](https://arxiv.org/abs/2505.16956) (2025) conservent 40k *tokens* pour couvrir l'ensemble de leurs langues peu dotées (15k suffisant pour certaines), [QIAO et al.](https://arxiv.org/abs/2405.05957) (2024) jugent optimal de garder 60k *tokens* par langue pour un modèle chinois/anglais (l'anglais étant bien plus sensible que le chinois à une réduction du vocabulaire), et [PHAN, KHISTI et ULLRICH](https://arxiv.org/abs/2512.14954) (2025) ont besoin de 64k *tokens* pour rester compétitifs face aux 151k *tokens* originaux de Qwen.
+
 Enfin pour conclure ce point, une piste que nous aimerions explorer sont les tokenizers des modèles d’ASR. En effet, le [Whisper](https://huggingface.co/openai/whisper-large-v3-turbo) de RADFORD, KIM et al. (2022)  gère 99 langues pour un tokenizer de 51 866 *tokens* soit en moyenne 524 *tokens* par langue. Les auteurs de `vocabtrimmer` observent de leur côté (et nous avons pu le répliquer) qu’en dessous de 10 000 *tokens* les performances des modèles sur les tâches en aval s’écroulent. 
-Comment se fait-il que les modèles d’ASR fonctionnent avec si peu de *tokens* et pas les modèles de textes alors que le texte est simplement une forme écrite de la parole ?
+Comment se fait-il que les modèles d’ASR fonctionnent avec si peu de *tokens* et pas les modèles de textes alors que le texte est simplement une forme écrite de la parole ? Fait intéressant, [DO, NGUYEN et NGUYEN](https://www.isca-archive.org/interspeech_2025/do25_interspeech.html) (2025) trimment Whisper jusqu'à 2 000 *tokens* anglais fréquents, complétés par des *tokens* minés sur les jeux de données cibles de compréhension de la parole (*spoken language understanding*).
 
 <br>
 
 ### <span style="color: #51C353"> **Modèles incluant du code** </span>
 
 Dans le cadre de cet article nous nous sommes focalisés exclusivement sur des modèles trimmés portant sur des langues.  
-Un cas d'usage fréquent des décodeurs / VLM étant la génération de code, il faudrait mener des vérifications que le *trimming* fonctionne bien avec les langages informatiques pour pouvoir construire des modèles langue de l'utilisateur / langage(s) informatique(s) spécifique à un utilisateur travaillant dans l'informatique dans un pays donné.
+Un cas d'usage fréquent des décodeurs / VLM étant la génération de code, il faudrait mener des vérifications que le *trimming* fonctionne bien avec les langages informatiques pour pouvoir construire des modèles langue de l'utilisateur / langage(s) informatique(s) spécifique à un utilisateur travaillant dans l'informatique dans un pays donné. De premiers éléments de réponse existent : dans Flab-Pruner, [YANG et al.](https://arxiv.org/abs/2412.15921) (2024) observent que le *trimming* seul égale ou dépasse le CodeQwen-1.5 original sur BigCodeBench (avec de légères dégradations sur d'autres benchmarks), et avec VocabTailor, [ZHANG et al.](https://arxiv.org/abs/2508.15229) (2025) ne conservent qu'environ 3 500 *tokens* pour de la complétion de code tout en égalant le modèle original.
 
 <br>
 
 ### <span style="color: #51C353"> **Ordre du *trimming*** </span>
 
 Dans la section sur les encodeurs nous trouvons qu'il vaut mieux faire du VT (*vocabulary trimming*) puis du FT (*finetuning*) pour éviter un effondrement des performances (i.e. des modèles ne marchant plus du tout). Il s'avère que nous avons observé les mêmes résultats pour des encodeurs-décodeurs, des décodeurs et des VLM (les performances ne s'effondrant pas forcément au point que le modèle ne soit plus utilisable mais avec de grosses pertes de performances de l'ordre de 10 à 20 points en fonction de la tâche).  
-Le gain de performances des auteurs du MTEB-NL sur les modèles d'*embeddings* trimmés puis finetunés que nous avons également reproduits, semble aussi aller dans le sens d'adopter cet ordre opératoire. 
+Le gain de performances des auteurs du MTEB-NL sur les modèles d'*embeddings* trimmés puis finetunés que nous avons également reproduits, semble aussi aller dans le sens d'adopter cet ordre opératoire. Le même ordre est suivi avec succès par [PANG et VULIĆ](https://arxiv.org/abs/2405.10625) (2024), pour qui trimmer d'abord rend aussi le *finetuning* bien plus court, et par [PHAN, KHISTI et ULLRICH](https://arxiv.org/abs/2512.14954) (2025), pour qui le *finetuning* après *trimming* améliore systématiquement les résultats par rapport au *trimming* seul. En parole, [DO, NGUYEN et NGUYEN](https://www.isca-archive.org/interspeech_2025/do25_interspeech.html) (2025) jugent également préférable de trimmer d'abord puis d'appliquer un *pruning* structurel. 
 Enfin, en considérant le fait qu'un modèle trimmé se finetune plus rapidement que le modèle original car plus petit, **nous conseillons, et ceci n'engage que nous, de toujours trimmer un modèle puis de le finetuner**.
 
 <div style="line-height:1.25; background:#f8deda; color:#111827; padding:1rem; border-radius:4px;">
@@ -5023,6 +5051,13 @@ Dans leur papier, les auteurs de `vocabtrimmer` (voir la section 6 notamment) co
 
 À noter que cette observation n'a pas été vérifiée pour d'autres langues que l'anglais, et ne porte que sur un seul type de modèle, à savoir un encodeur (un XLM-RoBERTa trimmé vs. un RoBERTa).  
 Il faudrait alors tester cette hypothèse sur d'autres langues (la question de l'existence de benchmarks se pose alors) et inclure plus de modèles.
+
+<br>
+
+### <span style="color: #51C353"> **Impact sur la vitesse d'inférence** </span>
+
+De notre côté, nous ne nous sommes pas intéressés à la vitesse d'inférence. Plusieurs travaux n'observent pas d'accélération notable ([ABDAOUI et al., 2020](https://arxiv.org/abs/2010.05609) ; [BOGOYCHEV et al., 2024](https://aclanthology.org/2024.insights-1.17/) ; [FUADI, WIBAWA et SUMPENO, 2026](https://ieeexplore.ieee.org/document/11460136)), le goulot d'étranglement calculatoire restant dans les couches du transformer plutôt que dans la récupération des *embeddings*. Le constat semble différent pour la génération, où la projection sur le vocabulaire est calculée à chaque étape : [S. KIM](https://blog.squeezebits.com/vocabulary-trimming-methods) (2025) mesure des accélérations de 45 à 60 % sur smartphone pour des SLM trimmés, et [NAIR et al.](https://dl.acm.org/doi/10.1145/3539618.3591644) (2023) rapportent une inférence 55 % plus rapide pour leurs modèles de recherche (*retrievers*) trimmés. Trimmer trop agressivement peut cependant être contre-productif : [NOZAKI et al.](https://aclanthology.org/2025.coling-industry.64/) (2025) observent une inférence plus lente lorsque trop peu de *tokens* sont conservés, le modèle devant générer davantage de *tokens* pour un même texte.  
+Enfin, plutôt qu'un vocabulaire trimmé statique, [ZHANG et al.](https://arxiv.org/abs/2508.15229) (2025) proposent avec VocabTailor une approche dynamique qui conserve le tokenizer complet, décharge les *embeddings* d'entrée sur le CPU et restreint à l'inférence la tête de LM à un sous-ensemble de *tokens* dépendant de la tâche (notamment ceux présents dans l'entrée), réduisant le pic de VRAM de 22-23 %.
 
 <br>
 
@@ -5057,52 +5092,116 @@ Nous travaillons à faciliter l'usage de cette méthode via un outil. En attenda
 
 <br><br><br>
 
+# <span style="color: #FF0000"> **En savoir plus 📚** </span>
+
+Pour les lecteurs souhaitant aller plus loin, voici un panorama chronologique des travaux utilisant le *trimming* (quel que soit le nom qu'ils lui donnent).
+
+| Année | Travail | Cadre | Point clé |
+|---|---|---|---|
+| 2020 | [ABDAOUI et al.](https://arxiv.org/abs/2010.05609) | mBERT, XNLI | Travail fondateur : des mBERT *n*-lingues trimmés égalent l'original et battent distilmBERT |
+| 2021 | [LIU et NIEHUES](https://aclanthology.org/2021.wmt-1.51/) | M2M-100, WMT 2021 | *Trimming* aux *tokens* des données de *finetuning* (256k → 165k) |
+| 2022 | [YANG, CUI et CHEN](https://arxiv.org/abs/2203.15996) | XLM-R (TextPruner) | Boîte à outils de *pruning* incluant un module de *vocabulary pruning* |
+| 2022 | [MAROUDAS et al.](https://aclanthology.org/2022.nllp-1.8/) | XLM juridique | Distillation + *trimming* + *pruning* + quantification 8 bits : 42× plus léger, 65× plus rapide |
+| 2023 | [USHIO, ZHOU et CAMACHO-COLLADOS](https://arxiv.org/abs/2305.15020) | XLM-R, mT5, mBART | Formalise le *vocabulary trimming*, pre-FT vs. post-FT, effet sur les biais |
+| 2023 | [NAIR et al.](https://dl.acm.org/doi/10.1145/3539618.3591644) | mBERT (BLADE) | Modèles de recherche parcimonieux bilingues : entraînement ~30 % et inférence ~55 % plus rapides |
+| 2024 | [ZHANG, LAM et WU](https://arxiv.org/abs/2407.09943) | BERT, détection d'intention | *Trimming* jusqu'à 2k *tokens* avec réassignation des *tokens* supprimés |
+| 2024 | [COGNETTA et al.](https://aclanthology.org/2024.insights-1.7/) | BPE, traduction | Dégradations sous 16k *tokens*, résultats similaires ou meilleurs au-delà |
+| 2024 | [BOGOYCHEV et al.](https://aclanthology.org/2024.insights-1.17/) | BLOOM, Llama | Le minage sur corpus bat la sélection fondée sur Unicode |
+| 2024 | [PANG et VULIĆ](https://arxiv.org/abs/2405.10625) | FlanT5, chimie | 327 *tokens* conservés, résultats égalés ou améliorés, *finetuning* plus rapide |
+| 2024 | [ALZAMZAMI et KHODRA](https://www.proquest.com/openview/35665f25b9bef718ecf37f666fb8dabd/1?pq-origsite=gscholar&cbl=316223) | mBART-50, indonésien | *Finetuning* 40 % plus rapide sans perte de performance |
+| 2024 | [QIAO et al.](https://arxiv.org/abs/2405.05957) | OpenBA-V2 (zh/en) | 260k → 120k *tokens* sans changement des résultats |
+| 2024 | [YANG et al.](https://arxiv.org/abs/2412.15921) | LLM de code (Flab-Pruner) | *Trimming* + *pruning* de couches et de FFN : 22 % plus léger, 97 % des performances conservées |
+| 2025 | [NOZAKI et al.](https://aclanthology.org/2025.coling-industry.64/) | Llama3-8B, Qwen1.5 | Fusion des *tokens* BPE inutilisés ; *trimming* spécifique à un domaine (médical) |
+| 2025 | [DORKIN, PURASON et SIRTS](https://arxiv.org/abs/2501.02631) | mDeBERTa-v3, estonien | Le *trimming* préserve les performances, réentraîner le tokenizer les dégrade |
+| 2025 | [WANG et al.](https://arxiv.org/abs/2507.04636) | BERT, embarqué | Réduction du vocabulaire par importance à 3 072 *tokens*, modèle < 2 Mo |
+| 2025 | [Fanar Team](https://arxiv.org/abs/2501.13944) | Gemma-2-9B, arabe | *Trimming* à 128k *tokens* avant un pré-entraînement continu |
+| 2025 | [BANAR, LOTFI et al.](https://arxiv.org/abs/2509.12340) | mE5, néerlandais | *Trimming* (50k *tokens*) + *finetuning* bat le modèle original |
+| 2025 | [PHAN, KHISTI et ULLRICH](https://arxiv.org/abs/2512.14954) | Qwen | 64k *tokens* nécessaires pour rester compétitif, le *finetuning* après *trimming* aide toujours |
+| 2025 | [PETRIK et NGUYEN](https://aclanthology.org/2025.bsnlp-1.7/) | mT5-small, slovaque | Résultats identiques en résumé jusqu'à 1k *tokens* |
+| 2025 | [GURGUROV et al.](https://arxiv.org/abs/2505.16956) | mBERT, XLM-R, langues peu dotées | Distillation + *pruning* + *trimming* : jusqu'à 92 % de compression |
+| 2025 | [KWEK et YIN](https://arxiv.org/abs/2509.06836) | Qwen 2.5, Llama 3, Gemma 3 (COMPACT) | *Trimming* et *pruning* de FFN conjoints, sur CPU uniquement |
+| 2025 | [DO, NGUYEN et NGUYEN](https://www.isca-archive.org/interspeech_2025/do25_interspeech.html) | Whisper, SLU (PruneSLU) | *Trimming* + *pruning* de couches + distillation : 39M → 15M paramètres |
+| 2025 | [ZHANG et al.](https://arxiv.org/abs/2508.15229) | SLM (VocabTailor) | Alternative dynamique au *trimming* statique |
+| 2025 | [S. KIM](https://blog.squeezebits.com/vocabulary-trimming-methods) (blog) | Qwen3, Gemma 3, Llama 3.2, EXAONE | *Trimming* par Unicode + fréquence, 45-60 % plus rapide sur smartphone |
+| 2026 | [TAGHADOUINI, CAVAILLÈS et AUBERTIN](https://arxiv.org/abs/2601.14251) | LightOnOCR (VLM) | *Trimming* du décodeur Qwen3 pour l'OCR anglais/français |
+| 2026 | [FUADI, WIBAWA et SUMPENO](https://ieeexplore.ieee.org/document/11460136) | mDeBERTa-v3, indonésien | ~60 % plus petit sur disque, vocabulaire hybride indonésien/anglais le plus robuste |
+| 2026 | [ŠUPPA et al.](https://arxiv.org/abs/2606.13647) | mE5, slovaque (SkMTEB) | *Trimming* (60k *tokens*) + *finetuning* bat le modèle original |
+| 2026 | [KIM et KIM](https://arxiv.org/abs/2604.16235) | Qwen3, Gemma 3, Llama 3, Aya, coréen | *Trimming* fondé sur Unicode à grande échelle (jusqu'à 12B), résultats comparables ou meilleurs |
+
+<br><br><br>
+
 # <span style="color: #FF0000"> **Références** </span>
 
+- [An Efficient Multilingual Language Model Compression through Vocabulary Trimmin](https://arxiv.org/abs/2305.15020) de Asahi USHIO, Yi ZHOU et Jose CAMACHO-COLLADOS (2023)
+- [TextPruner: A Model Pruning Toolkit for Pre-Trained Language Models](https://arxiv.org/abs/2203.15996) de Ziqing YANG, Yiming CUI et Zhigang CHEN (2022)
+- [BLADE: Combining Vocabulary Pruning and Intermediate Pretraining for Scaleable Neural CLIR](https://dl.acm.org/doi/10.1145/3539618.3591644) de Suraj NAIR, Eugene YANG, Dawn LAWRIE, James MAYFIELD et Douglas W. OARD (2023)
+- [PruneSLU: Efficient On-device Spoken Language Understanding through Vocabulary and Structural Pruning](https://www.isca-archive.org/interspeech_2025/do25_interspeech.html) de Truong DO, Minh-Phuong NGUYEN et Le-Minh NGUYEN (2025)
+- [Efficient Vocabulary Reduction for Small Language Models](https://aclanthology.org/2025.coling-industry.64/) de Yuta NOZAKI, Dai NAKASHIMA, Ryo SATO, Naoki ASABA et Shintaro KAWAMURA (2025)
+- [Towards compact and efficient Slovak summarization models](https://aclanthology.org/2025.bsnlp-1.7/) de Sebastian PETRIK et Giang NGUYEN (2025)
+- [Optimizing Korean-Centric LLMs via Token Pruning](https://arxiv.org/abs/2604.16235) de Hoyeol KIM et Hyeonwoo KIM (2026)
+- [Put Teacher in Student's Shoes: Cross-Distillation for Ultra-compact Model Compression Framework](https://arxiv.org/abs/2507.04636) de Maolin WANG, Jun CHU, Sicong XIE, Xiaoling ZANG, Yao ZHAO, Wenliang ZHONG et Xiangyu ZHAO (2025)
 - [Language Models are Unsupervised Multitask Learners](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) de Alec RADFORD, Jeffrey WU, Rewon CHILD, David LUAN, Dario AMODEI et Ilya SUTSKEVER (2019)
+- [COMPACT: Common-token Optimized Model Pruning Across Channels and Tokens](https://arxiv.org/abs/2509.06836) d'Eugene KWEK et Wenpeng YIN (2025)
+- [Vocabulary Trimming: An Easy and Effective Method for SLM Acceleration](https://blog.squeezebits.com/vocabulary-trimming-methods) de S. KIM, SqueezeBits Tech Blog (2025)
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) de Jacob DEVLIN, Ming-Wei CHANG, Kenton LEE et Kristina TOUTANOVA (2018)
 - [Load What You Need: Smaller Versions of Multilingual BERT](https://arxiv.org/abs/2010.05609) d'Amine ABDAOUI, Camille PRADEL et Grégoire SIGEL (2020)
 - [How to adapt a multilingual T5 model for a single language](https://towardsdatascience.com/how-to-adapt-a-multilingual-t5-model-for-a-single-language-b9f94f3d9c90/) de David DALE (2021)
 - [hf-trim](https://github.com/IamAdiSri/hf-trim) d'Aditya SRIVASTAVA (2022)
-- [An Efficient Multilingual Language Model Compression through Vocabulary Trimmin](https://arxiv.org/abs/2305.15020) de Asahi USHIO, Yi ZHOU et Jose CAMACHO-COLLADOS (2023)
-- [Multilingual Text Embedding Model Pruner](https://huggingface.co/spaces/antoinelouis/mtem-pruner) d'Antoine LOUIS (2024)
 - [SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing](https://arxiv.org/abs/1808.06226) de Taku KUDO et John RICHARDSON (2018)
+- [Multilingual Text Embedding Model Pruner](https://huggingface.co/spaces/antoinelouis/mtem-pruner) d'Antoine LOUIS (2024)
+- [Maastricht University's Large-Scale Multilingual Machine Translation System for WMT 2021](https://aclanthology.org/2021.wmt-1.51/) de Danni LIU et Jan NIEHUES (2021)
+- [Legal-Tech Open Diaries: Lesson learned on how to develop and deploy light-weight models in the era of humongous Language Models](https://aclanthology.org/2022.nllp-1.8/) de Stelios MAROUDAS, Sotiris LEGKAS, Prodromos MALAKASIOTIS et Ilias CHALKIDIS (2022)
+- [Minimizing PLM-Based Few-Shot Intent Detectors](https://arxiv.org/abs/2407.09943) de Haode ZHANG, Albert Y. S. LAM et Xiao-Ming WU (2024)
+- [OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-Stage Pruning](https://arxiv.org/abs/2405.05957) de Dan QIAO, Yi SU, Pinzheng WANG, Jing YE, Wenjing XIE, Yuechi ZHOU, Yuyang DING, Zecheng TANG, Jikai WANG, Yixin JI, Yue WANG, Pei GUO, Zechen SUN, Zikang ZHANG, Juntao LI, Pingfu CHAO, Wenliang CHEN, Guohong FU, Guodong ZHOU, Qiaoming ZHU et Min ZHANG (2024)
+- [Less is More: Towards Green Code Large Language Models via Unified Structural Pruning](https://arxiv.org/abs/2412.15921) de Guang YANG, Yu ZHOU, Xiangyu ZHANG, Wei CHENG, Ke LIU, Xiang CHEN, Terry Yue ZHUO et Taolue CHEN (2024)
+- [On Multilingual Encoder Language Model Compression for Low-Resource Languages](https://arxiv.org/abs/2505.16956) de Daniil GURGUROV, Michal GREGOR, Josef VAN GENABITH et Simon OSTERMANN (2025)
 - [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909) de Rico SENNRICH, Barry HADDOW et Alexandra BIRCH (2015)
 - [Granite Embedding Models](https://arxiv.org/abs/2502.20204) de Granite Team (2025)
 - [Multilingual E5 Text Embeddings: A Technical Report](https://arxiv.org/abs/2402.05672) de Liang WANG, Nan YANG, Xiaolong HUANG, Linjun YANG, Rangan MAJUMDER et Furu WEI (2024)
 - [EmbeddingGemma: Powerful and Lightweight Text Representations](https://arxiv.org/abs/2509.20354) de SCHECHTER VERA, DUA et al. (2025)
 - [M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation](https://arxiv.org/abs/2402.03216) de Jianlv CHEN, Shitao XIAO, Peitian ZHANG, Kun LUO, Defu LIAN et Zheng LIU (2024)
 - [Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models](https://arxiv.org/abs/2506.05176) de Yanzhao ZHANG, Mingxin LI, Dingkun LONG, Xin ZHANG, Huan LIN, Baosong YANG, Pengjun XIE, An YANG, Dayiheng LIU, Junyang LIN, Fei HUANG et Jingren ZHOU (2025)
-- [MMTEB: Massive Multilingual Text Embedding Benchmark](https://arxiv.org/abs/2502.13595) de Afficher plus11:42Claude a répondu : Kenneth ENEVOLDSEN, Isaac CHUNG, Imene KERBOUA, Márton KARDOS, Ashwin MATHUR, David STAP, Jay GALA, Wissam SIBLINI, Dominik KRZEMIŃSKI, Genta Indra WINATA, Sab…Kenneth ENEVOLDSEN, Isaac CHUNG, Imene KERBOUA, Márton KARDOS, Ashwin MATHUR, David STAP, Jay GALA, Wissam SIBLINI, Dominik KRZEMIŃSKI, Genta Indra WINATA, Saba STURUA, Saiteja UTPALA, Mathieu CIANCONE, Marion SCHAEFFER, Gabriel SEQUEIRA, Diganta MISRA, Shreeya DHAKAL, Jonathan RYSTRØM, Roman SOLOMATIN, Ömer ÇAĞATAN, Akash KUNDU, Martin BERNSTORFF, Shitao XIAO, Akshita SUKHLECHA, Bhavish PAHWA, Rafał POŚWIATA, Kranthi Kiran GV, Shawon ASHRAF, Daniel AURAS, Björn PLÜSTER, Jan Philipp HARRIES, Loïc MAGNE, Isabelle MOHR, Mariya HENDRIKSEN, Dawei ZHU, Hippolyte GISSEROT-BOUKHLEF, Tom AARSEN, Jan KOSTKAN, Konrad WOJTASIK, Taemin LEE, Marek ŠUPPA, Crystina ZHANG, Roberta ROCCA, Mohammed HAMDY, Andrianos MICHAIL, John YANG, Manuel FAYSSE, Aleksei VATOLIN, Nandan THAKUR, Manan DEY, Dipam VASANI, Pranjal CHITALE, Simone TEDESCHI, Nguyen TAI, Artem SNEGIREV, Michael GÜNTHER, Mengzhou XIA, Weijia SHI, Xing Han LÙ, Jordan CLIVE, Gayatri KRISHNAKUMAR, Anna MAKSIMOVA, Silvan WEHRLI, Maria TIKHONOVA, Henil PANCHAL, Aleksandr ABRAMOV, Malte OSTENDORFF, Zheng LIU, Simon CLEMATIDE, Lester James MIRANDA, Alena FENOGENOVA, Guangyu SONG, Ruqiya Bin SAFI, Wen-Ding LI, Alessia BORGHINI, Federico CASSANO, Hongjin SU, Jimmy LIN, Howard YEN, Lasse HANSEN, Sara HOOKER, Chenghao XIAO, Vaibhav ADLAKHA, Orion WELLER, Siva REDDY et Niklas MUENNIGHOFF (2025)
+- [MMTEB: Massive Multilingual Text Embedding Benchmark](https://arxiv.org/abs/2502.13595) de Kenneth ENEVOLDSEN, Isaac CHUNG, Imene KERBOUA, Márton KARDOS, Ashwin MATHUR, David STAP, Jay GALA, Wissam SIBLINI, Dominik KRZEMIŃSKI, Genta Indra WINATA, Saba STURUA, Saiteja UTPALA, Mathieu CIANCONE, Marion SCHAEFFER, Gabriel SEQUEIRA, Diganta MISRA, Shreeya DHAKAL, Jonathan RYSTRØM, Roman SOLOMATIN, Ömer ÇAĞATAN, Akash KUNDU, Martin BERNSTORFF, Shitao XIAO, Akshita SUKHLECHA, Bhavish PAHWA, Rafał POŚWIATA, Kranthi Kiran GV, Shawon ASHRAF, Daniel AURAS, Björn PLÜSTER, Jan Philipp HARRIES, Loïc MAGNE, Isabelle MOHR, Mariya HENDRIKSEN, Dawei ZHU, Hippolyte GISSEROT-BOUKHLEF, Tom AARSEN, Jan KOSTKAN, Konrad WOJTASIK, Taemin LEE, Marek ŠUPPA, Crystina ZHANG, Roberta ROCCA, Mohammed HAMDY, Andrianos MICHAIL, John YANG, Manuel FAYSSE, Aleksei VATOLIN, Nandan THAKUR, Manan DEY, Dipam VASANI, Pranjal CHITALE, Simone TEDESCHI, Nguyen TAI, Artem SNEGIREV, Michael GÜNTHER, Mengzhou XIA, Weijia SHI, Xing Han LÙ, Jordan CLIVE, Gayatri KRISHNAKUMAR, Anna MAKSIMOVA, Silvan WEHRLI, Maria TIKHONOVA, Henil PANCHAL, Aleksandr ABRAMOV, Malte OSTENDORFF, Zheng LIU, Simon CLEMATIDE, Lester James MIRANDA, Alena FENOGENOVA, Guangyu SONG, Ruqiya Bin SAFI, Wen-Ding LI, Alessia BORGHINI, Federico CASSANO, Hongjin SU, Jimmy LIN, Howard YEN, Lasse HANSEN, Sara HOOKER, Chenghao XIAO, Vaibhav ADLAKHA, Orion WELLER, Siva REDDY et Niklas MUENNIGHOFF (2025)
 - [MTEB-NL and E5-NL: Embedding Benchmark and Models for Dutch](https://arxiv.org/abs/2509.12340) de Nikolay BANAR, Ehsan LOTFI, Jens VAN NOOTEN, Cristina ARHILIUC, Marija KLIOCAITE et Walter DAELEMANS (2025)
+- [SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation](https://arxiv.org/abs/2606.13647) de Marek ŠUPPA, Andrej RIDZIK, Daniel HLÁDEK, Natália KŇAŽEKOVÁ et Viktória ONDREJOVÁ (2026)
 - [mmBERT: A Modern Multilingual Encoder with Annealed Language Learning](https://arxiv.org/abs/2509.06888) de Marc MARONE, Orion WELLER, William FLESHMAN, Eugene YANG, Dawn LAWRIE et Benjamin VAN DURME (2025)
 - [mmBERT-32K-YaRN: Extended Context Modern Multilingual BERT](https://huggingface.co/llm-semantic-router/mmbert-32k-yarn) de vLLM Semantic Router Team (2026)
 - [frenchNER_3entities ](https://huggingface.co/datasets/CATIE-AQ/frenchNER_3entities) de Loïck BOURDOIS (2024)
 - [Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference](https://arxiv.org/abs/2412.13663) de Benjamin WARNER, Antoine CHAFFIN, Benjamin CLAVIÉ, Orion WELLER, Oskar HALLSTRÖM, Said TAGHADOUINI, Alexis GALLAGHER, Raja BISWAS, Faisal LADHAK, Tom AARSEN, Nathan COOPER, Griffin ADAMS, Jeremy HOWARD et Iacopo POLI (2024)
-- [Building Large Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages](http://www.lrec-conf.org/proceedings/lrec2012/pdf/327_Paper.pdf) de Dirk GOLDHAHN, Thomas ECKART et Uwe QUASTHOFF (2012)
-- [FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language](https://arxiv.org/abs/2506.20920) de Guilherme PENEDO, Hynek KYDLÍČEK, Vinko SABOLČEC, Bettina MESSMER, Negar FOROUTAN, Amir Hossein KARGARAN, Colin RAFFEL, Martin JAGGI, Leandro VON WERRA et Thomas WOLF (2025)
-- [ModernBERT or DeBERTaV3? Examining Architecture and Data Influence on Transformer Encoder Models Performance](https://arxiv.org/abs/2504.08716) de Wissam ANTOUN, Benoît SAGOT et Djamé SEDDAH (2025)
-- [DistilCamemBERT : une distillation du modèle français CamemBERT](https://hal.archives-ouvertes.fr/hal-03674695/file/cap2022.pdf) de Cyrile DELESTRE et Abibatou AMAR (2022)
-- [CamemBERT: a Tasty French Language Model](https://arxiv.org/abs/1911.03894) de Louis MARTIN, Benjamin MULLER, Pedro Javier ORTIZ SUÁREZ, Yoann DUPONT, Laurent ROMARY, Éric VILLEMONTE DE LA CLERGERIE, Djamé SEDDAH, Benoît SAGOT (2019)
 - [DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter](https://arxiv.org/abs/1910.01108) de Victor SANH, Lysandre DEBUT, Julien CHAUMOND et Thomas WOLF (2019)
 - [GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding](https://arxiv.org/abs/1804.07461) de Alex WANG, Amanpreet SINGH, Julian MICHAEL, Felix HILL, Omer LEVY et Samuel R. BOWMAN (2018)
+- [Building Large Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages](http://www.lrec-conf.org/proceedings/lrec2012/pdf/327_Paper.pdf) de Dirk GOLDHAHN, Thomas ECKART et Uwe QUASTHOFF (2012)
+- [FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language](https://arxiv.org/abs/2506.20920) de Guilherme PENEDO, Hynek KYDLÍČEK, Vinko SABOLČEC, Bettina MESSMER, Negar FOROUTAN, Amir Hossein KARGARAN, Colin RAFFEL, Martin JAGGI, Leandro VON WERRA et Thomas WOLF (2025)
+- [The Ups and Downs of Large Language Model Inference with Vocabulary Trimming by Language Heuristics](https://aclanthology.org/2024.insights-1.17/) de Nikolay BOGOYCHEV, Pinzhen CHEN, Barry HADDOW et Alexandra BIRCH (2024)
+- [Specialising and Analysing Instruction-Tuned and Byte-Level Language Models for Organic Reaction Prediction](https://arxiv.org/abs/2405.10625) de Jiayun PANG et Ivan VULIĆ (2024)
+- [ModernBERT or DeBERTaV3? Examining Architecture and Data Influence on Transformer Encoder Models Performance](https://arxiv.org/abs/2504.08716) de Wissam ANTOUN, Benoît SAGOT et Djamé SEDDAH (2025)
+- [Prune or Retrain: Optimizing the Vocabulary of Multilingual Models for Estonian](https://arxiv.org/abs/2501.02631) d'Aleksei DORKIN, Taido PURASON et Kairit SIRTS (2025)
+- [Efficient Transformer Models via Language-Aware Frequency-Based Vocabulary Pruning](https://ieeexplore.ieee.org/document/11460136) de Mukhlish FUADI, Adhi Dharma WIBAWA et Surya SUMPENO (2026)
+- [DistilCamemBERT : une distillation du modèle français CamemBERT](https://hal.archives-ouvertes.fr/hal-03674695/file/cap2022.pdf) de Cyrile DELESTRE et Abibatou AMAR (2022)
+- [CamemBERT: a Tasty French Language Model](https://arxiv.org/abs/1911.03894) de Louis MARTIN, Benjamin MULLER, Pedro Javier ORTIZ SUÁREZ, Yoann DUPONT, Laurent ROMARY, Éric VILLEMONTE DE LA CLERGERIE, Djamé SEDDAH, Benoît SAGOT (2019)
 - [mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer](https://arxiv.org/abs/2010.11934) de Linting XUE, Noah CONSTANT, Adam ROBERTS, Mihir KALE, Rami AL-RFOU, Aditya SIDDHANT, Aditya BARUA et Colin RAFFEL (2021)
 - [Multilingual Denoising Pre-training for Neural Machine Translation](https://arxiv.org/abs/2001.08210) de Yinhan LIU, Jiatao GU, Naman GOYAL, Xian LI, Sergey EDUNOV, Marjan GHAZVININEJAD, Mike LEWIS et Luke ZETTLEMOYER (2020)
 - [Generative Language Models for Paragraph-Level Question Generation](https://arxiv.org/abs/2210.03992) de Asahi USHIO, Fernando ALVA-MANCHEGO et Jose CALACHO-COLLADOS (2022)
 - [MultiUN: A Multilingual Corpus from United Nation Documents](http://www.lrec-conf.org/proceedings/lrec2010/pdf/686_Paper.pdf) d'Andreas EISELE et Yu CHEN (2010)
-- [Encoder vs Decoder: Comparative Analysis of Encoder and Decoder Language Models on Multilingual NLU Tasks](https://arxiv.org/abs/2406.13469) de Dan Saattrup NIELSEN, Kenneth ENEVOLDSEN et Peter SCHNEIDER-KAMP (2024)
-- [KOBEST: Korean Balanced Evaluation of Significant Tasks](https://arxiv.org/abs/2204.04541) de Dohyeong KIM, Myeongjun JANG, Deuk Sin KWON et Eric DAVIS (2022)
+- [Abstract Meaning Representation Parser Development for Cross-lingual Indonesian-English with BART, Input Concatenation, and Dataset Augmentation](https://www.proquest.com/openview/35665f25b9bef718ecf37f666fb8dabd/1?pq-origsite=gscholar&cbl=316223) de Moch Nafkhan ALZAMZAMI et Masayu Leylia KHODRA (2024)
+- [An Analysis of BPE Vocabulary Trimming in Neural Machine Translation](https://aclanthology.org/2024.insights-1.7/) de Marco COGNETTA, Tatsuya HIRAOKA, Rico SENNRICH, Yuval PINTER et Naoaki OKAZAKI (2024)
 - [Granite 4.0 Language Models](https://github.com/ibm-granite/granite-4.0-language-models) d'IBM Research (2025)
 - [Qwen3 Technical Report](https://arxiv.org/abs/2505.09388) de Qwen Team (2025)
 - [Gemma 3 Technical Report](https://arxiv.org/abs/2503.19786) de Gemma Team, Google DeepMind (2025)
 - [SmolLM3: smol, multilingual, long-context reasoner](https://huggingface.co/blog/smollm3) de Elie BAKOUCH, Loubna BEN ALLAL, Anton LOZHKOV, Nouamane TAZI, Lewis TUNSTALL, Carlos Miguel PATIÑO, Edward BEECHING, Aymeric ROUCHER, Aksel Joonas REEDI, Quentin GALLOUÉDEC, Kashif RASUL, Nathan HABIB, Clémentine FOURRIER, Hynek KYDLÍČEK, Guilherme PENEDO, Hugo LARCHER, Mathieu MORLON, Vaibhav SRIVASTAV, Joshua LOCHNER, Xuan-Son NGUYEN, Colin RAFFEL, Leandro VON WERRA et Thomas WOLF (2025)
+- [Encoder vs Decoder: Comparative Analysis of Encoder and Decoder Language Models on Multilingual NLU Tasks](https://arxiv.org/abs/2406.13469) de Dan Saattrup NIELSEN, Kenneth ENEVOLDSEN et Peter SCHNEIDER-KAMP (2024)
+- [KOBEST: Korean Balanced Evaluation of Significant Tasks](https://arxiv.org/abs/2204.04541) de Dohyeong KIM, Myeongjun JANG, Deuk Sin KWON et Eric DAVIS (2022)
+- [Fanar: An Arabic-Centric Multimodal Generative AI Platform](https://arxiv.org/abs/2501.13944) de Fanar Team (2025)
 - [Qwen3.5: Accelerating Productivity with Native Multimodal Agents](https://qwen.ai/blog?id=qwen3.5) de Qwen Team (2026)
+- [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251) de Said TAGHADOUINI, Adrien CAVAILLÈS et Baptiste AUBERTIN (2026)
 - [clip-ViT-B-32-multilingual-v1](https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1) de REIMERS et GUREVYCH (2021) 
 - [Meta CLIP 2: A Worldwide Scaling Recipe](https://arxiv.org/abs/2507.22062) de Yung-Sung CHUANG, Yang LI, Dong WANG, Ching-Feng YEH, Kehan LYU, Ramya RAGHAVENDRA, James GLASS, Lifei HUANG, Jason WESTON, Luke ZETTLEMOYER, Xinlei CHEN, Zhuang LIU, Saining XIE, Wen-tau YIH, Shang-Wen LI et Hu XU (2025)
 - [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) d'Alec RADFORD, Jong Wook KIM, Chris HALLACY, Aditya RAMESH, Gabriel GOH, Sandhini AGARWAL, Girish SASTRY, Amanda ASKELL, Pamela MISHKIN, Jack CLARK, Gretchen KRUEGER et Ilya SUTSKEVER (2021)
 - [Microsoft COCO: Common Objects in Context](https://arxiv.org/abs/1405.0312) de Tsung-Yi LIN, Michael MAIRE, Serge BELONGIE, Lubomir BOURDEV, Ross GIRSHICK, James HAYS, Pietro PERONA, Deva RAMANAN, C. Lawrence ZITNICK et Piotr DOLLÁR (2014)
 - [SAM3-LiteText: An Anatomical Study of the SAM3 Text Encoder for Efficient Vision-Language Segmentation](https://arxiv.org/abs/2602.12173) de Chengxi ZENG, Yuxuan JIANG, Ge GAO, Shuai WANG, Duolikun DANIER, Bin ZHU, Stevan RUDINAC, David BULL et Fan ZHANG (2026)
+- [Cross-Tokenizer Likelihood Scoring Algorithms for Language Model Distillation](https://arxiv.org/abs/2512.14954) de Buu PHAN, Ashish KHISTI et Karen ULLRICH (2025)
 - [Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356) d'Alec RADFORD, Jong Wook KIM, Tao XU, Greg BROCKMAN, Christine MCLEAVEY, Ilya SUTSKEVER (2022)
+- [VocabTailor: Dynamic Vocabulary Selection for Downstream Tasks in Small Language Models](https://arxiv.org/abs/2508.15229) de Hanling ZHANG, Yayu ZHOU, Tongcheng FANG, Zhihang YUAN, Guohao DAI, Wanli OUYANG et Yu WANG (2025)
 - [Mitigating Language-Dependent Ethnic Bias in BERT](https://aclanthology.org/2021.emnlp-main.42/) de Jaimeen AHN et Alice OH (2021)
   
 <br><br><br>
