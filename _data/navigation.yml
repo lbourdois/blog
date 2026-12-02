@@ -70,23 +70,23 @@ sidebar-sample:
       - title: "LE REFORMER"
         url: /nlp/Reformer/
   - title: SUJETS TRANSVERSES
-      children:
-        - title: "PRÉTRAITEMENT ET TOKENIZERS"
-          url: /nlp/Les-tokenizers/
-        - title: "TACHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
-          url: /nlp/Taches-et-jeux-de-donnees-en-NLP/
-        - title: "L'AUGMENTATION DE DONNÉES EN NLP"
-          url: /nlp/Data-augmentation-in-NLP/
-          - title: "L'ÉVALUATION DES LLM"
-          url: /nlp/Guide-Evaluation-LLM/
+    children:
+      - title: "PRÉTRAITEMENT ET TOKENIZERS"
+        url: /nlp/Les-tokenizers/
+      - title: "TACHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
+        url: /nlp/Taches-et-jeux-de-donnees-en-NLP/
+      - title: "L'AUGMENTATION DE DONNÉES EN NLP"
+        url: /nlp/Data-augmentation-in-NLP/
+        - title: "L'ÉVALUATION DES LLM"
+        url: /nlp/Guide-Evaluation-LLM/
   - title: DU LLM AUX AGENTS
-        children:
-          - title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
-            url: /nlp/LLM_raisonnement/
-          - title: "UN GUIDE VISUEL SUR LES HARNAIS D’AGENTS"
-            url: /nlp/Harnais_agents/
-          - title: "UN GUIDE VISUEL SUR LES AGENTS"
-            url: /nlp/LLM_Agents/
+    children:
+      - title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
+        url: /nlp/LLM_raisonnement/
+      - title: "UN GUIDE VISUEL SUR LES HARNAIS D’AGENTS"
+        url: /nlp/Harnais_agents/
+      - title: "UN GUIDE VISUEL SUR LES AGENTS"
+        url: /nlp/LLM_Agents/
     
 sidebar-ssl-images:
   - title: TACHES DE PRETEXTE EN VISION
