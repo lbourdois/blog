@@ -1,5 +1,7 @@
 ---
 title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
+categories:
+  - NLP
 tags:
   - NLP
   - Reasoning LLM
