@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 1252" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1376" height="1252" fill="#fff"/>
+<circle cx="278" cy="38" r="26" fill="#1a3b71"/><text x="278" y="49" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<rect x="331" y="22" width="108" height="32" fill="#1a3b71"/>
+<rect x="335" y="26" width="33" height="24" fill="#48628d"/>
+<rect x="369" y="26" width="33" height="24" fill="#d1d8e3"/>
+<rect x="403" y="26" width="33" height="24" fill="#48628d"/>
+<rect x="146" y="106" width="440" height="584" fill="#fafdff" stroke="#3a87a3" stroke-width="4"/>
+<line x1="385" y1="54" x2="385" y2="332" stroke="#111" stroke-width="4"/>
+<path d="M385,132 L188,132 L188,352 L350,352" fill="none" stroke="#111" stroke-width="4"/><path d="M364,352 L349,344 L349,360 Z" fill="#111"/>
+<rect x="266" y="166" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="390.0" y="196" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<rect x="226" y="222" width="316" height="88" rx="8" fill="#caf4c1" stroke="#000" stroke-width="4"/><text x="384.0" y="260" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Auto-attention</text><text x="384.0" y="293" text-anchor="middle" font-size="29" font-weight="700" fill="#111">masquée</text>
+<circle cx="186" cy="261" r="26" fill="#45b52e"/><text x="186" y="272" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<circle cx="385" cy="352" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M375,352 L395,352 M385,342 L385,362" stroke="#111" stroke-width="4"/>
+<line x1="385" y1="372" x2="385" y2="615" stroke="#111" stroke-width="4"/>
+<path d="M385,388 L668,388 L668,635 L420,635" fill="none" stroke="#111" stroke-width="4"/><path d="M406,635 L421,627 L421,643 Z" fill="#111"/>
+<rect x="266" y="398" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="390.0" y="428" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<circle cx="270" cy="469" r="26" fill="#f6ae78"/><text x="270" y="480" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<rect x="306" y="450" width="156" height="40" rx="8" fill="#f6d8c2" stroke="#000" stroke-width="3"/><text x="384.0" y="480" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Routeur</text>
+<rect x="82" y="506" width="564" height="92" fill="#fef5ff" stroke="#d39bfa" stroke-width="3.5" stroke-dasharray="9 7"/>
+<rect x="98" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="160.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="234" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="296.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 2</text>
+<rect x="370" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="432.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 3</text>
+<rect x="506" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="568.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 4</text>
+<circle cx="385" cy="635" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M375,635 L395,635 M385,625 L385,645" stroke="#111" stroke-width="4"/>
+<line x1="385" y1="655" x2="385" y2="712" stroke="#333" stroke-width="4"/><path d="M385,728 L376,712 L394,712 Z" fill="#333"/>
+<circle cx="222" cy="761" r="26" fill="#f67777"/><text x="222" y="772" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<rect x="266" y="742" width="248" height="40" rx="8" fill="#f4c1c1" stroke="#000" stroke-width="4"/><text x="390.0" y="772" text-anchor="middle" font-size="29" font-weight="700" fill="#111">LM Head</text>
+<circle cx="982" cy="38" r="26" fill="#1a3b71"/><text x="982" y="49" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<rect x="1035" y="22" width="108" height="32" fill="#1a3b71"/>
+<rect x="1039" y="26" width="33" height="24" fill="#48628d"/>
+<rect x="1073" y="26" width="33" height="24" fill="#d1d8e3"/>
+<rect x="1107" y="26" width="33" height="24" fill="#48628d"/>
+<rect x="850" y="106" width="440" height="584" fill="#fafdff" stroke="#3a87a3" stroke-width="4"/>
+<line x1="1089" y1="54" x2="1089" y2="332" stroke="#111" stroke-width="4"/>
+<path d="M1089,132 L892,132 L892,352 L1054,352" fill="none" stroke="#111" stroke-width="4"/><path d="M1068,352 L1053,344 L1053,360 Z" fill="#111"/>
+<rect x="970" y="166" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="1094.0" y="196" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<rect x="930" y="222" width="316" height="88" rx="8" fill="#caf4c1" stroke="#000" stroke-width="4"/><text x="1088.0" y="260" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Auto-attention</text><text x="1088.0" y="293" text-anchor="middle" font-size="29" font-weight="700" fill="#111">masquée</text>
+<circle cx="890" cy="261" r="26" fill="#45b52e"/><text x="890" y="272" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<circle cx="1089" cy="352" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M1079,352 L1099,352 M1089,342 L1089,362" stroke="#111" stroke-width="4"/>
+<line x1="1089" y1="372" x2="1089" y2="615" stroke="#111" stroke-width="4"/>
+<path d="M1089,388 L1372,388 L1372,635 L1124,635" fill="none" stroke="#111" stroke-width="4"/><path d="M1110,635 L1125,627 L1125,643 Z" fill="#111"/>
+<rect x="970" y="398" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="1094.0" y="428" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<circle cx="974" cy="469" r="26" fill="#f6ae78"/><text x="974" y="480" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<rect x="1010" y="450" width="156" height="40" rx="8" fill="#f6d8c2" stroke="#000" stroke-width="3"/><text x="1088.0" y="480" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Routeur</text>
+<rect x="786" y="506" width="564" height="92" fill="#fef5ff" stroke="#d39bfa" stroke-width="3.5" stroke-dasharray="9 7"/>
+<rect x="802" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="864.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="938" y="522" width="124" height="60" rx="8" fill="#e2c0ff" stroke="#a8a8a8" stroke-width="4"/><text x="1000.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 2</text>
+<rect x="1074" y="522" width="124" height="60" rx="8" fill="#e2c0ff" stroke="#a8a8a8" stroke-width="4"/><text x="1136.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 3</text>
+<rect x="1210" y="522" width="124" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="1272.0" y="562" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">FFNN 4</text>
+<circle cx="1089" cy="635" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M1079,635 L1099,635 M1089,625 L1089,645" stroke="#111" stroke-width="4"/>
+<line x1="1089" y1="655" x2="1089" y2="712" stroke="#333" stroke-width="4"/><path d="M1089,728 L1080,712 L1098,712 Z" fill="#333"/>
+<circle cx="926" cy="761" r="26" fill="#f67777"/><text x="926" y="772" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<rect x="970" y="742" width="248" height="40" rx="8" fill="#f4c1c1" stroke="#000" stroke-width="4"/><text x="1094.0" y="772" text-anchor="middle" font-size="29" font-weight="700" fill="#111">LM Head</text>
+<circle cx="30" cy="549" r="26" fill="#c682ff"/><text x="30" y="560" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<circle cx="862" cy="633" r="24" fill="#c682ff"/><text x="862" y="643" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4a</text>
+<circle cx="998" cy="633" r="24" fill="#e9d0ff"/><text x="998" y="643" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4b</text>
+<circle cx="1162" cy="633" r="24" fill="#e9d0ff"/><text x="1162" y="643" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4c</text>
+<circle cx="1273" cy="633" r="24" fill="#c682ff"/><text x="1273" y="643" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4d</text>
+<line x1="725" y1="20" x2="725" y2="1140" stroke="#ccc" stroke-width="3"/>
+<text x="382" y="908" text-anchor="middle" font-size="44" font-weight="700" fill="#111">Paramètres épars</text>
+<text x="1070" y="908" text-anchor="middle" font-size="44" font-weight="700" fill="#111">Paramètres actifs</text>
+<line x1="624" y1="896" x2="836" y2="896" stroke="#111" stroke-width="3.5"/><path d="M850,896 L835,888 L835,904 Z" fill="#111"/>
+<text x="382" y="955" text-anchor="middle" font-size="34" fill="#555">(<tspan font-weight="700">chargement</tspan> du modèle)</text>
+<text x="1070" y="955" text-anchor="middle" font-size="34" fill="#555">(<tspan font-weight="700">utilisation</tspan> du modèle)</text>
+<circle cx="158" cy="1005" r="26" fill="#1a3b71"/><text x="158" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="204.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="250" cy="1005" r="26" fill="#45b52e"/><text x="250" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="294.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="338" cy="1005" r="26" fill="#f6ae78"/><text x="338" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="384.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="430" cy="1005" r="26" fill="#c682ff"/><text x="430" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<text x="476.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="522" cy="1005" r="26" fill="#f67777"/><text x="522" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<circle cx="826" cy="1005" r="26" fill="#1a3b71"/><text x="826" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="872.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="918" cy="1005" r="26" fill="#45b52e"/><text x="918" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="962.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="1006" cy="1005" r="26" fill="#f6ae78"/><text x="1006" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="1050.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="1094" cy="1005" r="26" fill="#c682ff"/><text x="1094" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<text x="1140.0" y="1017" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="1186" cy="1005" r="26" fill="#f67777"/><text x="1186" y="1016" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<path d="M430,1044 L430,1068 M252,1080 L252,1068 L610,1068 L610,1080" fill="none" stroke="#111" stroke-width="3.5" stroke-dasharray="3 4"/>
+<path d="M1092,1044 L1092,1068 M1004,1080 L1004,1068 L1180,1068 L1180,1080" fill="none" stroke="#111" stroke-width="3.5" stroke-dasharray="3 4"/>
+<circle cx="290" cy="1110" r="26" fill="#c682ff"/><text x="290" y="1120" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4a</text>
+<circle cx="384" cy="1110" r="26" fill="#c682ff"/><text x="384" y="1120" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4b</text>
+<circle cx="478" cy="1110" r="26" fill="#c682ff"/><text x="478" y="1120" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4c</text>
+<circle cx="570" cy="1110" r="26" fill="#c682ff"/><text x="570" y="1120" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4d</text>
+<text x="337" y="1122" text-anchor="middle" font-size="36" fill="#111">+</text>
+<text x="431" y="1122" text-anchor="middle" font-size="36" fill="#111">+</text>
+<text x="524" y="1122" text-anchor="middle" font-size="36" fill="#111">+</text>
+<circle cx="1050" cy="1106" r="26" fill="#c682ff"/><text x="1050" y="1116" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4a</text>
+<circle cx="1146" cy="1106" r="26" fill="#c682ff"/><text x="1146" y="1116" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4d</text>
+<text x="1098" y="1118" text-anchor="middle" font-size="36" fill="#111">+</text>
+<text x="424" y="1172" text-anchor="middle" font-size="31" font-style="italic" fill="#555"><tspan font-weight="700">4</tspan> experts <tspan font-weight="700">chargés</tspan></text>
+<text x="1088" y="1168" text-anchor="middle" font-size="31" font-style="italic" fill="#555"><tspan font-weight="700">2</tspan> experts <tspan font-weight="700">utilisés</tspan></text>
+</svg>

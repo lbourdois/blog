@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 988" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1376" height="988" fill="#fff"/>
+<image href="data:image/png;base64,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" x="0" y="0" width="64" height="64" preserveAspectRatio="none" />
+<text x="66" y="58" font-size="46" font-weight="700" fill="#f2672b">ixtral 8×7B</text>
+<circle cx="278" cy="118" r="26" fill="#1a3b71"/><text x="278" y="129" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<rect x="331" y="102" width="108" height="32" fill="#1a3b71"/>
+<rect x="335" y="106" width="33" height="24" fill="#48628d"/>
+<rect x="369" y="106" width="33" height="24" fill="#d1d8e3"/>
+<rect x="403" y="106" width="33" height="24" fill="#48628d"/>
+<rect x="146" y="186" width="440" height="584" fill="#fafdff" stroke="#3a87a3" stroke-width="4"/>
+<line x1="385" y1="134" x2="385" y2="412" stroke="#111" stroke-width="4"/>
+<path d="M385,212 L188,212 L188,432 L350,432" fill="none" stroke="#111" stroke-width="4"/><path d="M364,432 L349,424 L349,440 Z" fill="#111"/>
+<rect x="266" y="246" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="390.0" y="276" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<rect x="226" y="302" width="316" height="88" rx="8" fill="#caf4c1" stroke="#000" stroke-width="4"/><text x="384.0" y="340" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Auto-attention</text><text x="384.0" y="373" text-anchor="middle" font-size="29" font-weight="700" fill="#111">masquée</text>
+<circle cx="186" cy="341" r="26" fill="#45b52e"/><text x="186" y="352" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<circle cx="385" cy="432" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M375,432 L395,432 M385,422 L385,442" stroke="#111" stroke-width="4"/>
+<line x1="385" y1="452" x2="385" y2="695" stroke="#111" stroke-width="4"/>
+<path d="M385,468 L668,468 L668,715 L420,715" fill="none" stroke="#111" stroke-width="4"/><path d="M406,715 L421,707 L421,723 Z" fill="#111"/>
+<rect x="266" y="478" width="248" height="40" rx="8" fill="#f2f4c1" stroke="#8b8c6c" stroke-width="4"/><text x="390.0" y="508" text-anchor="middle" font-size="29" font-weight="700" fill="#717268">Normalisation</text>
+<circle cx="270" cy="549" r="26" fill="#f6ae78"/><text x="270" y="560" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<rect x="306" y="530" width="156" height="40" rx="8" fill="#f6d8c2" stroke="#000" stroke-width="3"/><text x="384.0" y="560" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Routeur</text>
+<text x="148" y="180" font-size="31" font-weight="700" fill="#111">Décodeur</text>
+<path d="M130,158 L68,158 L68,792 L130,792" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="3 4"/>
+<text x="30" y="524" text-anchor="middle" font-size="31" font-weight="700" fill="#111">x32</text>
+<rect x="82" y="586" width="576" height="92" fill="#fef5ff" stroke="#d39bfa" stroke-width="3.5" stroke-dasharray="9 7"/>
+<rect x="94" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="125.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<rect x="164" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="195.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<rect x="234" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="265.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<rect x="304" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="335.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<rect x="374" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="405.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<rect x="444" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="475.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">6</text>
+<rect x="514" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="545.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">7</text>
+<rect x="584" y="602" width="62" height="60" rx="8" fill="#c682ff" stroke="#000" stroke-width="4"/><text x="615.0" y="643" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">8</text>
+<circle cx="118" cy="533" r="26" fill="#c682ff"/><text x="118" y="544" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<circle cx="385" cy="715" r="20" fill="#fff" stroke="#111" stroke-width="4"/><path d="M375,715 L395,715 M385,705 L385,725" stroke="#111" stroke-width="4"/>
+<line x1="385" y1="735" x2="385" y2="792" stroke="#333" stroke-width="4"/><path d="M385,808 L376,792 L394,792 Z" fill="#333"/>
+<circle cx="222" cy="841" r="26" fill="#f67777"/><text x="222" y="852" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<rect x="266" y="822" width="248" height="40" rx="8" fill="#f4c1c1" stroke="#000" stroke-width="4"/><text x="390.0" y="852" text-anchor="middle" font-size="29" font-weight="700" fill="#111">LM Head</text>
+<line x1="697" y1="20" x2="697" y2="975" stroke="#ccc" stroke-width="3"/>
+<line x1="697" y1="180" x2="1360" y2="180" stroke="#ccc" stroke-width="2"/>
+<line x1="697" y1="352" x2="1360" y2="352" stroke="#ccc" stroke-width="2"/>
+<line x1="697" y1="532" x2="1360" y2="532" stroke="#ccc" stroke-width="2"/>
+<line x1="697" y1="820" x2="1360" y2="820" stroke="#ccc" stroke-width="2"/>
+<circle cx="746" cy="38" r="26" fill="#1a3b71"/><text x="746" y="49" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="785" y="52" text-anchor="start" font-size="33" font-weight="700" fill="#111" >Enchâssements</text>
+<text x="836" y="92" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >32000</text>
+<text x="905" y="92" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="963" y="92" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >4096</text>
+<text x="1022" y="92" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<text x="1140" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#1a3b71" >131.072.000</text>
+<line x1="925" y1="98" x2="1002" y2="98" stroke="#111" stroke-width="2.5"/><line x1="963" y1="98" x2="963" y2="116" stroke="#111" stroke-width="2.5"/>
+<line x1="1044" y1="98" x2="1236" y2="98" stroke="#1a3b71" stroke-width="2.5"/><line x1="1134" y1="98" x2="1134" y2="116" stroke="#1a3b71" stroke-width="2.5"/>
+<text x="962" y="140" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >taille des</text>
+<text x="962" y="164" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >enchâssements</text>
+<text x="1134" y="138" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >paramètres <tspan font-weight="700">partagés</tspan></text>
+<circle cx="746" cy="213" r="26" fill="#45b52e"/><text x="746" y="224" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="785" y="228" text-anchor="start" font-size="33" font-weight="700" fill="#111" >Attention</text>
+<text x="804" y="268" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >32</text>
+<text x="843" y="268" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="949" y="268" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >41.943.040</text>
+<text x="1062" y="268" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<text x="1190" y="268" text-anchor="middle" font-size="32" font-weight="700" fill="#45b52e" >1.342.177.280</text>
+<line x1="786" y1="274" x2="822" y2="274" stroke="#111" stroke-width="2.5"/><line x1="805" y1="274" x2="805" y2="294" stroke="#111" stroke-width="2.5"/>
+<line x1="866" y1="274" x2="1032" y2="274" stroke="#111" stroke-width="2.5"/><line x1="946" y1="274" x2="946" y2="294" stroke="#111" stroke-width="2.5"/>
+<line x1="1082" y1="274" x2="1297" y2="274" stroke="#45b52e" stroke-width="2.5"/><line x1="1174" y1="274" x2="1174" y2="294" stroke="#45b52e" stroke-width="2.5"/>
+<text x="806" y="316" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >blocs décodeur</text>
+<text x="806" y="340" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >répétés</text>
+<text x="944" y="316" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >(q, k, v)</text>
+<text x="1166" y="312" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >paramètres <tspan font-weight="700">partagés</tspan></text>
+<circle cx="746" cy="388" r="26" fill="#f6ae78"/><text x="746" y="399" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="785" y="404" text-anchor="start" font-size="33" font-weight="700" fill="#111" >Routeur</text>
+<text x="794" y="444" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >8</text>
+<text x="822" y="444" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="882" y="444" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >4096</text>
+<text x="952" y="444" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<text x="1026" y="444" text-anchor="middle" font-size="32" font-weight="700" fill="#fbb27c" >32.768</text>
+<line x1="786" y1="450" x2="802" y2="450" stroke="#111" stroke-width="2.5"/><line x1="794" y1="450" x2="794" y2="470" stroke="#111" stroke-width="2.5"/>
+<line x1="972" y1="450" x2="1080" y2="450" stroke="#fbb27c" stroke-width="2.5"/><line x1="1030" y1="450" x2="1030" y2="470" stroke="#fbb27c" stroke-width="2.5"/>
+<text x="794" y="492" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >nb d'experts</text>
+<text x="1022" y="488" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >paramètres <tspan font-weight="700">partagés</tspan></text>
+<circle cx="746" cy="588" r="26" fill="#c682ff"/><text x="746" y="599" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<text x="785" y="604" text-anchor="start" font-size="33" font-weight="700" fill="#111" >Experts</text>
+<text x="1220" y="604" text-anchor="middle" font-size="22" font-weight="400" fill="#111" >paramètres <tspan font-weight="700">totaux</tspan></text>
+<text x="794" y="644" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >8</text>
+<text x="822" y="644" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="947" y="644" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >5.637.144.576</text>
+<text x="1078" y="644" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<rect x="1094" y="612" width="252" height="40" fill="none" stroke="#111" stroke-width="3.5"/>
+<text x="1220" y="644" text-anchor="middle" font-size="31" font-weight="700" fill="#a842fd" >45.097.156.608</text>
+<line x1="786" y1="650" x2="802" y2="650" stroke="#111" stroke-width="2.5"/><line x1="794" y1="650" x2="794" y2="670" stroke="#111" stroke-width="2.5"/>
+<text x="794" y="692" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >nb d'experts</text>
+<text x="1220" y="708" text-anchor="middle" font-size="22" font-weight="400" fill="#111" >paramètres <tspan font-weight="700">actifs</tspan></text>
+<text x="794" y="748" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >2</text>
+<text x="822" y="748" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="947" y="748" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >5.637.144.576</text>
+<text x="1078" y="748" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<rect x="1094" y="716" width="252" height="40" fill="none" stroke="#111" stroke-width="3.5"/>
+<text x="1220" y="748" text-anchor="middle" font-size="31" font-weight="700" fill="#c682ff" >11.274.289.152</text>
+<line x1="786" y1="754" x2="802" y2="754" stroke="#111" stroke-width="2.5"/><line x1="794" y1="754" x2="794" y2="774" stroke="#111" stroke-width="2.5"/>
+<line x1="843" y1="754" x2="1051" y2="754" stroke="#111" stroke-width="2.5"/><line x1="938" y1="754" x2="938" y2="774" stroke="#111" stroke-width="2.5"/>
+<text x="794" y="796" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >nb d'experts</text>
+<text x="938" y="796" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >taille d'un expert</text>
+<circle cx="746" cy="868" r="26" fill="#f67777"/><text x="746" y="879" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">5</text>
+<text x="785" y="884" text-anchor="start" font-size="33" font-weight="700" fill="#111" >LM Head</text>
+<text x="836" y="924" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >32000</text>
+<text x="905" y="924" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >×</text>
+<text x="963" y="924" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >4096</text>
+<text x="1032" y="924" text-anchor="middle" font-size="32" font-weight="400" fill="#111" >=</text>
+<text x="1149" y="924" text-anchor="middle" font-size="32" font-weight="700" fill="#f67777" >131.072.000</text>
+<line x1="1052" y1="930" x2="1246" y2="930" stroke="#f67777" stroke-width="2.5"/><line x1="1150" y1="930" x2="1150" y2="948" stroke="#f67777" stroke-width="2.5"/>
+<text x="1142" y="968" text-anchor="middle" font-size="20" font-weight="400" fill="#555" >paramètres <tspan font-weight="700">partagés</tspan></text>
+</svg>

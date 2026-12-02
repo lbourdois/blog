@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1248 764" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#333"/></marker>
+    <marker id="arg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#999"/></marker>
+    <marker id="ark" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+  </defs>
+  <rect width="1248" height="764" fill="#fff"/>
+<text x="18" y="52" font-size="36" font-weight="700" fill="#111">Décodeur</text>
+<text x="18" y="90" font-size="28" fill="#111">(modèle <tspan font-weight="700" fill="#a020f0">dense</tspan>)</text>
+<rect x="10" y="105" width="440" height="585" fill="#f5fbfe" stroke="#3a8aa8" stroke-width="3"/>
+<line x1="248" y1="48" x2="248" y2="75" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/><line x1="248" y1="75" x2="248" y2="712" stroke="#333" stroke-width="3" marker-end="url(#ar)"/><line x1="248" y1="735" x2="248" y2="762" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/>
+<path d="M248,130 H64 Q52,130 52,142 V340 Q52,352 64,352 H222" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ark)"/>
+<path d="M248,414 H64 Q52,414 52,426 V623 Q52,635 64,635 H222" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ark)"/>
+<circle cx="248" cy="352" r="18" fill="#fff" stroke="#111" stroke-width="3"/><text x="248" y="361" text-anchor="middle" font-size="28" font-weight="700" fill="#111">+</text>
+<circle cx="248" cy="635" r="18" fill="#fff" stroke="#111" stroke-width="3"/><text x="248" y="644" text-anchor="middle" font-size="28" font-weight="700" fill="#111">+</text>
+<rect x="128" y="167" width="250" height="38" rx="8" fill="#f4f4c6" stroke="#333" stroke-width="2.5"/><text x="253" y="195" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Normalisation</text>
+<rect x="128" y="450" width="250" height="38" rx="8" fill="#f4f4c6" stroke="#333" stroke-width="2.5"/><text x="253" y="478" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Normalisation</text>
+<rect x="90" y="222" width="318" height="88" rx="8" fill="#ccf0c4" stroke="#333" stroke-width="2.5"/><text x="249" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#555">Auto-attention</text><text x="249" y="293" text-anchor="middle" font-size="28" font-weight="700" fill="#555">masquée</text>
+<rect x="130" y="522" width="248" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"/><text x="254" y="564" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">FFNN</text>
+<text x="730" y="52" font-size="36" font-weight="700" fill="#111">Décodeur</text>
+<text x="730" y="90" font-size="28" fill="#111">(modèle <tspan font-weight="700" fill="#a020f0">épars</tspan>)</text>
+<rect x="722" y="105" width="440" height="585" fill="#f5fbfe" stroke="#3a8aa8" stroke-width="3"/>
+<line x1="960" y1="48" x2="960" y2="75" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/><line x1="960" y1="75" x2="960" y2="712" stroke="#333" stroke-width="3" marker-end="url(#ar)"/><line x1="960" y1="735" x2="960" y2="762" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/>
+<path d="M960,130 H776 Q764,130 764,142 V340 Q764,352 776,352 H934" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ark)"/>
+<path d="M960,414 H1231 Q1243,414 1243,426 V623 Q1243,635 1231,635 H986" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ark)"/>
+<circle cx="960" cy="352" r="18" fill="#fff" stroke="#111" stroke-width="3"/><text x="960" y="361" text-anchor="middle" font-size="28" font-weight="700" fill="#111">+</text>
+<circle cx="960" cy="635" r="18" fill="#fff" stroke="#111" stroke-width="3"/><text x="960" y="644" text-anchor="middle" font-size="28" font-weight="700" fill="#111">+</text>
+<rect x="840" y="167" width="250" height="38" rx="8" fill="#f4f4c6" stroke="#333" stroke-width="2.5"/><text x="965" y="195" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Normalisation</text>
+<rect x="840" y="450" width="250" height="38" rx="8" fill="#f4f4c6" stroke="#333" stroke-width="2.5"/><text x="965" y="478" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Normalisation</text>
+<rect x="802" y="222" width="318" height="88" rx="8" fill="#ccf0c4" stroke="#333" stroke-width="2.5"/><text x="961" y="258" text-anchor="middle" font-size="28" font-weight="700" fill="#555">Auto-attention</text><text x="961" y="293" text-anchor="middle" font-size="28" font-weight="700" fill="#555">masquée</text>
+<rect x="657" y="503" width="568" height="95" rx="8" fill="#fbeeff" stroke="#c77dff" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="672" y="520" width="125" height="62" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"/><text x="734.5" y="561" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="808" y="520" width="125" height="62" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"/><text x="870.5" y="561" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">FFNN 2</text>
+<rect x="945" y="520" width="125" height="62" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"/><text x="1007.5" y="561" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">FFNN 3</text>
+<rect x="1082" y="520" width="125" height="62" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"/><text x="1144.5" y="561" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">FFNN 4</text>
+<text x="468" y="392" font-size="23" fill="#111">Remplacer le</text>
+<text x="468" y="422" font-size="23" fill="#111"><tspan font-weight="700">FFNN</tspan> par</text>
+<text x="468" y="452" font-size="23" fill="#111"><tspan font-weight="700">plusieurs FFNN</tspan>,</text>
+<text x="468" y="482" font-size="23" fill="#111">chacun étant</text>
+<text x="468" y="512" font-size="23" fill="#111">un « <tspan font-weight="700" font-style="italic">expert</tspan> ».</text>
+<line x1="472" y1="552" x2="636" y2="552" stroke="#111" stroke-width="5" marker-end="url(#ark)"/>
+</svg>

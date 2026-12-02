@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 916 372" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect width="916" height="372" fill="#fff"/>
+<line x1="274" y1="163" x2="447" y2="163" stroke="#111" stroke-width="3.5"/>
+<rect x="277" y="33" width="26" height="130" fill="#f4d7c1" stroke="#222" stroke-width="2.2"/>
+<text x="290" y="26" text-anchor="middle" font-size="22" font-weight="700" fill="#111">0,8</text>
+<rect x="312" y="110" width="26" height="53" fill="#fbf1e9" stroke="#222" stroke-width="2.2"/>
+<text x="325" y="103" text-anchor="middle" font-size="22" font-weight="700" fill="#111">0,2</text>
+<rect x="347" y="132" width="26" height="31" fill="#fdf7f3" stroke="#222" stroke-width="2.2"/>
+<text x="360" y="125" text-anchor="middle" font-size="22" font-weight="700" fill="#111">0,1</text>
+<rect x="382" y="153" width="26" height="10" fill="#fdf7f3" stroke="#222" stroke-width="2.2"/>
+<text x="395" y="146" text-anchor="middle" font-size="19" font-weight="700" fill="#111">0,05</text>
+<rect x="417" y="110" width="26" height="53" fill="#fbefe6" stroke="#222" stroke-width="2.2"/>
+<text x="430" y="103" text-anchor="middle" font-size="22" font-weight="700" fill="#111">0,2</text>
+<text x="188" y="202" font-size="33" font-weight="700" fill="#9e08a1">CV <tspan font-weight="400" fill="#444">(</tspan> <tspan fill="#a14a08">Importance</tspan> <tspan font-weight="400" fill="#444">)</tspan></text>
+<text x="505" y="206" text-anchor="middle" font-size="46" font-weight="700" fill="#555">=</text>
+<text x="560" y="190" text-anchor="middle" font-size="31" font-weight="700" fill="#111">0,30</text>
+<line x1="524" y1="200" x2="596" y2="200" stroke="#111" stroke-width="3"/>
+<text x="560" y="242" text-anchor="middle" font-size="31" font-weight="700" fill="#111">0,27</text>
+<text x="625" y="206" text-anchor="middle" font-size="46" font-weight="700" fill="#555">=</text>
+<text x="660" y="202" font-size="31" font-weight="700" fill="#9e08a1">1,11</text>
+<path d="M350,227 V273 H688 V227" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="520" y="312" text-anchor="middle" font-size="25" fill="#222">Une variance <tspan font-weight="700">forte</tspan> de l'<tspan font-weight="700" fill="#a14a08">importance</tspan></text>
+<text x="520" y="346" text-anchor="middle" font-size="25" fill="#222">des experts donne un <tspan font-weight="700" fill="#9e08a1">CV</tspan> <tspan font-weight="700">élevé</tspan></text>
+</svg>

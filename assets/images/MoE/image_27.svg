@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1164 496" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker></defs>
+<rect width="1164" height="496" fill="#fff"/>
+<text x="336" y="42" text-anchor="middle" font-size="28" font-weight="400" fill="#555" font-style="italic">distribution de probabilité</text>
+<text x="336" y="82" text-anchor="middle" font-size="28" font-weight="400" fill="#555" font-style="italic">par expert</text>
+<rect x="237" width="34" fill="#f2d6c1" stroke="#333" stroke-width="1.5" y="113" height="174"/>
+<rect x="381" width="34" fill="#fbf0e8" stroke="#333" stroke-width="1.5" y="155" height="132"/>
+<text x="302" y="276" text-anchor="middle" font-size="22" font-weight="700" fill="#d9480f">0</text>
+<text x="350" y="276" text-anchor="middle" font-size="22" font-weight="700" fill="#d9480f">0</text>
+<line x1="228" y1="287" x2="424" y2="287" stroke="#111" stroke-width="3"/>
+<text x="865" y="80" text-anchor="middle" font-size="22" font-weight="400" fill="#555" font-style="italic">(mise à jour)</text>
+<text x="868" y="125" text-anchor="middle" font-size="34" font-weight="400" fill="#555" font-style="italic">sortie</text>
+<rect x="797.0" y="140.0" width="46.0" height="46.0" fill="#dde3fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="843.0" y="140.0" width="46.0" height="46.0" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/><rect x="889.0" y="140.0" width="46.0" height="46.0" fill="#7091fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="797.0" y="186.0" width="46.0" height="46.0" fill="#7091fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="843.0" y="186.0" width="46.0" height="46.0" fill="#dde3fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="889.0" y="186.0" width="46.0" height="46.0" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/>
+<rect x="797" y="232" width="46" height="46" fill="#fff" stroke="#4a5aa0" stroke-width="1.5"/>
+<text x="820" y="261" text-anchor="middle" font-size="19" font-weight="700" fill="#111">-∞</text>
+<rect x="843" y="232" width="46" height="46" fill="#fff" stroke="#4a5aa0" stroke-width="1.5"/>
+<text x="866" y="261" text-anchor="middle" font-size="19" font-weight="700" fill="#111">-∞</text>
+<rect x="889" y="232" width="46" height="46" fill="#fff" stroke="#4a5aa0" stroke-width="1.5"/>
+<text x="912" y="261" text-anchor="middle" font-size="19" font-weight="700" fill="#111">-∞</text>
+<text x="272" y="355" font-size="54" font-weight="700" text-anchor="start"><tspan fill="#f2d6c1" stroke="#333" stroke-width="1.8">G</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<text x="465" y="355" text-anchor="middle" font-size="54" font-weight="700" fill="#444">=</text>
+<text x="640" y="355" text-anchor="middle" font-size="54" font-weight="700" fill="#3c3c3c">Softmax</text>
+<text x="777" y="355" font-size="72" font-weight="200" fill="#555" text-anchor="middle">(</text>
+<text x="803" y="355" font-size="54" font-weight="700" text-anchor="start"><tspan fill="#4b5a9e">H’</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<text x="968" y="355" font-size="72" font-weight="200" fill="#555" text-anchor="middle">)</text>
+<path d="M213,348 V388 H430 V348" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="3 6"/>
+<g><text x="332" y="430" text-anchor="middle" font-size="22" fill="#111">fixe à <tspan font-weight="700">0</tspan> les probabilités de tous les experts</text><text x="332" y="466" text-anchor="middle" font-size="22" fill="#111">sauf les <tspan font-style="italic">k</tspan> (<tspan font-weight="700" fill="#8a1b7f">2</tspan>) premiers</text></g>
+</svg>

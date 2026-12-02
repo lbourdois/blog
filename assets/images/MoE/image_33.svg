@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 916 312" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect width="916" height="312" fill="#fff"/>
+<text x="14" y="172" font-size="32" font-weight="700" fill="#30a108">Perte auxiliaire</text>
+<text x="300" y="176" text-anchor="middle" font-size="46" font-weight="700" fill="#555">=</text>
+<path d="M326,148 V136 H512 V148" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="420" y="84" text-anchor="middle" font-size="19" fill="#555">(constant)</text>
+<text x="420" y="118" text-anchor="middle" font-size="26" fill="#222">facteur d'échelle</text>
+<text x="338" y="172" font-size="31" fill="#222">w</text>
+<text x="360" y="192" font-size="22" font-style="italic" fill="#555">importance</text>
+<text x="549" y="182" text-anchor="middle" font-size="40" font-weight="700" fill="#555">*</text>
+<text x="588" y="172" font-size="32" font-weight="700" fill="#9e08a1">CV <tspan font-weight="400" fill="#444">(</tspan> <tspan fill="#a14a08">Importance</tspan> <tspan font-weight="400" fill="#444">)</tspan></text>
+<text x="862" y="148" font-size="20" font-weight="700" fill="#111">2</text>
+<line x1="663" y1="138" x2="834" y2="138" stroke="#111" stroke-width="3.5"/>
+<rect x="665" y="8" width="26" height="130" fill="#f4d7c1" stroke="#222" stroke-width="2.2"/>
+<rect x="700" y="85" width="26" height="53" fill="#fdf7f3" stroke="#222" stroke-width="2.2"/>
+<rect x="735" y="107" width="26" height="31" fill="#fefbf9" stroke="#222" stroke-width="2.2"/>
+<rect x="770" y="128" width="26" height="10" fill="#fdf7f3" stroke="#222" stroke-width="2.2"/>
+<rect x="805" y="85" width="26" height="53" fill="#fbefe6" stroke="#222" stroke-width="2.2"/>
+<path d="M162,212 V246 H742 V212" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="452" y="276" text-anchor="middle" font-size="20" fill="#222">Une forte variance de l'<tspan fill="#a14a08">importance des experts</tspan> (<tspan font-weight="700" fill="#9e08a1">CV</tspan>)</text>
+<text x="452" y="302" text-anchor="middle" font-size="20" fill="#222">donne une <tspan font-weight="700" fill="#30a108">perte</tspan> élevée, et inversement</text>
+</svg>

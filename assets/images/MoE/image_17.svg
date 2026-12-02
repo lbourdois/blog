@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1004 720" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#333"/></marker>
+    <marker id="arg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#999"/></marker>
+    <marker id="ark" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+  </defs>
+  <rect width="1004" height="720" fill="#fff"/>
+<line x1="502" y1="8" x2="502" y2="715" stroke="#ccc" stroke-width="3"/>
+<rect x="25" y="57" width="445" height="500" rx="10" fill="#fdf2fd" stroke="#c77dff" stroke-width="3"/>
+<line x1="240" y1="8" x2="240" y2="33" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/><line x1="240" y1="33" x2="240" y2="82" stroke="#222" stroke-width="3"/>
+<rect x="85" y="82" width="325" height="52" rx="6" fill="#f2d6c3" stroke="#555" stroke-width="3"/><text x="247" y="118" text-anchor="middle" font-size="28" font-weight="700" fill="#555">Routeur</text>
+<rect x="165" y="149" width="47" height="66" fill="#f2d6c3" stroke="#333" stroke-width="2"/><rect x="221" y="198" width="45" height="17" fill="#fff" stroke="#333" stroke-width="2"/><rect x="276" y="165" width="47" height="50" fill="#fbe9e6" stroke="#333" stroke-width="2"/><line x1="135" y1="215" x2="345" y2="215" stroke="#111" stroke-width="3"/>
+<path d="M188,215 V252 H108 V515 H218" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M240,215 V515" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M300,215 V252 H380 V515 H262" fill="none" stroke="#111" stroke-width="2.5"/>
+<circle cx="108" cy="410" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="108" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#111">×</text>
+<circle cx="240" cy="410" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="240" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#111">×</text>
+<circle cx="380" cy="410" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="380" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#111">×</text>
+<rect x="60" y="290" width="96" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#222;#d9480f;#d9480f;#222;#222" keyTimes="0;0.36;0.365;0.46;0.465;1"/><animate attributeName="stroke-width" dur="10s" repeatCount="indefinite" calcMode="discrete" values="3;3;5;5;3;3" keyTimes="0;0.36;0.365;0.46;0.465;1"/></rect><text x="108" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="192" y="290" width="96" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#222;#d9480f;#d9480f;#222;#222" keyTimes="0;0.36;0.365;0.46;0.465;1"/><animate attributeName="stroke-width" dur="10s" repeatCount="indefinite" calcMode="discrete" values="3;3;5;5;3;3" keyTimes="0;0.36;0.365;0.46;0.465;1"/></rect><text x="240" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 2</text>
+<rect x="332" y="290" width="96" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#222;#d9480f;#d9480f;#222;#222" keyTimes="0;0.36;0.365;0.46;0.465;1"/><animate attributeName="stroke-width" dur="10s" repeatCount="indefinite" calcMode="discrete" values="3;3;5;5;3;3" keyTimes="0;0.36;0.365;0.46;0.465;1"/></rect><text x="380" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 3</text>
+<circle cx="240" cy="515" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="240" y="525" text-anchor="middle" font-size="30" font-weight="700" fill="#111">+</text>
+<line x1="240" y1="535" x2="240" y2="588" stroke="#333" stroke-width="3" marker-end="url(#ar)"/><line x1="240" y1="596" x2="240" y2="618" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="248" y="682" text-anchor="middle" font-size="44" fill="#111">MoE <tspan font-weight="800">dense</tspan></text>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M240,10 L240,84" keyPoints="0;0;1;1" keyTimes="0;0.0200;0.1400;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.0200;0.1400;1"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M188,215 V252 H108 V515 H218" keyPoints="0;0;1;1" keyTimes="0;0.1800;0.6600;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.1800;0.6600;1"/></circle>
+<circle r="4" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M240,215 V515" keyPoints="0;0;1;1" keyTimes="0;0.1800;0.6600;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.1800;0.6600;1"/></circle>
+<circle r="7" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M300,215 V252 H380 V515 H262" keyPoints="0;0;1;1" keyTimes="0;0.1800;0.6600;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.1800;0.6600;1"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M240,537 L240,592" keyPoints="0;0;1;1" keyTimes="0;0.6800;0.7800;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.6800;0.7800;1"/></circle>
+<rect x="537" y="57" width="445" height="500" rx="10" fill="#fdf2fd" stroke="#c77dff" stroke-width="3"/>
+<line x1="752" y1="8" x2="752" y2="33" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/><line x1="752" y1="33" x2="752" y2="82" stroke="#222" stroke-width="3"/>
+<rect x="597" y="82" width="325" height="52" rx="6" fill="#f2d6c3" stroke="#555" stroke-width="3"/><text x="759" y="118" text-anchor="middle" font-size="28" font-weight="700" fill="#555">Routeur</text>
+<rect x="677" y="149" width="47" height="66" fill="#f2d6c3" stroke="#333" stroke-width="2"/><rect x="733" y="198" width="45" height="17" fill="#fff" stroke="#333" stroke-width="2"/><rect x="788" y="165" width="47" height="50" fill="#fbe9e6" stroke="#333" stroke-width="2"/><line x1="647" y1="215" x2="857" y2="215" stroke="#111" stroke-width="3"/>
+<path d="M700,215 V252 H620 V515 H730" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M812,215 V252 H892 V515 H774" fill="none" stroke="#111" stroke-width="2.5"/>
+<circle cx="620" cy="410" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="620" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#111">×</text>
+<circle cx="892" cy="410" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="892" y="419" text-anchor="middle" font-size="26" font-weight="700" fill="#111">×</text>
+<rect x="572" y="290" width="96" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#222;#d9480f;#d9480f;#222;#222" keyTimes="0;0.36;0.365;0.46;0.465;1"/><animate attributeName="stroke-width" dur="10s" repeatCount="indefinite" calcMode="discrete" values="3;3;5;5;3;3" keyTimes="0;0.36;0.365;0.46;0.465;1"/></rect><text x="620" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="704" y="290" width="96" height="60" rx="8" fill="#ecd8f7" stroke="#b9a3c4" stroke-width="3"/><text x="752" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 2</text>
+<rect x="844" y="290" width="96" height="60" rx="8" fill="#c77dff" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#222;#d9480f;#d9480f;#222;#222" keyTimes="0;0.36;0.365;0.46;0.465;1"/><animate attributeName="stroke-width" dur="10s" repeatCount="indefinite" calcMode="discrete" values="3;3;5;5;3;3" keyTimes="0;0.36;0.365;0.46;0.465;1"/></rect><text x="892" y="328" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">FFNN 3</text>
+<circle cx="752" cy="515" r="20" fill="#fff" stroke="#111" stroke-width="3"/><text x="752" y="525" text-anchor="middle" font-size="30" font-weight="700" fill="#111">+</text>
+<line x1="752" y1="535" x2="752" y2="588" stroke="#333" stroke-width="3" marker-end="url(#ar)"/><line x1="752" y1="596" x2="752" y2="618" stroke="#999" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="760" y="682" text-anchor="middle" font-size="44" fill="#111">MoE <tspan font-weight="800">épars</tspan></text>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M752,10 L752,84" keyPoints="0;0;1;1" keyTimes="0;0.0200;0.1400;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.0200;0.1400;1"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M700,215 V252 H620 V515 H730" keyPoints="0;0;1;1" keyTimes="0;0.1800;0.6600;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.1800;0.6600;1"/></circle>
+<circle r="7" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M812,215 V252 H892 V515 H774" keyPoints="0;0;1;1" keyTimes="0;0.1800;0.6600;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.1800;0.6600;1"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" path="M752,537 L752,592" keyPoints="0;0;1;1" keyTimes="0;0.6800;0.7800;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.6800;0.7800;1"/></circle>
+</svg>

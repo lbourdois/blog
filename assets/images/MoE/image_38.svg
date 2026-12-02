@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1104 384" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1104" height="384" fill="#fff"/>
+<defs><marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker><marker id="flr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#7a0000"/></marker></defs>
+
+<text x="185" y="32" text-anchor="middle" font-size="26" font-style="italic" fill="#555">distribution de probabilité</text>
+<text x="185" y="70" text-anchor="middle" font-size="26" font-style="italic" fill="#555">par expert</text>
+<rect x="72" y="104" width="34" height="174" fill="#f2d6c2" stroke="#333" stroke-width="2"/>
+<rect x="121" y="190" width="34" height="88" fill="#fbeee6" stroke="#333" stroke-width="2"/>
+<rect x="169" y="233" width="34" height="45" fill="#fbeee6" stroke="#333" stroke-width="2"/>
+<rect x="217" y="148" width="34" height="130" fill="#fbeee6" stroke="#333" stroke-width="2"/>
+<line x1="64" y1="278" x2="262" y2="278" stroke="#111" stroke-width="4"/>
+<text x="676" y="116" text-anchor="middle" font-size="34" font-style="italic" fill="#555">entrée</text>
+<rect x="556.0" y="132.0" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="602.6" y="132.0" width="46.6" height="46.7" fill="#dfeadf" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="649.2" y="132.0" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="695.8" y="132.0" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="742.4" y="132.0" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="556.0" y="178.7" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="602.6" y="178.7" width="46.6" height="46.7" fill="#dfeadf" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="649.2" y="178.7" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="695.8" y="178.7" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="742.4" y="178.7" width="46.6" height="46.7" fill="#dfeadf" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="556.0" y="225.4" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="602.6" y="225.4" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="649.2" y="225.4" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="695.8" y="225.4" width="46.6" height="46.7" fill="#5d9a5d" stroke="#1e5a1e" stroke-width="2"/>
+<rect x="742.4" y="225.4" width="46.6" height="46.7" fill="#aecdae" stroke="#1e5a1e" stroke-width="2"/>
+<text x="943" y="42" text-anchor="middle" font-size="31" font-style="italic" fill="#555">poids du <tspan font-weight="700" fill="#b0570a">routeur</tspan></text>
+<rect x="877.0" y="64.0" width="43" height="41.6" fill="#ffa14a" stroke="#b0570a" stroke-width="2"/>
+<rect x="920.0" y="64.0" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="963.0" y="64.0" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="877.0" y="105.6" width="43" height="41.6" fill="#fff6ee" stroke="#b0570a" stroke-width="2"/>
+<rect x="920.0" y="105.6" width="43" height="41.6" fill="#ffa14a" stroke="#b0570a" stroke-width="2"/>
+<rect x="963.0" y="105.6" width="43" height="41.6" fill="#ffa14a" stroke="#b0570a" stroke-width="2"/>
+<rect x="877.0" y="147.2" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="920.0" y="147.2" width="43" height="41.6" fill="#fff6ee" stroke="#b0570a" stroke-width="2"/>
+<rect x="963.0" y="147.2" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="877.0" y="188.8" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="920.0" y="188.8" width="43" height="41.6" fill="#ffd9b8" stroke="#b0570a" stroke-width="2"/>
+<rect x="963.0" y="188.8" width="43" height="41.6" fill="#ffa14a" stroke="#b0570a" stroke-width="2"/>
+<rect x="877.0" y="230.4" width="43" height="41.6" fill="#ffa14a" stroke="#b0570a" stroke-width="2"/>
+<rect x="920.0" y="230.4" width="43" height="41.6" fill="#fff6ee" stroke="#b0570a" stroke-width="2"/>
+<rect x="963.0" y="230.4" width="43" height="41.6" fill="#fff6ee" stroke="#b0570a" stroke-width="2"/>
+<text x="140" y="358" text-anchor="middle" font-size="54" font-weight="700" fill="#f2d6c2" stroke="#333" stroke-width="2">G</text>
+<text x="166" y="358" font-size="54" fill="#555">(</text>
+<text x="182" y="358" font-size="54" font-weight="700" fill="#2e7d1e">x</text>
+<text x="214" y="358" font-size="54" fill="#555">)</text>
+<text x="293" y="356" text-anchor="middle" font-size="54" font-weight="700" fill="#555">=</text>
+<text x="480" y="358" text-anchor="middle" font-size="58" font-weight="700" fill="#444">Softmax</text>
+<text x="604" y="362" font-size="70" font-weight="300" fill="#555">(</text>
+<text x="676" y="358" text-anchor="middle" font-size="56" font-weight="700" fill="#2e7d1e">x</text>
+<text x="800" y="360" text-anchor="middle" font-size="44" font-weight="700" fill="#555">*</text>
+<text x="942" y="358" text-anchor="middle" font-size="56" font-weight="700" fill="#a04601">W</text>
+<text x="990" y="362" font-size="70" font-weight="300" fill="#555">)</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2080 2240" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker></defs>
+<rect width="2080" height="2240" fill="#fff"/>
+<g transform="scale(1.1255)">
+<rect x="800.0" y="10.0" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="846.0" y="10.0" width="46.0" height="45.7" fill="#dfe8df" stroke="#1d3d1d" stroke-width="1.5"/><rect x="892.0" y="10.0" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/><rect x="938.0" y="10.0" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="984.0" y="10.0" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="800.0" y="55.7" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/><rect x="846.0" y="55.7" width="46.0" height="45.7" fill="#dfe8df" stroke="#1d3d1d" stroke-width="1.5"/><rect x="892.0" y="55.7" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/><rect x="938.0" y="55.7" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/><rect x="984.0" y="55.7" width="46.0" height="45.7" fill="#dfe8df" stroke="#1d3d1d" stroke-width="1.5"/><rect x="800.0" y="101.4" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="846.0" y="101.4" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/><rect x="892.0" y="101.4" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="938.0" y="101.4" width="46.0" height="45.7" fill="#5f9a5f" stroke="#1d3d1d" stroke-width="1.5"/><rect x="984.0" y="101.4" width="46.0" height="45.7" fill="#afcbaf" stroke="#1d3d1d" stroke-width="1.5"/>
+<text x="1088" y="106" text-anchor="middle" font-size="76" font-weight="700" fill="#1d6a1d">x</text>
+<text x="295" y="150" text-anchor="start" font-size="58" font-weight="700" fill="#111">Couche MoE</text>
+<rect x="243" y="180" width="1344" height="1547" rx="22" fill="#fdf2fc" stroke="#c784f7" stroke-width="6"/>
+<line x1="920" y1="147" x2="920" y2="228" stroke="#111" stroke-width="5"/>
+<rect x="652" y="226" width="578" height="259" rx="14" fill="#f2d6c1" stroke="#4a4440" stroke-width="7"/>
+<text x="812" y="380" text-anchor="middle" font-size="68" font-weight="700" fill="#555">Routeur</text>
+<rect x="987.0" y="258.0" width="41.0" height="38.8" fill="#fda25a" stroke="#c0602a" stroke-width="1.5"/><rect x="1028.0" y="258.0" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="1069.0" y="258.0" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="987.0" y="296.8" width="41.0" height="38.8" fill="#fff7ee" stroke="#c0602a" stroke-width="1.5"/><rect x="1028.0" y="296.8" width="41.0" height="38.8" fill="#fda25a" stroke="#c0602a" stroke-width="1.5"/><rect x="1069.0" y="296.8" width="41.0" height="38.8" fill="#fda25a" stroke="#c0602a" stroke-width="1.5"/><rect x="987.0" y="335.6" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="1028.0" y="335.6" width="41.0" height="38.8" fill="#fff7ee" stroke="#c0602a" stroke-width="1.5"/><rect x="1069.0" y="335.6" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="987.0" y="374.4" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="1028.0" y="374.4" width="41.0" height="38.8" fill="#fed9b8" stroke="#c0602a" stroke-width="1.5"/><rect x="1069.0" y="374.4" width="41.0" height="38.8" fill="#fda25a" stroke="#c0602a" stroke-width="1.5"/><rect x="987.0" y="413.2" width="41.0" height="38.8" fill="#fda25a" stroke="#c0602a" stroke-width="1.5"/><rect x="1028.0" y="413.2" width="41.0" height="38.8" fill="#fff7ee" stroke="#c0602a" stroke-width="1.5"/><rect x="1069.0" y="413.2" width="41.0" height="38.8" fill="#fff7ee" stroke="#c0602a" stroke-width="1.5"/>
+<text x="1160" y="400" text-anchor="middle" font-size="72" font-weight="700" fill="#a14a00">W</text>
+<line x1="920" y1="485" x2="920" y2="552" stroke="#111" stroke-width="5"/>
+<rect x="845.0" y="552.0" width="46.7" height="46.7" fill="#dde3fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="891.7" y="552.0" width="46.7" height="46.7" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/><rect x="938.4" y="552.0" width="46.7" height="46.7" fill="#7091fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="845.0" y="598.7" width="46.7" height="46.7" fill="#7091fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="891.7" y="598.7" width="46.7" height="46.7" fill="#dde3fb" stroke="#4a5aa0" stroke-width="1.5"/><rect x="938.4" y="598.7" width="46.7" height="46.7" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/><rect x="845.0" y="645.4" width="46.7" height="46.7" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/><rect x="891.7" y="645.4" width="46.7" height="46.7" fill="#b9c8fa" stroke="#4a5aa0" stroke-width="1.5"/><rect x="938.4" y="645.4" width="46.7" height="46.7" fill="#dde3fb" stroke="#4a5aa0" stroke-width="1.5"/>
+<text x="1000" y="652" font-size="80" font-weight="700" text-anchor="start"><tspan fill="#4b5a9e">H</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<line x1="920" y1="692" x2="920" y2="735" stroke="#111" stroke-width="5"/>
+<text x="928" y="800" text-anchor="middle" font-size="70" font-weight="700" fill="#111">Softmax</text>
+<line x1="924" y1="828" x2="924" y2="868" stroke="#111" stroke-width="5" marker-end="url(#fl)"/>
+<rect x="712" width="77" fill="#f2d6c1" stroke="#222" stroke-width="4" y="873" height="155"/>
+<rect x="819" width="77" fill="#faeae6" stroke="#222" stroke-width="4" y="950" height="78"/>
+<rect x="926" width="77" fill="#faeae6" stroke="#222" stroke-width="4" y="990" height="38"/>
+<rect x="1033" width="77" fill="#faeae6" stroke="#222" stroke-width="4" y="912" height="116"/>
+<line x1="693" y1="1030" x2="1128" y2="1030" stroke="#111" stroke-width="6"/>
+<text x="1155" y="1015" font-size="80" font-weight="700" text-anchor="start"><tspan fill="#f2d6c1" stroke="#333" stroke-width="2.7">G</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<path d="M712,950 H293 V1608 H375" fill="none" stroke="#111" stroke-width="5" stroke-dasharray="16 12"/>
+<path d="M747,1030 V1068 H480 V1110" fill="none" stroke="#111" stroke-width="5" marker-end="url(#fl)"/>
+<rect x="341" y="1133" width="276" height="133" rx="18" fill="#c784f7" stroke="#000" stroke-width="8"/>
+<text x="479" y="1222" text-anchor="middle" font-size="62" font-weight="700" fill="#fff">FFNN 1</text>
+<rect x="643" y="1133" width="277" height="133" rx="18" fill="#ecd5fa" stroke="#a99ab5" stroke-width="6"/>
+<text x="782" y="1222" text-anchor="middle" font-size="62" font-weight="700" fill="#f6eefd">FFNN 2</text>
+<rect x="945" y="1133" width="277" height="133" rx="18" fill="#ecd5fa" stroke="#a99ab5" stroke-width="6"/>
+<text x="1084" y="1222" text-anchor="middle" font-size="62" font-weight="700" fill="#f6eefd">FFNN 3</text>
+<rect x="1247" y="1133" width="277" height="133" rx="18" fill="#ecd5fa" stroke="#a99ab5" stroke-width="6"/>
+<text x="1386" y="1222" text-anchor="middle" font-size="62" font-weight="700" fill="#f6eefd">FFNN 4</text>
+<path d="M480,1266 V1386 H578" fill="none" stroke="#111" stroke-width="5"/>
+<g><rect x="597.0" y="1363.0" width="46.0" height="44.0" fill="#ee7bf0" stroke="#a020f0" stroke-width="4"/><rect x="643.0" y="1363.0" width="46.0" height="44.0" fill="#f5b8f5" stroke="#a020f0" stroke-width="4"/><rect x="689.0" y="1363.0" width="46.0" height="44.0" fill="#fad8fa" stroke="#a020f0" stroke-width="4"/></g>
+<text x="750" y="1410" font-size="80" font-weight="700" text-anchor="start"><tspan fill="#9b10f5">E</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<path d="M898,1386 H924 V1540" fill="none" stroke="#111" stroke-width="5" marker-end="url(#fl)"/>
+<g><rect x="402" y="1548" width="35" height="74" fill="#f2d6c1" stroke="#222" stroke-width="4"/></g>
+<line x1="392" y1="1625" x2="608" y2="1625" stroke="#111" stroke-width="6"/>
+<text x="628" y="1630" font-size="80" font-weight="700" text-anchor="start"><tspan fill="#f2d6c1" stroke="#333" stroke-width="2.7">G</tspan><tspan fill="#555" font-weight="300">(</tspan><tspan fill="#1d6a1d">x</tspan><tspan fill="#555" font-weight="300">)</tspan></text>
+<path d="M790,1607 H845" fill="none" stroke="#111" stroke-width="5" stroke-dasharray="6 9" marker-end="url(#fl)"/>
+<circle cx="924" cy="1603" r="38" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<path d="M910,1589 L938,1617 M938,1589 L910,1617" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+<line x1="924" y1="1641" x2="924" y2="1772" stroke="#111" stroke-width="5" marker-end="url(#fl)"/>
+<g><rect x="855.0" y="1805.0" width="43.3" height="43.0" fill="#d6d6d6" stroke="#777" stroke-width="3"/><rect x="898.3" y="1805.0" width="43.3" height="43.0" fill="#959595" stroke="#777" stroke-width="3"/><rect x="941.6" y="1805.0" width="43.3" height="43.0" fill="#d6d6d6" stroke="#777" stroke-width="3"/></g>
+<text x="1020" y="1843" text-anchor="middle" font-size="72" font-weight="700" fill="#333">y</text>
+</g>
+</svg>

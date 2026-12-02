@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 800" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker><marker id="arg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#666"/></marker></defs>
+<rect width="1460" height="800" fill="#fff"/>
+<rect x="102" y="22" width="44" height="44" fill="#f9dede"/><rect x="146" y="22" width="44" height="44" fill="#e57a7a"/><rect x="190" y="22" width="44" height="44" fill="#eea4a4"/><rect x="102" y="22" width="132" height="44" fill="none" stroke="#e05a5a" stroke-width="3"/>
+<line x1="168" y1="66" x2="168" y2="174" stroke="#222" stroke-width="3"/>
+<circle cx="168" cy="125" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M157,125 H179 M168,114 V136" stroke="#111" stroke-width="4"/>
+<line x1="168" y1="226" x2="168" y2="262" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="168" y1="666" x2="168" y2="718" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="262" y="22" width="44" height="44" fill="#ccf2bd"/><rect x="306" y="22" width="44" height="44" fill="#e5f9de"/><rect x="350" y="22" width="44" height="44" fill="#c0f0ad"/><rect x="262" y="22" width="132" height="44" fill="none" stroke="#6ccf5a" stroke-width="3"/>
+<line x1="328" y1="66" x2="328" y2="174" stroke="#222" stroke-width="3"/>
+<circle cx="328" cy="125" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M317,125 H339 M328,114 V136" stroke="#111" stroke-width="4"/>
+<line x1="328" y1="226" x2="328" y2="262" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="328" y1="666" x2="328" y2="718" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="422" y="22" width="44" height="44" fill="#ecb5ea"/><rect x="466" y="22" width="44" height="44" fill="#e290e0"/><rect x="510" y="22" width="44" height="44" fill="#f6ddf5"/><rect x="422" y="22" width="132" height="44" fill="none" stroke="#cc5ccc" stroke-width="3"/>
+<line x1="488" y1="66" x2="488" y2="174" stroke="#222" stroke-width="3"/>
+<circle cx="488" cy="125" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M477,125 H499 M488,114 V136" stroke="#111" stroke-width="4"/>
+<line x1="488" y1="226" x2="488" y2="262" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="488" y1="666" x2="488" y2="718" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="582" y="22" width="44" height="44" fill="#efeffb"/><rect x="626" y="22" width="44" height="44" fill="#deddf6"/><rect x="670" y="22" width="44" height="44" fill="#807ddd"/><rect x="582" y="22" width="132" height="44" fill="none" stroke="#6a5ccc" stroke-width="3"/>
+<line x1="648" y1="66" x2="648" y2="174" stroke="#222" stroke-width="3"/>
+<circle cx="648" cy="125" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M637,125 H659 M648,114 V136" stroke="#111" stroke-width="4"/>
+<line x1="648" y1="226" x2="648" y2="262" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="648" y1="666" x2="648" y2="718" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="81" y="174" width="638" height="52" rx="11" fill="#f2f4c1" stroke="#555" stroke-width="3"/><text x="400" y="211" text-anchor="middle" font-size="30" font-weight="700" fill="#555">Enchâssement positionnel</text>
+<rect x="46" y="282" width="708" height="384" rx="9" fill="#f7f7f7" stroke="#888" stroke-width="2.5" stroke-dasharray="3 5"/>
+<rect x="81" y="310" width="638" height="72" rx="11" fill="#c3e6f5" stroke="#111" stroke-width="3"/><text x="400" y="356" text-anchor="middle" font-size="30" font-weight="700" fill="#111">Bloc décodeur</text>
+<rect x="81" y="470" width="638" height="72" rx="11" fill="#c3e6f5" stroke="#111" stroke-width="3"/><text x="400" y="516" text-anchor="middle" font-size="30" font-weight="700" fill="#111">Bloc décodeur</text>
+<rect x="81" y="557" width="638" height="72" rx="11" fill="#c3e6f5" stroke="#111" stroke-width="3"/><text x="400" y="603" text-anchor="middle" font-size="30" font-weight="700" fill="#111">Bloc décodeur</text>
+<circle cx="407" cy="410" r="2.6" fill="#999"/><circle cx="407" cy="421" r="2.6" fill="#999"/><circle cx="407" cy="432" r="2.6" fill="#999"/>
+<rect x="102" y="733" width="44" height="44" fill="#e78080"/><rect x="146" y="733" width="44" height="44" fill="#fceded"/><rect x="190" y="733" width="44" height="44" fill="#f5c8c8"/><rect x="102" y="733" width="132" height="44" fill="none" stroke="#e05a5a" stroke-width="3"/>
+<rect x="262" y="733" width="44" height="44" fill="#ccf2bd"/><rect x="306" y="733" width="44" height="44" fill="#9de780"/><rect x="350" y="733" width="44" height="44" fill="#f1fced"/><rect x="262" y="733" width="132" height="44" fill="none" stroke="#6ccf5a" stroke-width="3"/>
+<rect x="422" y="733" width="44" height="44" fill="#d96bd5"/><rect x="466" y="733" width="44" height="44" fill="#e290e0"/><rect x="510" y="733" width="44" height="44" fill="#e7a2e5"/><rect x="422" y="733" width="132" height="44" fill="none" stroke="#cc5ccc" stroke-width="3"/>
+<rect x="582" y="733" width="44" height="44" fill="#9290e2"/><rect x="626" y="733" width="44" height="44" fill="#edecfa"/><rect x="670" y="733" width="44" height="44" fill="#dbdaf5"/><rect x="582" y="733" width="132" height="44" fill="none" stroke="#6a5ccc" stroke-width="3"/>
+<path d="M719,312 L877,106 M719,380 L877,689" stroke="#2e86a0" stroke-width="3" fill="none"/>
+<rect x="877" y="106" width="513" height="583" fill="#f8fbfd" stroke="#2e86a0" stroke-width="3.5"/>
+<text x="900" y="90" font-size="36" font-weight="700" fill="#111">Décodeur</text>
+<line x1="1156" y1="48" x2="1156" y2="72" stroke="#999" stroke-width="3" stroke-dasharray="3 5"/>
+<line x1="1156" y1="735" x2="1156" y2="760" stroke="#999" stroke-width="3" stroke-dasharray="3 5"/>
+<line x1="1156" y1="72" x2="1156" y2="726" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M1156,133 H914 V349 H1108" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ar)"/>
+<path d="M1156,420 H914 V633 H1108" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="1037" y="165" width="249" height="42" rx="8" fill="#f2f4c1" stroke="#555" stroke-width="3"/><text x="1161" y="196" text-anchor="middle" font-size="27" font-weight="700" fill="#555">Normalisation</text>
+<rect x="953" y="237" width="405" height="62" rx="9" fill="#caf4c1" stroke="#555" stroke-width="3"/><text x="1156" y="278" text-anchor="middle" font-size="29" font-weight="700" fill="#555">Auto-attention masquée</text>
+<circle cx="1156" cy="352" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M1145,352 H1167 M1156,341 V363" stroke="#111" stroke-width="4"/>
+<rect x="1037" y="449" width="249" height="42" rx="8" fill="#f2f4c1" stroke="#555" stroke-width="3"/><text x="1161" y="480" text-anchor="middle" font-size="27" font-weight="700" fill="#555">Normalisation</text>
+<rect x="1037" y="521" width="249" height="62" rx="9" fill="#c27dfc" stroke="#333" stroke-width="3"/><text x="1161" y="565" text-anchor="middle" font-size="36" font-weight="700" fill="#fff">FFNN</text>
+<circle cx="1156" cy="636" r="22" fill="#fff" stroke="#111" stroke-width="3"/><path d="M1145,636 H1167 M1156,625 V647" stroke="#111" stroke-width="4"/>
+</svg>
