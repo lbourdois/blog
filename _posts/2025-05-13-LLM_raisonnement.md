@@ -32,7 +32,7 @@ Par rapport aux LLM classiques, les LLM avec raisonnement ont tendance à décom
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_1.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_1.svg">
 </figure>
 </center>
 
@@ -40,7 +40,7 @@ Que signifie un « processus de pensée », une « étape de raisonnement » ou 
 Bien que nous puissions philosopher sur la question de savoir si les LLM sont réellement capables de penser comme des humains, ces étapes de raisonnement décomposent le processus en inférences plus petites et structurées.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_2.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_2.svg">
 </figure>
 </center>
 En d'autres termes, au lieu d’apprendre « quoi » répondre, les LLM apprennent « comment » répondre !
@@ -56,13 +56,13 @@ L'ensemble s'appelle le calcul à la phase d'entraînement, ce qui renvoie à l'
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_3.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_3.svg">
 </figure>
 </center>
 Le calcul à la phase d'entraînement peut inclure à la fois le calcul nécessaire pendant l’entraînement et pendant le finetuning.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_4.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_4.svg">
 </figure>
 </center>
 
@@ -75,7 +75,7 @@ Il s'agit de ce que l'on appelle des « lois de puissance », où l'augmentation
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_5.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_5.svg">
 </figure>
 </center>
 
@@ -94,7 +94,7 @@ La loi d’échelle de KAPLAN & MCCANDLISH stipule, qu’à calcul fixe, la mise
 Cependant, tout au long de l'année 2024, alors que la puissance de calculs, la taille des jeux de données et le nombre de paramètres ont régulièrement augmenté, les gains de performance se sont avérés produire des rendements marginaux décroissants. C’est-à-dire que les rendements diminuent au fur et à mesure que l'on passe à l'échelle. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_7.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_7.svg">
 </figure>
 </center>
 D’où la question suivante : « avons-nous atteint un mur ? »
@@ -106,7 +106,7 @@ C’est-à-dire qu’au lieu d'augmenter continuellement les budgets du pré-ent
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_8.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_8.svg">
 </figure>
 </center>
 
@@ -114,7 +114,7 @@ Les modèles sans raisonnement ne produisent que la réponse et sautent toute é
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_9.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_9.svg">
 </figure>
 </center>
 
@@ -122,7 +122,7 @@ Les modèles de raisonnement, quant à eux, utilisent davantage de tokens pour a
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_10.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_10.svg">
 </figure>
 </center>
 
@@ -131,7 +131,7 @@ Au lieu de cela, en créant à l'avance davantage de tokens contenant des inform
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_11.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_11.svg">
 </figure>
 </center>
 <br><br>
@@ -142,7 +142,7 @@ Tout d'abord, un [article d'OpenAI](https://openai.com/index/learning-to-reason-
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_12.jpg"> 
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_12.svg"> 
 <figcaption>Figure annotée de l’article d’OpenAI.</figcaption>
 </figure>
 </center>
@@ -152,7 +152,7 @@ Deuxièmement, un article intéressant intitulé [*Scaling Scaling Laws with Boa
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_13.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_13.svg">
 </figure>
 </center>
 
@@ -160,7 +160,7 @@ L’auteur montre que les calculs à l’étape d’entraînement et d’infére
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_14.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_14.svg">
 </figure>
 </center>
 
@@ -169,7 +169,7 @@ Grâce à ce changement de paradigme, ces types de modèles ont une balance plus
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_15.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_15.svg">
 </figure>
 </center>
 
@@ -177,7 +177,7 @@ La partie inférence passant à l’échelle également dans la durée :
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_16.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_16.svg">
 </figure>
 </center>
 
@@ -193,7 +193,7 @@ D’après [SNELL et al.](https://arxiv.org/abs/2408.03314) (2024), on peut les 
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_17.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_17.svg">
 </figure>
 </center>
 
@@ -201,7 +201,7 @@ Ainsi, la vérification des recherches est axée sur la sortie, tandis que la mo
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_18.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_18.svg">
 </figure>
 </center>
 
@@ -212,7 +212,7 @@ Les ORM ne jugent que le résultat et ne se préoccupe pas du processus sous-jac
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_19.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_19.svg">
 </figure>
 </center>
 
@@ -220,7 +220,7 @@ A contratio les PRM jugent également le processus qui conduit au résultat (le 
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_20.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_20.svg">
 </figure>
 </center>
 
@@ -228,7 +228,7 @@ Un exemple concret pour rendre ces étapes de raisonnement un peu plus explicite
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_21.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_21.svg">
 </figure>
 </center>
 
@@ -243,7 +243,7 @@ La vérification des recherches implique généralement deux étapes :
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_22.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_22.svg">
 </figure>
 </center>
 
@@ -257,7 +257,7 @@ Nous laissons le modèle générer plusieurs réponses et la réponse la plus fr
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_23.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_23.svg">
 </figure>
 </center>
   
@@ -270,7 +270,7 @@ La méthode Meilleur échantillon parmi $$N$$ (*Best-of-$$N$$ samples*) génère
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_24.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_24.svg">
 </figure>
 </center>
   
@@ -278,7 +278,7 @@ La méthode Meilleur échantillon parmi $$N$$ (*Best-of-$$N$$ samples*) génère
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_25.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_25.svg">
 </figure>
 </center>
 
@@ -286,7 +286,7 @@ Au lieu de juger la réponse, on peut également juger le processus de raisonnem
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_26.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_26.svg">
 </figure>
 </center>
 
@@ -294,7 +294,7 @@ Avec les deux types de vérifications, nous pouvons également pondérer chaque 
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_27.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_27.svg">
 </figure>
 </center>
 <br><br>
@@ -304,7 +304,7 @@ Ce processus de génération de réponses et d'étapes intermédiaires peut êtr
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_28.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_28.svg">
 </figure>
 </center>
 
@@ -323,7 +323,7 @@ Il s'agit donc d'un équilibre entre l'**exploration** et l'**exploitation**. Vo
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_29.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_29.svg">
 </figure>
 </center>
 
@@ -332,7 +332,7 @@ En utilisant ce type de formule, nous commençons par **sélectionner** un nœud
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_30.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_30.svg">
 </figure>
 </center>
 
@@ -342,7 +342,7 @@ Les scores des nœuds parents sont mis à jour (rétropropagation) et nous pouvo
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_31.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_31.svg">
 </figure>
 </center>
 <br><br><br>
@@ -354,7 +354,7 @@ Imaginons que nous disposions d'une question et d'une distribution à partir des
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_32.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_32.svg">
 </figure>
 </center>
 
@@ -362,7 +362,7 @@ Notez toutefois que certains des *tokens* sont colorés en rouge dans l'image ci
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_33.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_33.svg">
 </figure>
 </center>
 
@@ -371,7 +371,7 @@ Lorsque nous modifions la distribution des propositions (i.e. la distribution de
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_34.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_34.svg">
 </figure>
 </center>
 
@@ -386,7 +386,7 @@ Pour modifier la distribution, nous pouvons fournir au modèle des exemples (app
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_35.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_35.svg">
 </figure>
 </center>
 
@@ -394,7 +394,7 @@ Ce processus peut être encore simplifié en déclarant simplement « *Let’s t
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_36.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_36.svg">
 </figure>
 </center>
 
@@ -408,7 +408,7 @@ Dans la première étape (1), le LLM génère un duo d’étapes de raisonnement
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_37.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_37.svg">
 </figure>
 </center>
 
@@ -416,7 +416,7 @@ Si toutefois le modèle fournit une réponse incorrecte (2b), nous donnons un «
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_38.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_38.svg">
 </figure>
 </center>
 
@@ -439,7 +439,7 @@ Pour ce faire, ils commencent par un *prompt* très simple (similaire à un *pro
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_39.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_39.svg">
 </figure>
 </center>
 
@@ -451,7 +451,7 @@ L'algorithme d’apprentissage par renforcement utilisé dans ce processus est a
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_40.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_40.svg">
 </figure>
 </center>
 
@@ -460,7 +460,7 @@ En fournissant ces récompenses indirectes liées au comportement de la chaîne 
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_41.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_41.svg">
 <figcaption>
 En utilisant des récompenses indirectes, le modèle explore librement le comportement le plus optimal de type chaîne de pensée via des étapes de raisonnement de plus en plus nombreuses.
 </figcaption>
@@ -485,7 +485,7 @@ Dans l'étape 1, DeepSeek-V3-Base a été finetuné avec un petit jeu de donnée
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_42.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_42.svg">
 </figure>
 </center>
 
@@ -493,7 +493,7 @@ Dans l'étape 1, DeepSeek-V3-Base a été finetuné avec un petit jeu de donnée
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_43.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_43.svg">
 </figure>
 </center>
 
@@ -502,7 +502,7 @@ De plus, 200 000 échantillons de non raisonnement sont créés en utilisant Dee
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_44.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_44.svg">
 </figure>
 </center>
 
@@ -510,7 +510,7 @@ De plus, 200 000 échantillons de non raisonnement sont créés en utilisant Dee
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_45.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_45.svg">
 </figure>
 </center>
 
@@ -519,7 +519,7 @@ Il est également demandé au modèle de résumer le processus de raisonnement a
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_46.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_46.svg">
 </figure>
 </center>
 
@@ -534,7 +534,7 @@ Pour ce faire, ils utilisent le DeepSeek-R1 comme modèle d'enseignant et le plu
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_47.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_47.svg">
 </figure>
 </center>
 
@@ -542,7 +542,7 @@ Ce processus a été réalisé à partir de l'ensemble des 800 000 échantillons
 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_48.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/LLM_raisonnement/image_48.svg">
 </figure>
 </center>
 
