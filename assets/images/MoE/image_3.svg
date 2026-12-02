@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 640" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="1460" height="640" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 640" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker><marker id="arg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#666"/></marker></defs>
 <rect width="1460" height="640" fill="#fff"/>
 <g fill="none" stroke="#666" stroke-width="3"><path d="M800,58 L800,94"/><path d="M800,175 L800,202 L392,202 L392,238"/><path d="M392,298 L392,310 L942,310 L942,326"/><path d="M942,386 L942,462" stroke-dasharray="3 7" stroke-linecap="round"/><path d="M942,462 L665,462 L665,486"/><path d="M665,546 L665,582" marker-end="url(#arg)"/></g>

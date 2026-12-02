@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 544" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="1376" height="544" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 544" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="1376" height="544" fill="#fff"/>
 <text x="48" y="38" font-size="30" font-style="italic" fill="#555">Paramètres partagés</text>
 <path d="M40,30 L32,30 L32,385 L60,385 M32,146 L60,146" fill="none" stroke="#333" stroke-width="2.5"/>

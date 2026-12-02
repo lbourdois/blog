@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2080 2240" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="2080" height="2240" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2080 2240" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
 <defs><marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker></defs>
 <rect width="2080" height="2240" fill="#fff"/>
 <g transform="scale(1.1255)">
