@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1156 732" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="1156" height="732" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1156 732" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect width="1156" height="732" fill="#fff"/>
 <rect x="437" y="27" width="360" height="98" rx="24" fill="#f3f3f3" stroke="#111" stroke-width="6" /><text x="617.0" y="90.4" font-size="40" text-anchor="middle" fill="#111" ><tspan font-weight="400">Question</tspan></text>
 <line x1="737" y1="127" x2="737" y2="150" stroke="#444" stroke-width="5" /><polygon points="717.5,148 756.5,148 737,174" fill="#444"/>
