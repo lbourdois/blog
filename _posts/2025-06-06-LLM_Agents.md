@@ -33,39 +33,39 @@ Dans cet article, nous allons explorer le domaine des agents, leurs principaux c
 Pour comprendre ce que sont les agents basés sur un LLM, explorons d'abord les capacités de base de ces modèles. Traditionnellement, un LLM ne fait rien de plus que de prédire le *token* suivant.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_1.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_1.svg">
 </figure>
 </center>
 En échantillonnant de nombreux *tokens* à la suite, nous pouvons imiter les conversations et utiliser le LLM pour donner des réponses plus complètes à nos requêtes. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_2.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_2.svg">
 </figure>
 </center>
 Cependant, si nous poursuivons la « conversation », se produira l'un de des principaux inconvénients de n'importe quel LLM : il ne se souviendra pas des échanges précédents.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_3.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_3.svg">
 </figure>
 </center>
 
 Les LLM échouent souvent également dans de nombreuses autres tâches, notamment les mathématiques de base telles que les multiplications et les divisions :
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_4.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_4.svg">
 </figure>
 </center>
 Cela signifie-t-il que les LLM sont horribles ? Certainement pas ! Il n'est pas nécessaire qu'ils soient capables de tout car nous pouvons compenser leur désavantage par des outils externes, des systèmes de mémoire et de récupération.
 Grâce à des systèmes externes, les capacités du LLM peuvent être améliorées. Anthropic appelle cela le « LLM augmenté ».
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_5.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_5.svg">
 </figure>
 </center>
 Par exemple, face à une question de mathématiques, le LLM peut décider d'utiliser l'outil approprié (une calculatrice).
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_6.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_6.svg">
 </figure>
 </center>
 Ce « LLM augmenté » est-il donc un agent ?  Non ! Mais peut-être un peu oui...  
@@ -80,40 +80,40 @@ Les agents interagissent avec leur environnement et se composent généralement 
 - Effecteurs : le « cerveau » ou les règles qui décident comment passer des observations aux actions.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_7.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_7.svg">
 </figure>
 </center>
 Ce cadre est utilisé pour tous les types d'agents qui interagissent avec toutes sortes d'environnements, comme les robots qui interagissent avec leur environnement physique ou les agents d'intelligence artificielle qui interagissent avec des logiciels.
 Nous pouvons généraliser un peu ce cadre pour qu'il convienne davantage au « LLM augmenté ».
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_8.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_8.svg">
 </figure>
 </center>
 En utilisant le « LLM augmenté », l'agent peut observer l'environnement par le biais d'entrées textuelles (les LLM étant généralement des modèles textuels) et effectuer certaines actions grâce à l'utilisation d'outils (comme la recherche sur internet).  
 Pour choisir les actions à entreprendre, l'agent basé sur un LLM dispose d'un élément vital : sa capacité à planifier. Pour cela, les LLM doivent être capables de « raisonner » grâce à des méthodes telles que la chaîne de pensée.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_9.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_9.svg">
 </figure>
 </center>
 Pour plus d'informations sur le raisonnement, consultez le [Guide visuel sur les LLM avec raisonnement](https://lbourdois.github.io/blog/LLM_raisonnement/).  
 En utilisant ce mécanisme, les agents vont planifier les actions nécessaires à entreprendre.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_10.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_10.svg">
 </figure>
 </center>
 Ce comportement permet à l'agent de comprendre la situation (**LLM**), de planifier les prochaines étapes (**planification**), de prendre des actions (**outils**) et de garder une trace des actions prises (**mémoire**).
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_11.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_11.svg">
 </figure>
 </center>
 Selon le système, il est possible de laisser aux agents plus ou moins d’autonomie. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_12.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_12.svg">
 </figure>
 </center>
 Selon les personnes interrogées, un système est d'autant plus « agentique » que le LLM décide de la manière dont le système peut se comporter.
@@ -125,20 +125,20 @@ Les LLM sont des systèmes oubliant ou, plus précisément, qui n'effectuent auc
 Par exemple, si vous posez une question à un LLM et que vous la faites suivre d'une autre question, il ne se souviendra pas de la première.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_13.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_13.svg">
 </figure>
 </center>
 Il s'agit généralement de la mémoire à court terme, également appelée mémoire de travail, qui sert de mémoire tampon pour le contexte (quasi) immédiat. Cela inclut les actions récentes entreprises par l'agent.
 Cependant, l'agent doit également garder la trace de dizaines d'étapes potentielles, et pas seulement des actions les plus récentes.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_14.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_14.svg">
 </figure>
 </center>
 C'est ce qu'on appelle la mémoire à long terme, car l'agent peut théoriquement suivre des dizaines, voire des centaines d'étapes qui doivent être mémorisées. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_15.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_15.svg">
 </figure>
 </center>
 Explorons quelques astuces pour fournir de la mémoire à ces modèles.
@@ -148,21 +148,21 @@ Explorons quelques astuces pour fournir de la mémoire à ces modèles.
 La méthode la plus simple pour activer la mémoire à court terme consiste à utiliser la fenêtre contextuelle du modèle, qui est essentiellement le nombre de *tokens* qu'un LLM peut traiter.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_16.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_16.svg">
 </figure>
 </center>
 La fenêtre contextuelle contient généralement au moins 8192 *tokens* et peut parfois atteindre des centaines de milliers de *tokens* !
 Une grande fenêtre contextuelle peut être utilisée pour suivre l'historique complet de la conversation dans chaque nouveau prompt. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_17.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_17.svg">
 </figure>
 </center>
 Cela fonctionne tant que l'historique de la conversation s'inscrit dans la fenêtre contextuelle du LLM et constitue une bonne façon d'imiter la mémoire. Cependant, au lieu de mémoriser une conversation, nous disons essentiellement au LLM quelle était cette conversation.
 Pour les modèles avec une fenêtre de contexte plus petite, ou lorsque l'historique des conversations est important, nous pouvons utiliser un autre LLM pour résumer les conversations qui ont eu lieu jusqu'à présent.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_18.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_18.svg">
 </figure>
 </center>
 En résumant continuellement les conversations, nous pouvons en limiter la taille. Cela permet de réduire le nombre de *tokens* tout en ne conservant que les informations les plus importantes.
@@ -174,13 +174,13 @@ Une technique courante pour activer la mémoire à long terme consiste à stocke
 Pour construire une telle base de données, les conversations sont d'abord vectorisées par un modèle pour en capturer leur sens.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_19.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_19.svg">
 </figure>
 </center>
 Après avoir constitué la base de données, nous pouvons vectoriser un prompt donné et trouver les informations les plus pertinentes dans la base de données vectorielle en comparant le vecteur du prompts avec ceux contenus dans la base de données.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_20.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_20.svg">
 </figure>
 </center>
 Cette méthode est souvent désignée sous le nom de *Retrieval-Augmented Generation* (RAG).
@@ -188,7 +188,7 @@ La mémoire à long terme peut également impliquer la conservation d'informatio
 Les différents types d'informations peuvent également être liés à différents types de mémoire à stocker. En psychologie, il existe de nombreux types de mémoire. Le papier [*Cognitive Architectures for Language Agents*](https://arxiv.org/abs/2309.02427) de Sumers, Yao et al. (2023) en distingue quatre pour les agents :  
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_21.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_21.svg">
 </figure>
 </center>
 Cette différenciation aide à construire des cadres agentiques. La *mémoire sémantique* (faits concernant le monde) peut être stockée dans une base de données différente de la *mémoire de travail* (circonstances actuelles et récentes).
@@ -198,46 +198,46 @@ Cette différenciation aide à construire des cadres agentiques. La *mémoire s�
 Les outils permettent à un LLM d'interagir avec un environnement externe (comme les bases de données) ou d'utiliser des applications externes (comme un code personnalisé à exécuter).
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_22.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_22.svg">
 </figure>
 </center>
 Les outils ont généralement deux cas d'utilisation : la **recherche de données** pour obtenir des informations actualisées et l'**exécution d'actions** telles que l'organisation d'une réunion ou la commande d'un repas.
 Pour utiliser un outil, le LLM doit générer un texte qui correspond à l'API de l'outil en question. Usuellement, nous attendons à des sorties qui peuvent être formatées en JSON afin qu'elles puissent facilement être transmises à un **interpréteur de code**.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_23.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_23.svg">
 </figure>
 </center>
 Notez que cela n'est pas limité à du JSON, nous pouvons également appeler l'outil dans le code lui-même !
 Vous pouvez également générer des fonctions personnalisées que le LLM peut utiliser, comme une fonction de multiplication de base. C'est ce qu'on appelle souvent l'**appel de fonction**.
 <center>	
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_24.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_24.svg">
 </figure>
 </center>
 Certains LLM peuvent utiliser n'importe quel outil s'ils sont promptés à le faire correctement et de manière approfondie. L'utilisation d'outils est une chose dont la plupart des LLM actuels sont capables.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_25.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_25.svg">
 </figure>
 </center>
 Une méthode plus stable pour accéder aux outils consiste à finetuner le LLM (nous y reviendrons plus tard).
 Les outils peuvent être utilisés dans un ordre donné si le cadre agentique est fixe...
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_26.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_26.svg">
 </figure>
 </center>
 ...ou le LLM peut choisir de manière autonome quel outil utiliser et à quel moment. Les agents, comme l'image ci-dessus, sont essentiellement des séquences d'appels de LLM (mais avec une sélection autonome des actions/outils/etc.).
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_27.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_27.svg">
 </figure>
 </center>
 En d'autres termes, la sortie des étapes intermédiaires est réinjectée dans le LLM pour poursuivre le traitement.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_28.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_28.svg">
 </figure>
 </center>
 <br><br>
@@ -255,26 +255,26 @@ L'une des premières techniques à le faire s'appelle [*Toolformer*](https://arx
 Pour ce faire, il utilise les *tokens* `[` et `]` pour indiquer le début et la fin de l'appel à un outil. Lorsqu'il reçoit une instruction, par exemple « Que vaut 5 fois 3 ? », le modèle commence à générer des *tokens* jusqu'à ce qu'il atteigne le celui `[`.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_30.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_30.svg">
 </figure>
 </center>
 Ensuite, il génère des *tokens* jusqu'à ce qu'il atteigne le *token* `→` qui indique que le LLM doit arrêter sa génération pour appeler un outil.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_31.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_31.svg">
 </figure>
 </center>
 Ensuite, le résultat de l’utilisation de l’outil est ajouté aux *tokens* générés jusqu'à présent.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_32.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_32.svg">
 </figure>
 </center>
 Le symbole `]` indique que le LLM peut maintenant continuer à générer si nécessaire.
 Toolformer crée ce comportement en générant un jeu de données via de nombreuses utilisations d'outils sur lesquels le modèle a été entraîné. Pour chaque outil, une instruction avec quelques exemples est créée manuellement et utilisée pour échantillonner les sorties utilisant ces outils.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_33.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_33.svg">
 </figure>
 </center>
 Les sorties sont ensuite filtrées en fonction de l'exactitude de l'utilisation de l'outil, de la sortie, et de la diminution de la perte. Le jeu de données résultant est utilisé pour entraîner un LLM à adhérer à ce format d'utilisation d'outil. 
@@ -289,7 +289,7 @@ Les outils sont une composante importante des cadres agentiques. Cependant, perm
 - Mise à jour manuellement à chaque modification de l'API
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_34.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_34.svg">
 </figure>
 </center>
 Pour faciliter l’implémentation d'outils dans un cadre agentique donné, Anthropic a développé le [*Model Context Protocol* (MCP)](https://www.anthropic.com/news/model-context-protocol). Ce protocole standardise l'accès aux API pour des services tels que les applications météorologiques et GitHub.
@@ -299,26 +299,26 @@ Il se compose de trois éléments :
 - Serveur : fournit le contexte, les outils et les capacités aux LLM  
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_35.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_35.svg">
 </figure>
 </center>
 Par exemple, supposons que vous souhaitiez qu'une application LLM donnée résume les 5 derniers commits de votre dépôt.
 L'hôte MCP (ainsi que le client) appelle d'abord le serveur MCP pour demander quels sont les outils disponibles.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_36.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_36.svg">
 </figure>
 </center>
 Le LLM reçoit les informations et peut choisir d'utiliser un outil. Il envoie une demande au serveur MCP via l'hôte, puis reçoit les résultats, y compris l'outil utilisé.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_37.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_37.svg">
 </figure>
 </center>
 Enfin, le LLM reçoit les résultats et peut analyser une réponse à l'utilisateur.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_38.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_38.svg">
 </figure>
 </center>
 Ce cadre facilite la création d'outils en se connectant aux serveurs MCP que toute application LLM peut utiliser. Ainsi, lorsque vous créez un serveur MCP pour interagir avec Github, toute application LLM supportant MCP peut l'utiliser.
@@ -330,13 +330,13 @@ Mais comment le LLM, dans un système agentique, décide-t-il quel outil utilise
 C'est là qu'intervient la planification. Dans le cas des agents, la planification consiste à diviser une tâche donnée en étapes actionnables.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_39.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_39.svg">
 </figure>
 </center>
 Ce plan permet au modèle de réfléchir de manière itérative au comportement passé et de mettre à jour le plan actuel si nécessaire. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_40.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_40.svg">
 </figure>
 </center>
 Pour réaliser cette planification, examinons d'abord la base de cette technique, à savoir le raisonnement.
@@ -346,7 +346,7 @@ Pour réaliser cette planification, examinons d'abord la base de cette technique
 La planification d'étapes actionnables nécessite un raisonnement complexe. Le LLM doit être en mesure de détailler les étapes avant de passer à l’étape suivante.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_41.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_41.svg">
 <figcaption> Les termes de « raisonnement » et/ou « pensée » sont utilisés dans la littérature de manière un peu vague, car on peut discuter de la question de savoir s'il s'agit d'une pensée de type humain ou d'une simple décomposition de la réponse en étapes structurées.
 </figcaption></figure>
 </center>
@@ -354,21 +354,21 @@ Le comportement de raisonnement peut être activé de deux manières : via un fi
 Via les prompts, nous pouvons créer des exemples du processus de raisonnement que le LLM doit suivre. La fourniture d'exemples (également appelée *few-shot*) est une excellente méthode pour orienter le comportement du LLM.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_42.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_42.svg">
 </figure>
 </center>
 Cette méthodologie consistant à fournir des exemples de processus de pensée est appelée [chaîne de pensée](https://arxiv.org/abs/2201.11903) (Wei et al. (2022)) et permet un comportement de raisonnement plus complexe. 
 La chaîne de pensée peut également être activée sans aucun exemple (0-shot) en disant simplement [« Réfléchissons étape par étape »](https://arxiv.org/abs/2205.11916) (Kojima et al. (2022)). 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_43.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_43.svg">
 </figure>
 </center>
 Lors de l’entraînement d'un LLM, nous pouvons soit lui donner une quantité suffisante de données qui incluent des exemples de réflexion, soit le LLM peut découvrir son propre processus de réflexion. 
 Un bon exemple est DeepSeek-R1 où les récompenses sont utilisées pour guider l'utilisation des processus de réflexion.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_44.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_44.svg">
 </figure>
 </center>
 Pour plus d'informations sur les LLM avec raisonnement, consultez l’[article de blog sur le sujet](https://lbourdois.github.io/blog/LLM_raisonnement/).  
@@ -379,13 +379,13 @@ Permettre un comportement de raisonnement dans les LLM est une bonne chose, mais
 Les techniques listées jusqu'à présent présentent un comportement de raisonnement ou interagissent avec l'environnement par le biais d'outils.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_45.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_45.svg">
 </figure>
 </center>
 L'une des premières techniques à combiner les deux processus est appelée [ReAct (Reason and Act)](https://arxiv.org/abs/2210.03629) (Yao et al. (2022)). 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_46.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_46.svg">
 </figure>
 </center>
 ReAct se base notamment sur une conception minutieuse du prompt qui décrit trois étapes :  
@@ -394,13 +394,13 @@ ReAct se base notamment sur une conception minutieuse du prompt qui décrit troi
 - Observation : une étape de raisonnement sur le résultat de l'action
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_47.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_47.svg">
 </figure>
 </center>
 Le LLM utilise ce prompt (qui peut être utilisé comme prompt système) pour orienter ses comportements afin de travailler dans des cycles de pensées, d'actions et d'observations.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_48.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_48.svg">
 </figure>
 </center>
 Il poursuit ce comportement jusqu'à ce qu'une action spécifie de renvoyer le résultat. En itérant sur les pensées et les observations, le LLM peut planifier des actions, observer ses sorties et s'ajuster en conséquence. 
@@ -416,20 +416,20 @@ La méthode suppose trois rôles pour le LLM :
 - Auto-réflexion : réflexion sur les mesures prises par l'acteur et les scores générés par l'évaluateur.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_49.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_49.svg">
 </figure>
 </center>
 Des modules de mémoire sont ajoutés pour suivre les actions (à court terme) et les réflexions (à long terme), ce qui permet à l'agent d'apprendre de ses erreurs et d'identifier les actions à améliorer.
 Une technique similaire et élégante est appelée [Self-Refine](https://arxiv.org/abs/2303.17651) par Madaan et al. (2023), où les actions d'affinage des sorties et de génération de *feedback* sont répétées.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_50.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_50.svg">
 </figure>
 </center>
 Le même LLM est chargé de générer la sortie initiale, la sortie affinée et le *feedback*. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_51.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_51.svg">
 </figure>
 </center>
 Il est intéressant de noter que ce comportement d'autoréflexion, à la fois dans Reflexion et Self-Refine, ressemble beaucoup à celui de l'apprentissage par renforcement où une récompense est donnée en fonction de la qualité du résultat.
@@ -440,13 +440,13 @@ L'approche avec un agent unique que nous avons exploré pose plusieurs problème
 Au lieu de cela, nous pouvons nous tourner vers une approche multi-agents, un cadre dans lesquels plusieurs agents (chacun ayant accès à des outils, à une mémoire et à une planification) interagissent les uns avec les autres et avec leur environnement :
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_52.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_52.svg">
 </figure>
 </center>
 Ces systèmes multi-agents se composent généralement d'agents spécialisés, chacun équipé de son propre ensemble d'outils et dirigé par un superviseur. Le superviseur gère la communication entre les agents et peut assigner des tâches spécifiques aux agents spécialisés.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_53.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_53.svg">
 </figure>
 </center>
 Chaque agent peut disposer de différents types d'outils, mais aussi de différents systèmes de mémoire. 
@@ -455,7 +455,7 @@ Dans la pratique, il existe des dizaines d'architectures multi-agents dont le c�
 - Orchestration des agents : comment tous les agents sont-ils coordonnés ?
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_54.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_54.svg">
 </figure>
 </center>
 Nous allons explorer plusieurs cadres multi-agents intéressants et mettre en évidence la manière dont ces composants sont implémentés.
@@ -473,20 +473,20 @@ Le profil attribué à chaque agent génératif lui permet de se comporter de ma
 Chaque agent est initialisé avec trois modules (mémoire, planification et réflexion) qui ressemblent beaucoup aux composants de base que nous avons vus précédemment avec ReAct et Reflexion.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_56.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_56.svg">
 </figure>
 </center>
 Le module de mémoire est l'un des éléments les plus importants de ce cadre. Il stocke les comportements de planification et de réflexion, ainsi que tous les événements survenus jusqu'à présent.
 Pour une étape ou une question donnée, les souvenirs sont retrouvés et notés en fonction de leur actualité, de leur importance et de leur pertinence. Les souvenirs les mieux notés sont communiqués à l'agent.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_57.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_57.svg">
 </figure>
 </center>
 Ensemble, ils permettent aux agents de se comporter librement et d'interagir les uns avec les autres. En tant que tel, l'orchestration des agents est très limitée, car ils n'ont pas d'objectifs spécifiques à atteindre. 
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_58.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_58.svg">
 <figcaption> Image annotée de la démonstration interactive : https://reverie.herokuapp.com/arXiv_Demo/</figcaption>
 </figure>
 </center>
@@ -494,7 +494,7 @@ Il y a plusieurs éléments très intéressants dans leur papier dont nous conse
 L’évaluation repose principalement sur la crédibilité des comportements de l'agent, qui est notée par des évaluateurs humains.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_59.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_59.svg">
 </figure>
 </center>
 Il montre l'importance de l'observation, de la planification et de la réflexion dans les performances de ces agents génératifs. Comme nous l'avons vu précédemment, la planification n'est pas complète sans un comportement réfléchi.
@@ -504,20 +504,20 @@ Il montre l'importance de l'observation, de la planification et de la réflexion
 Quel que soit le cadre choisi pour créer des systèmes multi-agents, ceux-ci sont généralement composés de plusieurs ingrédients, notamment le profil, la perception de l'environnement, la mémoire, la planification et les actions disponibles (cf. cette [revue de littérature](https://arxiv.org/abs/2308.11432) de Wang, Ma, Feng et al. (2023) et [celle-ci](https://arxiv.org/abs/2309.07864) de Xi et al. (2023)).
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_60.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_60.svg">
 </figure>
 </center>
 Les cadres les plus populaires pour l’implémentation de ces composants sont [AutoGen](https://arxiv.org/abs/2308.08155) de Wu et al. (2023), [MetaGPT](https://arxiv.org/abs/2408.09955v3) de Wang, Wang et al. (2024) et [CAMEL](https://arxiv.org/abs/2303.17760) de Li et al. (2023). Cependant, chaque cadre aborde la communication entre les agents de manière légèrement différente. 
 Avec CAMEL, par exemple, l'utilisateur crée d'abord sa question et définit les rôles d'utilisateur et d'assistant. Le rôle d'utilisateur représente l'utilisateur humain et guidera le processus.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_61.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_61.svg">
 </figure>
 </center>
 Ensuite, l'utilisateur et l'assistant collaborent à la résolution de la requête en interagissant l'un avec l'autre.
 <center>
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_62.png">
+  <img src="https://raw.githubusercontent.com/lbourdois/blog/refs/heads/master/assets/images/Agents/image_62.svg">
 </figure>
 </center>
 Cette méthodologie de jeu de rôle permet une communication collaborative entre les agents. 
