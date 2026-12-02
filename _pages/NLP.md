@@ -59,7 +59,7 @@ Dans un deuxième temps, vous trouverez les articles concernant les sujets utile
     
 * L'augmentation de données en NLP : l'[article](https://lbourdois.github.io/blog/nlp/Data-augmentation-in-NLP/)
 
-* L'évaluation des LLM : l'[article](https://lbourdois.github.io/blog/Guide-Evaluation-LLM/)
+* L'évaluation des LLM : l'[article](https://lbourdois.github.io/blog/nlp/Guide-Evaluation-LLM/)
 
 <br> 
 
@@ -68,7 +68,7 @@ Enfin les avancées les plus récentes expliquant comment passer d'un LLM à un 
 
 * Une présentation de différents harnais permettant l'usage d'outils : l’[article de présentation](https://lbourdois.github.io/blog/nlp/Harnais_agents/)
 
-* La combinaison LLM avec raisonnement et harnais aboutissant aux agents : l’[article de présentation](https://lbourdois.github.io/nlp/blog/LLM_Agents/)
+* La combinaison LLM avec raisonnement et harnais aboutissant aux agents : l’[article de présentation](https://lbourdois.github.io/blog/nlp/LLM_Agents/)
 
 <br><br>
 A noter que cela n'est pas forcément propre au NLP donc nous avons initié une autre série sur le sujet, mais les articles suivants sur la réduction de la taille des modèles peut vous intéresser.
