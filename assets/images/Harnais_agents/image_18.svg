@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 772" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="flg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#999"/></marker>
+<marker id="fo" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1456" height="772" fill="#fff"/>
+<text x="368" y="64" font-size="34" font-weight="700" fill="#111" text-anchor="middle">Un outil par tour</text>
+<text x="1088" y="64" font-size="34" font-weight="700" fill="#111" text-anchor="middle">Code Mode</text>
+<line x1="730" y1="40" x2="730" y2="722" stroke="#111" stroke-width="2.5" stroke-dasharray="4 5"/>
+<rect x="69" y="122" width="165" height="62" fill="#dfe1f3" stroke="#222" stroke-width="3.5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.0250;0.0750"/></rect>
+<text x="151" y="164" font-size="30" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<rect x="405" y="125" width="254" height="58" rx="8" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="532" y="162" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">list_prs()</text>
+<path d="M241,144 L396,144" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M398,168 L245,168" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0583;0.1167;1" calcMode="linear" path="M241,144 L396,144"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0583;0.1167"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1333;0.1917;1" calcMode="linear" path="M398,168 L245,168"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1333;0.1917"/></circle>
+<path d="M151,190 L151,236" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2083;0.2667;1" calcMode="linear" path="M151,190 L151,240"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2083;0.2667"/></circle>
+<rect x="69" y="246" width="165" height="62" fill="#dfe1f3" stroke="#222" stroke-width="3.5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.2917;0.3417"/></rect>
+<text x="151" y="288" font-size="30" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<rect x="405" y="249" width="254" height="58" rx="8" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="532" y="286" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">get_diff()</text>
+<path d="M241,268 L396,268" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M398,292 L245,292" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.3250;0.3833;1" calcMode="linear" path="M241,268 L396,268"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3250;0.3833"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.4000;0.4583;1" calcMode="linear" path="M398,292 L245,292"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4000;0.4583"/></circle>
+<path d="M151,314 L151,360" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.4750;0.5333;1" calcMode="linear" path="M151,314 L151,364"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4750;0.5333"/></circle>
+<rect x="69" y="371" width="165" height="62" fill="#dfe1f3" stroke="#222" stroke-width="3.5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.5583;0.6083"/></rect>
+<text x="151" y="413" font-size="30" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<rect x="405" y="374" width="254" height="58" rx="8" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="532" y="411" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">comment()</text>
+<path d="M241,393 L396,393" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M398,417 L245,417" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.5917;0.6500;1" calcMode="linear" path="M241,393 L396,393"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5917;0.6500"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.6667;0.7250;1" calcMode="linear" path="M398,417 L245,417"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6667;0.7250"/></circle>
+<text x="358" y="565" font-size="24" font-weight="400" fill="#555" text-anchor="end">appels au LLM : </text>
+<text x="364" y="565" font-size="24" font-weight="700" fill="#d9480f" opacity="0">1<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0250;0.2917"/></text>
+<text x="364" y="565" font-size="24" font-weight="700" fill="#d9480f" opacity="0">2<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2917;0.5583"/></text>
+<text x="364" y="565" font-size="24" font-weight="700" fill="#d9480f" opacity="0">3<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5583;0.9992"/></text>
+<text x="368" y="608" font-size="24" font-weight="400" fill="#555" text-anchor="middle"><tspan font-weight="700">3 appels au LLM</tspan>, JSON brut dans le contexte</text>
+<text x="368" y="692" font-size="26" font-weight="400" fill="#555" text-anchor="middle" font-style="italic">Boucle d’outils JSON standard</text>
+<rect x="765" y="133" width="145" height="74" fill="#dfe1f3" stroke="#222" stroke-width="3.5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.0250;0.0750"/></rect>
+<text x="838" y="181" font-size="30" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<path d="M917,170 L972,170" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<rect x="980" y="141" width="435" height="58" rx="8" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="1197" y="179" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">execute(&quot;script.js&quot;)</text>
+<path d="M1197,207 L1197,243" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<rect x="980" y="252" width="436" height="192" rx="12" fill="#262626" stroke="#111" stroke-width="2"/>
+<circle cx="1011" cy="279" r="6" fill="#e05d5d"/><circle cx="1033" cy="279" r="6" fill="#e8b14f"/><circle cx="1054" cy="279" r="6" fill="#5bb86b"/>
+<text x="1197" y="286" font-size="20" font-weight="400" fill="#999" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">script.js</text>
+<rect x="992" y="304" width="412" height="30" rx="4" fill="#d9480f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1583;0.1667;0.2167;0.2250;1"/></rect>
+<text x="1005" y="327" font-size="21" font-weight="400" fill="#eee" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">prs = await list_prs()</text>
+<rect x="992" y="336" width="412" height="30" rx="4" fill="#d9480f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2250;0.2333;0.2833;0.2917;1"/></rect>
+<text x="1005" y="359" font-size="21" font-weight="400" fill="#eee" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">d = await get_diff(prs[0])</text>
+<rect x="992" y="368" width="412" height="30" rx="4" fill="#d9480f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2917;0.3000;0.3500;0.3583;1"/></rect>
+<text x="1005" y="391" font-size="21" font-weight="400" fill="#eee" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">await comment(prs[0], d)</text>
+<rect x="992" y="400" width="412" height="30" rx="4" fill="#d9480f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3583;0.3667;0.4167;0.4250;1"/></rect>
+<text x="1005" y="423" font-size="21" font-weight="400" fill="#7ecf86" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">return &quot;Reviewed PR #42&quot;</text>
+<path d="M975,352 L838,352 L838,215" fill="none" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0583;0.1000;1" calcMode="linear" path="M917,170 L972,170"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0583;0.1000"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1083;0.1500;1" calcMode="linear" path="M1197,207 L1197,243"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1083;0.1500"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.4250;0.5083;1" calcMode="linear" path="M975,352 L838,352 L838,215"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4250;0.5083"/></circle>
+<g opacity="0"><text x="757" y="492" font-size="22" font-weight="400" fill="#111" text-anchor="start">le JSON intermédiaire</text>
+<text x="757" y="521" font-size="22" font-weight="700" fill="#111" text-anchor="start">reste dans la sandbox</text>
+<path d="M975,497 C1050,497 1098,486 1102,458" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#fo)"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.1667;0.1958;1"/></g>
+<text x="1078" y="565" font-size="24" font-weight="400" fill="#555" text-anchor="end">appels au LLM : </text>
+<text x="1084" y="565" font-size="24" font-weight="700" fill="#d9480f" opacity="0">1<animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.0250;0.0292;1"/></text>
+<text x="1088" y="608" font-size="24" font-weight="400" fill="#111" text-anchor="middle"><tspan font-weight="700">1 appel au LLM</tspan>, résultat final uniquement</text>
+<rect x="958" y="651" width="52" height="65" fill="#222"/><rect x="970.48" y="663.35" width="27.04" height="40.3" fill="#d0d0d0"/><rect x="970.48" y="663.35" width="27.04" height="13.702" fill="#fff"/>
+<text x="1040" y="697" font-size="36" font-weight="700" fill="#111" text-anchor="start">OpenCode</text>
+</svg>

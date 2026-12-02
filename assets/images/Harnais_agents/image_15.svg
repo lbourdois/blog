@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 644" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <path id="pa" d="M160,415 H195 V362 H236"/>
+    <path id="pb" d="M160,415 H195 V470 H236"/>
+    <path id="pc" d="M528,362 H568 V415 H620"/>
+    <path id="pd" d="M528,470 H568 V415 H620"/>
+    <path id="ps" d="M624,237 V408"/>
+    <path id="pe" d="M632,415 H700"/>
+    <path id="pf" d="M836,415 H894"/>
+    <path id="pg" d="M1135,415 H1282"/>
+    <path id="ph" d="M1347,262 V374"/>
+  </defs>
+  <rect width="1456" height="644" fill="#fff"/>
+
+  <!-- logo pi -->
+  <rect x="36" y="36" width="44" height="26" fill="#f0968a"/>
+  <rect x="62" y="36" width="18" height="40" fill="#f0968a"/>
+  <rect x="36" y="62" width="26" height="14" fill="#4f9cc6"/>
+  <rect x="36" y="62" width="14" height="34" fill="#4f9cc6"/>
+  <rect x="80" y="66" width="16" height="30" fill="#f4c158"/>
+  <text x="118" y="80" font-size="36" font-weight="700" fill="#111">pi</text>
+
+  <text x="608" y="124" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Tour actif</text>
+  <text x="1310" y="124" text-anchor="middle" font-size="26" font-weight="700" fill="#555">Tour suivant</text>
+  <line x1="1185" y1="105" x2="1185" y2="548" stroke="#111" stroke-width="2.5" stroke-dasharray="4 6"/>
+
+  <!-- connexions -->
+  <g fill="none" stroke="#111" stroke-width="3">
+    <path d="M160,415 H195 V362 H228" marker-end="url(#fl)"/>
+    <path d="M195,415 V470 H228" marker-end="url(#fl)"/>
+    <path d="M530,362 H568 V470 H530"/>
+    <line x1="568" y1="415" x2="618" y2="415"/>
+    <line x1="632" y1="415" x2="693" y2="415" marker-end="url(#fl)"/>
+    <line x1="836" y1="415" x2="886" y2="415" marker-end="url(#fl)"/>
+    <line x1="1135" y1="415" x2="1274" y2="415" marker-end="url(#fl)"/>
+    <line x1="624" y1="240" x2="624" y2="398" marker-end="url(#fl)"/>
+    <path d="M712,557 C650,557 624,530 624,440" marker-end="url(#fl)"/>
+    <line x1="1347" y1="264" x2="1347" y2="366" marker-end="url(#fl)"/>
+  </g>
+  <circle cx="624" cy="415" r="7" fill="#111"/>
+  <!-- pulsation du point d'injection -->
+  <circle cx="624" cy="415" r="14" fill="none" stroke="#d9480f" stroke-width="4" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.37"/>
+    <animate attributeName="r" dur="12s" repeatCount="indefinite" values="14;14;22;14;22;14" keyTimes="0;0.3;0.32;0.34;0.36;1"/>
+  </circle>
+
+  <!-- LLM n°1 -->
+  <rect x="33" y="379" width="126" height="73" fill="#dfe1f3" stroke="#222" stroke-width="3.5">
+    <animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#d9480f;#222" keyTimes="0;0.06"/></rect>
+  <text x="96" y="427" text-anchor="middle" font-size="32" font-weight="700" fill="#5560b8">LLM</text>
+
+  <!-- outils en parallèle -->
+  <circle cx="385" cy="297" r="18" fill="#111"/>
+  <text x="385" y="306" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
+  <g stroke="#111" stroke-width="2.5" stroke-dasharray="4 3" fill="#c23b3b">
+    <rect x="240" y="332" width="288" height="58" rx="8"/>
+    <rect x="240" y="440" width="288" height="58" rx="8"/>
+  </g>
+  <g fill="none" stroke="#d9480f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0.3;1;0.3;1;0;0" keyTimes="0;0.11;0.13;0.15;0.17;0.19;0.21;0.24;1"/>
+    <rect x="236" y="328" width="296" height="66" rx="10"/>
+    <rect x="236" y="436" width="296" height="66" rx="10"/>
+  </g>
+  <g font-size="22" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="384" y="369">read("auth.py")</text>
+    <text x="384" y="477">bash("pytest")</text>
+  </g>
+  <text x="385" y="552" text-anchor="middle" font-size="24" fill="#555">exécutés en <tspan font-weight="700">parallèle</tspan></text>
+
+  <!-- 2 : message de réorientation -->
+  <circle cx="432" cy="207" r="18" fill="#111"/>
+  <text x="432" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.17;0.19;1"/>
+    <rect x="466" y="189" width="66" height="34" rx="6" fill="#d4999a"/>
+    <text x="499" y="213" text-anchor="middle" font-size="20" font-weight="700" fill="#111">user</text>
+    <rect x="546" y="181" width="228" height="50" rx="12" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <text x="660" y="214" text-anchor="middle" font-size="23" fill="#111">Vérifie token.py</text>
+  </g>
+  <text x="642" y="304" font-size="24" font-weight="700" fill="#111">réorientation</text>
+  <text x="722" y="553" font-size="23" fill="#111">injecté juste <tspan font-weight="700">avant</tspan></text>
+  <text x="722" y="582" font-size="23" fill="#111">le prochain appel au LLM</text>
+
+  <!-- LLM n°2 et résultat -->
+  <rect x="705" y="379" width="126" height="73" fill="#dfe1f3" stroke="#222" stroke-width="3.5">
+    <animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.42;0.5"/></rect>
+  <text x="768" y="427" text-anchor="middle" font-size="32" font-weight="700" fill="#5560b8">LLM</text>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.55;0.57;1"/>
+    <rect x="898" y="389" width="232" height="52" rx="8" fill="#ad4fd1" stroke="#222" stroke-width="2.5"/>
+    <text x="1014" y="423" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">auth.py corrigé</text>
+  </g>
+
+  <!-- 3 : message de suivi -->
+  <circle cx="1347" cy="168" r="18" fill="#111"/>
+  <text x="1347" y="177" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.38;0.40;1"/>
+    <rect x="1212" y="213" width="66" height="34" rx="6" fill="#d4999a"/>
+    <text x="1245" y="237" text-anchor="middle" font-size="20" font-weight="700" fill="#111">user</text>
+    <rect x="1290" y="205" width="132" height="50" rx="12" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <text x="1356" y="238" text-anchor="middle" font-size="23" fill="#111">Lance lint</text>
+  </g>
+  <text x="1335" y="318" text-anchor="end" font-size="24" font-weight="700" fill="#111">suivi</text>
+  <rect x="1286" y="379" width="126" height="73" fill="#dfe1f3" stroke="#222" stroke-width="3.5">
+    <animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.72;0.95"/></rect>
+  <text x="1349" y="427" text-anchor="middle" font-size="32" font-weight="700" fill="#5560b8">LLM</text>
+  <text x="1347" y="553" text-anchor="middle" font-size="23" fill="#555">attend la fin</text>
+  <text x="1347" y="582" text-anchor="middle" font-size="23" fill="#555">du tour</text>
+
+  <!-- jetons (cycle 12 s) -->
+  <g fill="#d9480f">
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.11;1" calcMode="linear"><mpath xlink:href="#pa"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.11"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.11;1" calcMode="linear"><mpath xlink:href="#pb"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.11"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.24;0.30;1" calcMode="linear"><mpath xlink:href="#pc"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.30"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.24;0.30;1" calcMode="linear"><mpath xlink:href="#pd"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.30"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.21;0.30;1" calcMode="linear"><mpath xlink:href="#ps"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.19;0.30"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.36;0.42;1" calcMode="linear"><mpath xlink:href="#pe"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.42"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.50;0.55;1" calcMode="linear"><mpath xlink:href="#pf"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.50;0.55"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.58;0.66;1" calcMode="linear"><mpath xlink:href="#pg"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.58;0.66"/></circle>
+    <!-- message de suivi : attend en haut, puis descend une fois le tour terminé -->
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.66;0.72;1" calcMode="linear"><mpath xlink:href="#ph"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0.35;1;0.35;1;0.35;1;1;0;0" keyTimes="0;0.40;0.41;0.46;0.51;0.56;0.61;0.64;0.66;0.72;0.73;1"/></circle>
+  </g>
+</svg>

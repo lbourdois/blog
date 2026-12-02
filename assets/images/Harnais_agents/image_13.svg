@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 680" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <path id="pl" d="M367,180 V222"/>
+    <path id="pr" d="M1088,180 V222"/>
+  </defs>
+  <rect width="1456" height="680" fill="#fff"/>
+
+  <!-- ============ GAUCHE : réécriture complète (cycle 10 s) ============ -->
+  <text x="367" y="65" text-anchor="middle" font-size="34" font-weight="700" fill="#111">Réécriture du fichier</text>
+  <rect x="118" y="117" width="500" height="57" rx="8" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="368" y="154" text-anchor="middle" font-size="23" font-weight="700" fill="#fff" font-family="'JetBrains Mono', Consolas, monospace">write_file("auth.py", ...)</text>
+  <line x1="367" y1="182" x2="367" y2="222" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="66" y="234" width="604" height="232" rx="14" fill="#222" stroke="#111" stroke-width="3"/>
+  <circle cx="95" cy="258" r="6" fill="#e0605a"/><circle cx="116" cy="258" r="6" fill="#e3b75a"/><circle cx="137" cy="258" r="6" fill="#6dbb6d"/>
+  <text x="368" y="267" text-anchor="middle" font-size="21" fill="#999" font-family="'JetBrains Mono', Consolas, monospace">auth.py</text>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" xml:space="preserve">
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.08"/>
+      <rect x="89" y="283" width="558" height="31" rx="3" fill="#3a3f4b"/><text x="96" y="306" fill="#eee">1 import jwt</text></g>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.19"/>
+      <rect x="89" y="317" width="558" height="31" rx="3" fill="#3a3f4b"/><text x="96" y="340" fill="#aaa"> ... (lignes 2-41)</text></g>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.30"/>
+      <rect x="89" y="351" width="558" height="31" rx="3" fill="#1e4d30"/><text x="96" y="374" fill="#eee">42 if token.exp &lt;= now:</text></g>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.41"/>
+      <rect x="89" y="385" width="558" height="31" rx="3" fill="#3a3f4b"/><text x="96" y="408" fill="#aaa"> ... (lignes 43-599)</text></g>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.52"/>
+      <rect x="89" y="419" width="558" height="31" rx="3" fill="#3a3f4b"/><text x="96" y="442" fill="#eee">600 return session</text></g>
+  </g>
+  <!-- curseur d'écriture -->
+  <rect x="89" width="6" height="31" fill="#d9480f" opacity="0">
+    <animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="discrete" values="283;317;351;385;419" keyTimes="0;0.19;0.30;0.41;0.52"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.06;0.56"/>
+    <animate attributeName="x" dur="10s" repeatCount="indefinite" values="89;89;641;89;641;89;641;89;641;89;641;641" keyTimes="0;0.08;0.19;0.19;0.30;0.30;0.41;0.41;0.52;0.52;0.56;1"/>
+  </rect>
+  <text x="367" y="523" text-anchor="middle" font-size="26" fill="#555" opacity="0">réécrit <tspan font-weight="700">les 600 lignes</tspan>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.53;0.56;1"/></text>
+  <image x="232" y="557" width="74" height="68" href="data:image/png;base64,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"/>
+  <text x="322" y="606" font-size="36" font-weight="700" fill="#111">TinyAgent</text>
+
+  <line x1="730" y1="40" x2="730" y2="635" stroke="#111" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"/>
+
+  <!-- ============ DROITE : modification ciblée ============ -->
+  <text x="1088" y="65" text-anchor="middle" font-size="34" font-weight="700" fill="#111">Modifications ciblées</text>
+  <rect x="838" y="117" width="500" height="57" rx="8" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="1088" y="154" text-anchor="middle" font-size="23" font-weight="700" fill="#fff" font-family="'JetBrains Mono', Consolas, monospace">edit("auth.py", old, new)</text>
+  <line x1="1088" y1="182" x2="1088" y2="222" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="786" y="234" width="604" height="232" rx="14" fill="#222" stroke="#111" stroke-width="3"/>
+  <circle cx="815" cy="258" r="6" fill="#e0605a"/><circle cx="836" cy="258" r="6" fill="#e3b75a"/><circle cx="857" cy="258" r="6" fill="#6dbb6d"/>
+  <text x="1088" y="267" text-anchor="middle" font-size="21" fill="#999" font-family="'JetBrains Mono', Consolas, monospace">auth.py</text>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" xml:space="preserve">
+    <text x="809" y="306" fill="#8fb8e8">@@ -41,3 +41,3 @@ auth.py</text>
+    <text x="809" y="340" fill="#eee">def check_expiry(token, now):</text>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.08"/>
+      <rect x="809" y="351" width="558" height="31" rx="3" fill="#5e2a2a"/><text x="816" y="374" fill="#eee">- if token.exp &lt; now:</text></g>
+    <g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.13"/>
+      <rect x="809" y="385" width="558" height="31" rx="3" fill="#1e4d30"/><text x="816" y="408" fill="#eee">+ if token.exp &lt;= now:</text></g>
+    <text x="809" y="442" fill="#eee">raise ExpiredError()</text>
+  </g>
+  <text x="1088" y="523" text-anchor="middle" font-size="26" fill="#111" opacity="0">envoie <tspan font-weight="700">1 ligne modifiée</tspan>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.14;0.17;1"/></text>
+  <rect x="1031" y="561" width="48" height="22" fill="#f0968a"/>
+  <rect x="1061" y="561" width="18" height="36" fill="#f0968a"/>
+  <rect x="1031" y="583" width="30" height="16" fill="#4f9cc6"/>
+  <rect x="1031" y="583" width="16" height="42" fill="#4f9cc6"/>
+  <rect x="1079" y="595" width="17" height="30" fill="#f4c158"/>
+  <text x="1116" y="607" font-size="36" font-weight="700" fill="#111">pi</text>
+
+  <!-- jetons de départ -->
+  <g fill="#d9480f">
+    <circle r="9" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.01;0.06;1" calcMode="linear"><mpath xlink:href="#pl"/></animateMotion>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.01;0.06"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.01;0.06;1" calcMode="linear"><mpath xlink:href="#pr"/></animateMotion>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.01;0.06"/></circle>
+  </g>
+</svg>

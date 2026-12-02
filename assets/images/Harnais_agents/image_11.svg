@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="620" fill="#fff"/>
+
+  <!-- logo + titre -->
+  <rect x="36" y="36" width="44" height="26" fill="#f0968a"/>
+  <rect x="36" y="52" width="26" height="44" fill="#4f9cc6"/>
+  <rect x="80" y="66" width="16" height="30" fill="#f4c158"/>
+  <rect x="62" y="62" width="18" height="14" fill="#fff"/>
+  <text x="118" y="80" font-size="36" font-weight="700" fill="#111">pi</text>
+
+  <!-- axe -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="24" fill="#555" text-anchor="middle">
+    <text x="66" y="128">0k</text><text x="390" y="128">50k</text><text x="728" y="128">100k</text>
+    <text x="1066" y="128">150k</text><text x="1376" y="128" font-weight="700" fill="#111">200k</text>
+  </g>
+  <g stroke="#777" stroke-width="2.5">
+    <line x1="52" y1="148" x2="1404" y2="148"/>
+    <line x1="52" y1="140" x2="52" y2="156"/><line x1="390" y1="140" x2="390" y2="156"/>
+    <line x1="728" y1="140" x2="728" y2="156"/><line x1="1066" y1="140" x2="1066" y2="156"/>
+    <line x1="1404" y1="140" x2="1404" y2="156"/>
+  </g>
+
+  <!-- ===== AVANT (cycle 10 s) ===== -->
+  <text x="52" y="199" font-size="23" fill="#111"><tspan font-weight="700">Avant</tspan> (184k / 200k)</text>
+  <rect x="52" y="215" width="1352" height="77" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+  <!-- remplissage progressif des tours 1 à 38 -->
+  <rect x="52" y="215" height="77" fill="#f2f2f2" width="0">
+    <animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;1108;1108" keyTimes="0;0.03;0.3;1"/>
+  </rect>
+  <g stroke="#d6d6d6" stroke-width="2" opacity="0">
+    <line x1="124" y1="215" x2="124" y2="292"/><line x1="196" y1="215" x2="196" y2="292"/>
+    <line x1="268" y1="215" x2="268" y2="292"/><line x1="340" y1="215" x2="340" y2="292"/>
+    <line x1="412" y1="215" x2="412" y2="292"/><line x1="484" y1="215" x2="484" y2="292"/>
+    <line x1="556" y1="215" x2="556" y2="292"/><line x1="628" y1="215" x2="628" y2="292"/>
+    <line x1="700" y1="215" x2="700" y2="292"/><line x1="772" y1="215" x2="772" y2="292"/>
+    <line x1="844" y1="215" x2="844" y2="292"/><line x1="916" y1="215" x2="916" y2="292"/>
+    <line x1="988" y1="215" x2="988" y2="292"/><line x1="1060" y1="215" x2="1060" y2="292"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.3"/>
+  </g>
+  <text x="605" y="263" text-anchor="middle" font-size="24" fill="#111" opacity="0">Tours 1 à 38 (<tspan font-weight="700">164k</tspan>)
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3;0.34;1"/>
+  </text>
+  <rect x="52" y="215" width="1108" height="77" fill="none" stroke="#111" stroke-width="3.5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.3"/>
+  </rect>
+  <g opacity="0">
+    <rect x="1160" y="215" width="135" height="77" fill="#fff" stroke="#111" stroke-width="4"/>
+    <text x="1227" y="262" text-anchor="middle" font-size="23" font-weight="700" fill="#111">39-40</text>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.31;0.36;1"/>
+  </g>
+
+  <!-- flèche de compaction -->
+  <g opacity="0">
+    <line x1="728" y1="308" x2="728" y2="408" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+    <text x="752" y="367" font-size="23" fill="#555"><tspan font-weight="700">compacter</tspan> (résumer les anciens tours)</text>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4;0.45;1"/>
+  </g>
+
+  <!-- ===== APRÈS ===== -->
+  <g opacity="0">
+    <rect x="52" y="428" width="1352" height="77" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.45;0.48;1"/>
+  </g>
+  <!-- bloc des anciens tours qui se réduit en résumé -->
+  <rect x="52" y="428" height="77" width="0" stroke="#111" stroke-width="3" fill="#f2f2f2">
+    <animate attributeName="width" dur="10s" repeatCount="indefinite" values="0;0;1108;1108;36;36" keyTimes="0;0.45;0.46;0.5;0.65;1"/>
+    <animate attributeName="fill" dur="10s" repeatCount="indefinite" values="#f2f2f2;#f2f2f2;#ad4fd1;#ad4fd1" keyTimes="0;0.5;0.65;1"/>
+  </rect>
+  <!-- tours 39-40 conservés tels quels, qui glissent vers la gauche -->
+  <g opacity="0">
+    <rect y="428" width="135" height="77" fill="#fff" stroke="#111" stroke-width="4">
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" values="1160;1160;88;88" keyTimes="0;0.5;0.65;1"/>
+    </rect>
+    <text y="476" text-anchor="middle" font-size="23" font-weight="700" fill="#111">39-40
+      <animate attributeName="x" dur="10s" repeatCount="indefinite" values="1227;1227;155;155" keyTimes="0;0.5;0.65;1"/>
+    </text>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.46"/>
+  </g>
+
+  <!-- annotations finales -->
+  <g opacity="0">
+    <text x="52" y="390" font-size="23" fill="#111"><tspan font-weight="700">résumé 1-38</tspan> (~2k)</text>
+    <line x1="70" y1="404" x2="70" y2="422" stroke="#111" stroke-width="2.5"/>
+    <line x1="155" y1="511" x2="155" y2="530" stroke="#111" stroke-width="2.5"/>
+    <text x="90" y="563" font-size="23" fill="#111">conservés <tspan font-weight="700">tels quels</tspan> (20k)</text>
+    <text x="1404" y="410" text-anchor="end" font-size="23" fill="#111"><tspan font-weight="700">Après</tspan> (22k / 200k)</text>
+    <text x="813" y="474" text-anchor="middle" font-size="24" fill="#555"><tspan font-weight="700">178k</tspan> libres</text>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.66;0.71;1"/>
+  </g>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 716" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fo" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <path id="trace" d="M360,260 L540,260 L615,408 L910,408 L1012,523 L1135,523 L1215,260 L1376,260"/>
+    <path id="ci" d="M380,372 L880,372"/>
+  </defs>
+  <rect width="1456" height="716" fill="#fff"/>
+
+  <!-- logo + titre -->
+  <g fill="#e8453c">
+    <circle cx="42" cy="60" r="9"/><circle cx="90" cy="60" r="9"/>
+    <circle cx="66" cy="66" r="24"/>
+    <rect x="54" y="84" width="6" height="10" rx="3"/><rect x="72" y="84" width="6" height="10" rx="3"/>
+  </g>
+  <circle cx="58" cy="57" r="5" fill="#1e2a3a"/><circle cx="74" cy="57" r="5" fill="#1e2a3a"/>
+  <text x="118" y="80" font-size="36" font-weight="700" fill="#111">OpenClaw</text>
+
+  <!-- colonnes -->
+  <g font-size="24" font-weight="700" fill="#111" text-anchor="middle">
+    <text x="494" y="137">Sessions de la journée</text>
+    <text x="882" y="137">Rêve nocturne</text>
+    <text x="1248" y="137">Session suivante</text>
+  </g>
+  <rect x="676" y="160" width="412" height="402" fill="#f4f4f4"/>
+  <!-- surbrillance de la phase en cours -->
+  <rect x="690" y="208" width="124" height="350" fill="#fde7d9" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.255;0.32"/>
+  </rect>
+  <rect x="820" y="208" width="124" height="350" fill="#fde7d9" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.32;0.40"/>
+  </rect>
+  <rect x="950" y="208" width="124" height="350" fill="#fde7d9" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.40;0.49"/>
+  </rect>
+  <g stroke="#bbb" stroke-width="2" stroke-dasharray="7 6">
+    <line x1="676" y1="160" x2="676" y2="562"/><line x1="1088" y1="160" x2="1088" y2="562"/>
+  </g>
+  <g stroke="#ddd" stroke-width="2">
+    <line x1="752" y1="212" x2="752" y2="552"/><line x1="882" y1="212" x2="882" y2="552"/><line x1="1012" y1="212" x2="1012" y2="552"/>
+  </g>
+  <g font-size="22" text-anchor="middle" fill="#666">
+    <text x="752" y="194"><tspan font-weight="700">1</tspan> Léger</text>
+    <text x="882" y="194"><tspan font-weight="700">2</tspan> Profond</text>
+    <text x="1012" y="194" fill="#111"><tspan font-weight="700">3</tspan> REM</text>
+  </g>
+
+  <!-- lignes de niveaux -->
+  <g stroke="#ddd" stroke-width="2">
+    <line x1="312" y1="260" x2="1408" y2="260"/>
+    <line x1="312" y1="396" x2="1408" y2="396"/>
+    <line x1="312" y1="523" x2="1408" y2="523"/>
+  </g>
+  <text x="288" y="268" text-anchor="end" font-size="23" font-weight="700" fill="#111">Contexte actif</text>
+  <text x="288" y="403" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="22" fill="#555">memory/daily.md</text>
+  <text x="288" y="531" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="22" font-weight="700" fill="#111">MEMORY.md</text>
+
+  <!-- fait éphémère : « Journal du check CI », élagué pendant le sommeil profond -->
+  <text x="443" y="349" text-anchor="middle" font-size="22" fill="#666">Journal du check CI</text>
+  <circle cx="380" cy="372" r="8" fill="#fff" stroke="#999" stroke-width="2.5"/>
+  <line x1="380" y1="372" x2="880" y2="372" stroke="#999" stroke-width="2.5" stroke-dasharray="7 6" opacity="0.35"/>
+  <line x1="380" y1="372" y2="372" stroke="#999" stroke-width="2.5" stroke-dasharray="7 6">
+    <animate attributeName="x2" dur="13s" repeatCount="indefinite" values="380;380;880;880" keyTimes="0;0.0385;0.352;1"/>
+  </line>
+  <g opacity="0">
+    <path d="M871,363 L889,381 M889,363 L871,381" stroke="#777" stroke-width="3"/>
+    <text x="882" y="349" text-anchor="middle" font-size="22" font-style="italic" fill="#666">élagué</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.352;0.362;1"/>
+  </g>
+  <circle r="7" fill="#999" opacity="0">
+    <animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0385;0.352;1" calcMode="linear"><mpath xlink:href="#ci"/></animateMotion>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0385;0.352"/>
+  </circle>
+
+  <!-- fait durable : « Préfère pytest » -->
+  <text x="440" y="230" text-anchor="middle" font-size="23" font-weight="700" fill="#111">"Préfère pytest"</text>
+  <path d="M360,260 L540,260 L615,408 L910,408 L1012,523 L1135,523 L1215,260 L1376,260" pathLength="1000"
+    fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-dasharray="1000 1000">
+    <animate attributeName="stroke-dashoffset" dur="13s" repeatCount="indefinite" values="1000;1000;0;0" keyTimes="0;0.0385;0.731;1"/>
+  </path>
+  <circle cx="360" cy="260" r="10" fill="#fff" stroke="#111" stroke-width="3"/>
+  <circle cx="540" cy="260" r="7" fill="#111" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.131;0.14;1"/></circle>
+  <g opacity="0">
+    <circle cx="615" cy="408" r="10" fill="#f0c97a" stroke="#111" stroke-width="2.5"/>
+    <text x="626" y="309" text-anchor="middle" font-size="22" font-style="italic" fill="#555">flush</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.216;0.226;1"/>
+  </g>
+  <g opacity="0">
+    <circle cx="1012" cy="523" r="11" fill="#f0c97a" stroke="#111" stroke-width="2.5"/>
+    <path d="M865,620 C960,616 1012,600 1012,552" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#fo)"/>
+    <text x="580" y="614" font-size="23" fill="#111">promu pendant la nuit dans</text>
+    <text x="580" y="645" font-size="23" fill="#111"><tspan font-weight="700">MEMORY.md</tspan> à long terme</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.445;0.46;1"/>
+  </g>
+  <g opacity="0">
+    <circle cx="1215" cy="260" r="7" fill="#111"/>
+    <text x="1296" y="231" text-anchor="middle" font-size="23" fill="#111">chargé au démarrage</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.648;0.66;1"/>
+  </g>
+  <circle cx="1376" cy="260" r="7" fill="#111" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.731;0.74;1"/></circle>
+
+  <!-- jeton qui suit le fait durable -->
+  <circle r="9" fill="#d9480f" opacity="0">
+    <animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0385;0.731;1" calcMode="linear"><mpath xlink:href="#trace"/></animateMotion>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0385;0.731"/>
+  </circle>
+</svg>

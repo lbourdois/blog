@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 764" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <path id="p0" d="M274,190 V232"/>
+    <path id="p1" d="M545,345 H676"/>
+    <path id="p2" d="M285,606 V620 Q285,630 295,630 H676"/>
+    <path id="p3" d="M1162,556 H1242"/>
+  </defs>
+  <rect width="1456" height="764" fill="#fff"/>
+
+  <!-- logo pi -->
+  <rect x="36" y="36" width="44" height="26" fill="#f0968a"/>
+  <rect x="62" y="36" width="18" height="40" fill="#f0968a"/>
+  <rect x="36" y="62" width="26" height="14" fill="#4f9cc6"/>
+  <rect x="36" y="62" width="14" height="34" fill="#4f9cc6"/>
+  <rect x="80" y="66" width="16" height="30" fill="#f4c158"/>
+  <text x="118" y="80" font-size="36" font-weight="700" fill="#111">pi</text>
+
+  <!-- appel d'outil -->
+  <rect x="92" y="133" width="365" height="57" rx="8" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="274" y="170" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="'JetBrains Mono', Consolas, monospace">bash("pytest")</text>
+  <line x1="274" y1="197" x2="274" y2="224" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <!-- sortie du terminal (cycle 12 s) -->
+  <path d="M47,240 H502 Q516,240 516,254 V425 H33 V254 Q33,240 47,240 Z" fill="#888"/>
+  <circle cx="56" cy="261" r="5.5" fill="#f2a7a2"/><circle cx="74" cy="261" r="5.5" fill="#f2dca5"/><circle cx="92" cy="261" r="5.5" fill="#bfe0bf"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" xml:space="preserve">
+    <text x="51" y="305" fill="#a9c6e6" font-weight="700" opacity="0">pytest<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.07"/></text>
+    <text x="51" y="337" fill="#c8c8c8" opacity="0">collected 1,420 items<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.10"/></text>
+    <text x="51" y="369" fill="#c8c8c8" opacity="0">test_api.py ......<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.13"/></text>
+    <text x="51" y="401" fill="#c8c8c8" opacity="0">... (13 000 lignes)<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.16"/></text>
+  </g>
+  <line x1="33" y1="435" x2="528" y2="435" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <path d="M33,445 H516 V586 Q516,600 502,600 H47 Q33,600 33,586 Z" fill="#222"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" xml:space="preserve">
+    <text x="51" y="481" fill="#eee" opacity="0">FAILED test_auth.py:42<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.20"/></text>
+    <text x="51" y="513" fill="#eee" opacity="0">E assert exp &lt;= now<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.23"/></text>
+    <text x="51" y="545" fill="#f4b6b0" opacity="0">auth.py:42: Expired<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.26"/></text>
+    <text x="51" y="577" fill="#eee" opacity="0">1 failed, 1419 passed<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.29"/></text>
+  </g>
+
+  <!-- journal complet → disque -->
+  <path d="M528,258 H545 V580 H528" fill="none" stroke="#111" stroke-width="3"/>
+  <line x1="545" y1="345" x2="672" y2="345" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <text x="612" y="300" text-anchor="middle" font-size="23" fill="#333">journal</text><text x="612" y="327" text-anchor="middle" font-size="23" fill="#333">complet</text>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.42;0.45;1"/>
+    <rect x="685" y="245" width="473" height="152" fill="#f4f4f4" stroke="#111" stroke-width="3"/>
+    <rect x="685" y="245" width="473" height="48" fill="#111"/>
+    <text x="921" y="278" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="'JetBrains Mono', Consolas, monospace">/tmp/pytest.log</text>
+    <text x="707" y="333" font-size="23" fill="#555" font-family="'JetBrains Mono', Consolas, monospace">1: pytest</text>
+    <text x="707" y="372" font-size="23" fill="#111">les 15 000 lignes sur le disque</text>
+  </g>
+
+  <!-- 2 000 dernières lignes → prompt -->
+  <path d="M285,606 V620 Q285,630 295,630 H672" fill="none" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <text x="483" y="668" text-anchor="middle" font-size="23" fill="#333">les 2 000 dernières lignes</text>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.6;0.63;1"/>
+    <rect x="685" y="445" width="473" height="223" fill="#fff" stroke="#111" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <rect x="1056" y="445" width="102" height="32" fill="#111"/>
+    <text x="1107" y="469" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">prompt</text>
+    <rect x="711" y="498" width="120" height="42" rx="5" fill="#f2f2f2" stroke="#333" stroke-width="2.5"/>
+    <text x="771" y="527" text-anchor="middle" font-size="22" font-weight="700" fill="#111">Système</text>
+    <rect x="843" y="498" width="128" height="42" rx="5" fill="#f0c97a" stroke="#333" stroke-width="2.5"/>
+    <text x="907" y="527" text-anchor="middle" font-size="22" font-weight="700" fill="#111">Mémoire</text>
+    <rect x="985" y="498" width="97" height="42" rx="5" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <text x="1033" y="527" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Outils</text>
+    <rect x="710" y="558" width="428" height="89" rx="8" fill="#222"/>
+    <text x="728" y="592" font-size="22" fill="#f4b6b0" font-family="'JetBrains Mono', Consolas, monospace">auth.py:42: Expired</text>
+    <text x="728" y="628" font-size="22" fill="#ddd" font-family="'JetBrains Mono', Consolas, monospace">[complet : /tmp/pytest.log]</text>
+  </g>
+
+  <!-- LLM -->
+  <line x1="1166" y1="556" x2="1238" y2="556" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <rect x="1250" y="515" width="172" height="83" fill="#dfe1f3" stroke="#222" stroke-width="4">
+    <animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.74;0.96"/>
+    <animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="4;7;4" keyTimes="0;0.74;0.96"/>
+  </rect>
+  <text x="1336" y="570" text-anchor="middle" font-size="38" font-weight="700" fill="#5560b8">LLM</text>
+
+  <!-- jetons -->
+  <g fill="#d9480f">
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.01;0.06;1" calcMode="linear"><mpath xlink:href="#p0"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.01;0.06"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.34;0.42;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.34;0.42"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.48;0.6;1" calcMode="linear"><mpath xlink:href="#p2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.48;0.6"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.67;0.74;1" calcMode="linear"><mpath xlink:href="#p3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.67;0.74"/></circle>
+  </g>
+</svg>

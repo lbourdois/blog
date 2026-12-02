@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 508" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1456" height="508" fill="#fff"/>
+
+  <!-- Poids du modèle -->
+  <text x="198" y="68" text-anchor="middle" font-size="28" font-weight="700" fill="#555">Poids du modèle</text>
+  <rect x="34" y="176" width="328" height="127" fill="#dfe1f3" stroke="#222" stroke-width="4"/>
+  <text x="198" y="229" text-anchor="middle" font-size="34" font-weight="700" fill="#5560b8">LLM</text>
+  <text x="198" y="273" text-anchor="middle" font-size="30" font-weight="700" fill="#111">avec raisonnement</text>
+
+  <text x="404" y="262" text-anchor="middle" font-size="52" font-weight="700" fill="#111">+</text>
+
+  <!-- Harnais d'agent -->
+  <text x="672" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#111">Harnais d'agent</text>
+  <rect x="446" y="93" width="452" height="292" fill="#eef7ee" stroke="#111" stroke-width="3"/>
+  <rect x="477" y="121" width="390" height="108" fill="#fff" stroke="#111" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="672" y="184" text-anchor="middle" font-size="23" fill="#555">brancher n'importe quel LLM
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.12;0.16;0.94;0.97;1"/>
+  </text>
+  <g fill="#000">
+    <rect x="476" y="260" width="124" height="88"/>
+    <rect x="606" y="260" width="112" height="88"/>
+    <rect x="724" y="260" width="144" height="88"/>
+  </g>
+  <g text-anchor="middle" fill="#fff">
+    <text x="538" y="298" font-size="20" font-weight="700">Mémoire</text>
+    <text x="538" y="324" font-size="17" fill="#ccc">sessions</text>
+    <text x="662" y="298" font-size="20" font-weight="700">Outils</text>
+    <text x="662" y="324" font-size="17" fill="#ccc">sandbox</text>
+    <text x="796" y="298" font-size="19" font-weight="700">Planification</text>
+    <text x="796" y="324" font-size="17" fill="#ccc">boucle d'agent</text>
+  </g>
+
+  <text x="940" y="262" text-anchor="middle" font-size="52" font-weight="700" fill="#111">=</text>
+
+  <!-- Agent -->
+  <text x="1202" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#111">Agent</text>
+  <rect x="982" y="93" width="440" height="292" fill="#eef7ee" stroke="#111" stroke-width="3"/>
+  <g opacity="0">
+    <rect x="1010" y="147" width="384" height="118" fill="#dfe1f3" stroke="#222" stroke-width="4"/>
+    <text x="1202" y="198" text-anchor="middle" font-size="26" font-weight="700" fill="#5560b8">LLM</text>
+    <text x="1202" y="235" text-anchor="middle" font-size="27" font-weight="700" fill="#111">avec raisonnement</text>
+    <g fill="#000">
+      <rect x="1010" y="268" width="118" height="44"/>
+      <rect x="1134" y="268" width="110" height="44"/>
+      <rect x="1250" y="268" width="144" height="44"/>
+    </g>
+    <g text-anchor="middle" fill="#fff" font-size="19" font-weight="700">
+      <text x="1069" y="297">Mémoire</text>
+      <text x="1189" y="297">Outils</text>
+      <text x="1322" y="297">Planification</text>
+    </g>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.42;0.52;0.92;0.97;1"/>
+  </g>
+
+  <!-- copie du LLM qui vient se brancher dans le harnais -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite"
+      values="198 239.5;198 239.5;672 175;672 175" keyTimes="0;0.08;0.3;1" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1"/>
+    <animateTransform attributeName="transform" type="scale" additive="sum" dur="10s" repeatCount="indefinite"
+      values="1;1;0.85;0.85" keyTimes="0;0.08;0.3;1" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.92;0.97;1"/>
+    <rect x="-164" y="-63.5" width="328" height="127" fill="#dfe1f3" stroke="#d9480f" stroke-width="5"/>
+    <text x="0" y="-11" text-anchor="middle" font-size="34" font-weight="700" fill="#5560b8">LLM</text>
+    <text x="0" y="33" text-anchor="middle" font-size="30" font-weight="700" fill="#111">avec raisonnement</text>
+  </g>
+
+  <text x="727" y="449" text-anchor="middle" font-size="26" fill="#555">mêmes poids de modèle + logiciel de harnais différent = <tspan font-weight="700" fill="#333">agent différent</tspan></text>
+</svg>

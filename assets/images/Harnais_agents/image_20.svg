@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 868" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="flg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#999"/></marker>
+<marker id="fo" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1456" height="868" fill="#fff"/>
+<rect x="41" y="35" width="50" height="62" fill="#222"/><rect x="53.0" y="46.78" width="26.0" height="38.44" fill="#d0d0d0"/><rect x="53.0" y="46.78" width="26.0" height="13.0696" fill="#fff"/>
+<text x="118" y="80" font-size="38" font-weight="700" fill="#111" text-anchor="start">OpenCode</text>
+<text x="264" y="158" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Agent parent</text>
+<text x="1192" y="158" font-size="30" font-weight="700" fill="#111" text-anchor="middle">Sous-agent d’exploration</text>
+<rect x="33" y="181" width="461" height="260" rx="0" fill="#eef7ee" stroke="#111" stroke-width="3.5"></rect>
+<rect x="66" y="213" width="396" height="88" fill="#dfe1f3" stroke="#222" stroke-width="4"><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.0000;0.0462;0.7154;0.7615"/></rect>
+<text x="264" y="271" font-size="38" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<rect x="68" y="304" width="129" height="38" fill="#111"/>
+<text x="132.5" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Mémoire</text>
+<rect x="201" y="304" width="127" height="38" fill="#111"/>
+<text x="264.5" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Outils</text>
+<rect x="333" y="304" width="126" height="38" fill="#111"/>
+<text x="396.0" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Planification</text>
+<rect x="961" y="181" width="461" height="260" rx="0" fill="#eef7ee" stroke="#111" stroke-width="3.5"></rect>
+<rect x="994" y="213" width="396" height="88" fill="#dfe1f3" stroke="#222" stroke-width="4"><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.1462;0.1846"/></rect>
+<text x="1192" y="271" font-size="38" font-weight="700" fill="#5560b8" text-anchor="middle">LLM</text>
+<rect x="996" y="304" width="129" height="38" fill="#111"/>
+<text x="1060.5" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Mémoire</text>
+<rect x="1129" y="304" width="127" height="38" fill="#111"/>
+<text x="1192.5" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Outils</text>
+<rect x="1261" y="304" width="126" height="38" fill="#111"/>
+<text x="1324.0" y="329.84" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Planification</text>
+<rect x="141" y="372" width="72" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="177.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">read</text>
+<rect x="228" y="372" width="72" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="264.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">edit</text>
+<rect x="313" y="372" width="74" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="350.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">bash</text>
+<rect x="1069" y="372" width="72" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222;#d9480f;#222" keyTimes="0;0.1846;0.2308;0.3231;0.3692"/><animate attributeName="stroke-width" dur="13s" repeatCount="indefinite" calcMode="discrete" values="2;4;2;4;2" keyTimes="0;0.1846;0.2308;0.3231;0.3692"/></rect>
+<text x="1105.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">read</text>
+<rect x="1155" y="372" width="72" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222;#d9480f;#222" keyTimes="0;0.2308;0.2769;0.3692;0.4154"/><animate attributeName="stroke-width" dur="13s" repeatCount="indefinite" calcMode="discrete" values="2;4;2;4;2" keyTimes="0;0.2308;0.2769;0.3692;0.4154"/></rect>
+<text x="1191.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">grep</text>
+<rect x="1241" y="372" width="72" height="40" rx="6" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222;#d9480f;#222" keyTimes="0;0.2769;0.3231;0.4154;0.4615"/><animate attributeName="stroke-width" dur="13s" repeatCount="indefinite" calcMode="discrete" values="2;4;2;4;2" keyTimes="0;0.2769;0.3231;0.4154;0.4615"/></rect>
+<text x="1277.0" y="399" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">glob</text>
+<rect x="573" y="231" width="310" height="54" rx="8" fill="#c33c3c" stroke="#222" stroke-width="2" stroke-dasharray="5 3"></rect>
+<text x="728" y="266" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">subagent(&quot;Find bug&quot;)</text>
+<path d="M470,258 L563,258" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M890,258 L980,258" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M1043,447 L1043,512 L892,512" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M570,512 L412,512 L412,455" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<rect x="577" y="485" width="302" height="54" rx="8" fill="#ad4fd1" stroke="#222" stroke-width="2.5"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.6077;0.6615"/><animate attributeName="stroke-width" dur="13s" repeatCount="indefinite" calcMode="discrete" values="2.5;5;2.5" keyTimes="0;0.6077;0.6615"/></rect>
+<text x="728" y="520" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">Résumé (~200 tok)</text>
+<line x1="134" y1="451" x2="134" y2="578" stroke="#111" stroke-width="2.5" stroke-dasharray="4 5"/>
+<circle cx="134" cy="443" r="7" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<line x1="1062" y1="451" x2="1062" y2="578" stroke="#111" stroke-width="2.5" stroke-dasharray="4 5"/>
+<circle cx="1062" cy="443" r="7" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="264" y="612" font-size="25" font-weight="700" fill="#111" text-anchor="middle">fenêtre de contexte</text>
+<text x="1192" y="612" font-size="25" font-weight="700" fill="#111" text-anchor="middle">fenêtre de contexte isolée</text>
+<path d="M52,645 L478,645 M52,637 L52,653 M478,637 L478,653" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M980,645 L1406,645 M980,637 L980,653 M1406,637 L1406,653" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M52,724 L52,734 L168,734 L168,724" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M176,724 L176,734 L478,734 L478,724" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M980,724 L980,734 L1343,734 L1343,724" fill="none" stroke="#111" stroke-width="2.5"/>
+<path d="M1351,724 L1351,734 L1406,734 L1406,724" fill="none" stroke="#111" stroke-width="2.5"/>
+<rect x="52.0" y="661" width="24" height="54" rx="4" fill="#666"/>
+<rect x="82.9" y="661" width="24" height="54" rx="4" fill="#666"/>
+<rect x="113.8" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="113.8" y="661" width="24" height="54" rx="4" fill="#ad4fd1" stroke="#111" stroke-width="2.5" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.7154;0.7308;1"/></rect>
+<rect x="144.8" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="144.8" y="661" width="24" height="54" rx="4" fill="#ad4fd1" stroke="#111" stroke-width="2.5" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.7308;0.7462;1"/></rect>
+<rect x="175.7" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="206.6" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="237.5" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="268.5" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="299.4" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="330.3" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="361.2" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="392.2" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="423.1" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="454.0" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="980.0" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="980.0" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.1846;0.1962;0.8000;0.8462;1"/></rect>
+<rect x="1010.9" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1010.9" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.2077;0.2192;0.8000;0.8462;1"/></rect>
+<rect x="1041.8" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1041.8" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.2308;0.2423;0.8000;0.8462;1"/></rect>
+<rect x="1072.8" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1072.8" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.2538;0.2654;0.8000;0.8462;1"/></rect>
+<rect x="1103.7" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1103.7" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.2769;0.2885;0.8000;0.8462;1"/></rect>
+<rect x="1134.6" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1134.6" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.3000;0.3115;0.8000;0.8462;1"/></rect>
+<rect x="1165.5" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1165.5" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.3231;0.3346;0.8000;0.8462;1"/></rect>
+<rect x="1196.5" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1196.5" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.3462;0.3577;0.8000;0.8462;1"/></rect>
+<rect x="1227.4" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1227.4" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.3692;0.3808;0.8000;0.8462;1"/></rect>
+<rect x="1258.3" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1258.3" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.3923;0.4038;0.8000;0.8462;1"/></rect>
+<rect x="1289.2" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1289.2" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.4154;0.4269;0.8000;0.8462;1"/></rect>
+<rect x="1320.2" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1320.2" y="661" width="24" height="54" rx="4" fill="#666" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0.15;0.15" keyTimes="0;0.4385;0.4500;0.8000;0.8462;1"/></rect>
+<rect x="1351.1" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1351.1" y="661" width="24" height="54" rx="4" fill="#ad4fd1" stroke="#111" stroke-width="2.5" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4846;0.5000;1"/></rect>
+<rect x="1382.0" y="661" width="24" height="54" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="1382.0" y="661" width="24" height="54" rx="4" fill="#ad4fd1" stroke="#111" stroke-width="2.5" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.5038;0.5192;1"/></rect>
+<g opacity="0"><rect x="1076" y="668" width="170" height="40" rx="6" fill="#fff" stroke="#d9480f" stroke-width="2.5"/><text x="1161" y="696" font-size="22" font-weight="700" fill="#d9480f" text-anchor="middle">contexte jeté</text>
+<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.8154;0.8423;1"/></g>
+<text x="109" y="780" font-size="24" font-weight="700" fill="#111" text-anchor="middle">utilisés</text>
+<text x="109" y="814" font-size="22" font-weight="400" fill="#666" text-anchor="middle">~1k tok</text>
+<text x="326" y="780" font-size="24" font-weight="400" fill="#111" text-anchor="middle">tokens <tspan font-weight="700">inutilisés</tspan></text>
+<text x="1161" y="780" font-size="24" font-weight="700" fill="#111" text-anchor="middle">25 fichiers lus</text>
+<text x="1161" y="814" font-size="22" font-weight="400" fill="#666" text-anchor="middle">~40k tok</text>
+<text x="1378" y="780" font-size="24" font-weight="700" fill="#111" text-anchor="middle">sortie</text>
+<g opacity="0"><text x="710" y="675" font-size="23" font-weight="400" fill="#111" text-anchor="middle">40k de bruit d’exploration</text>
+<text x="710" y="704" font-size="23" font-weight="400" fill="#111" text-anchor="middle"><tspan font-weight="700">n’entrent jamais</tspan> dans le parent</text>
+<path d="M712,640 C745,600 738,570 730,550" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#fo)"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.6154;0.6423;1"/></g>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0231;0.0769;1" calcMode="linear" path="M470,258 L563,258"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0231;0.0769"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0923;0.1462;1" calcMode="linear" path="M890,258 L980,258"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0923;0.1462"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.5308;0.6077;1" calcMode="linear" path="M1043,447 L1043,512 L892,512"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5308;0.6077"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.6462;0.7154;1" calcMode="linear" path="M570,512 L412,512 L412,455"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6462;0.7154"/></circle>
+</svg>

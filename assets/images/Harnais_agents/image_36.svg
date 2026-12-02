@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 956" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fo" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <marker id="fr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#d0453f"/>
+    </marker>
+    <marker id="fv" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#a94fd0"/>
+    </marker>
+  </defs>
+  <rect width="1456" height="956" fill="#fff"/>
+
+  <!-- ===== Interfaces ===== -->
+  <text x="214" y="57" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Interfaces</text>
+  <rect x="297" y="33" width="78" height="30" rx="6" fill="#111"/>
+  <text x="336" y="55" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Ch 10</text>
+  <g stroke="#111" stroke-width="2">
+    <rect x="49" y="81" width="86" height="30" fill="#f2ece0"/>
+    <rect x="49" y="121" width="86" height="30" fill="#f2ece0"/>
+    <rect x="49" y="161" width="86" height="30" fill="#f2ece0"/>
+    <line x1="135" y1="96" x2="202" y2="96"/><line x1="135" y1="136" x2="202" y2="136"/><line x1="135" y1="176" x2="202" y2="176"/>
+  </g>
+  <g font-size="20" text-anchor="middle" fill="#111">
+    <text x="92" y="103">CLI</text><text x="92" y="143">Web</text><text x="92" y="183">Chat</text>
+  </g>
+  <rect x="202" y="84" width="132" height="106" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text x="268" y="144" text-anchor="middle" font-size="21" font-weight="700" fill="#111">Passerelle</text>
+  <line x1="340" y1="138" x2="382" y2="138" stroke="#111" stroke-width="2.5" marker-end="url(#fl)"/>
+  <rect x="389" y="107" width="94" height="62" fill="#eef7ec" stroke="#111" stroke-width="2.5"/>
+  <text x="436" y="145" text-anchor="middle" font-size="21" font-weight="700" fill="#111">Boucle</text>
+  <line x1="33" y1="221" x2="487" y2="221" stroke="#111" stroke-width="2.5"/>
+  <line x1="435" y1="228" x2="435" y2="322" stroke="#111" stroke-width="2.5" stroke-dasharray="3 5"/>
+
+  <!-- ===== Multi-agent ===== -->
+  <text x="1155" y="57" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Multi-agent</text>
+  <rect x="1240" y="33" width="78" height="30" rx="6" fill="#111"/>
+  <text x="1279" y="55" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Ch 8</text>
+  <rect x="977" y="85" width="150" height="101" fill="#eef7ec" stroke="#111" stroke-width="2.5"/>
+  <rect x="997" y="103" width="110" height="40" fill="#dfe1f3" stroke="#555" stroke-width="2"/>
+  <text x="1052" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#5560b8">Parent</text>
+  <rect x="1265" y="85" width="150" height="101" fill="#eef7ec" stroke="#111" stroke-width="2.5"/>
+  <rect x="1285" y="103" width="110" height="40" fill="#dfe1f3" stroke="#555" stroke-width="2"/>
+  <text x="1340" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#5560b8">Enfant</text>
+  <g fill="#000">
+    <rect x="997" y="145" width="34" height="14"/><rect x="1035" y="145" width="34" height="14"/><rect x="1073" y="145" width="34" height="14"/>
+    <rect x="1285" y="145" width="34" height="14"/><rect x="1323" y="145" width="34" height="14"/><rect x="1361" y="145" width="34" height="14"/>
+  </g>
+  <line x1="1132" y1="119" x2="1256" y2="119" stroke="#d0453f" stroke-width="2.5" marker-end="url(#fr)"/>
+  <text x="1195" y="100" text-anchor="middle" font-size="20" fill="#d0453f">tâche</text>
+  <line x1="1260" y1="157" x2="1138" y2="157" stroke="#a94fd0" stroke-width="2.5" marker-end="url(#fv)"/>
+  <text x="1195" y="195" text-anchor="middle" font-size="20" fill="#a94fd0">résumé</text>
+  <line x1="968" y1="221" x2="1424" y2="221" stroke="#111" stroke-width="2.5"/>
+  <line x1="1020" y1="228" x2="1020" y2="322" stroke="#111" stroke-width="2.5" stroke-dasharray="3 5"/>
+
+  <!-- ===== Harnais ===== -->
+  <text x="728" y="312" text-anchor="middle" font-size="32" font-weight="700" fill="#111">Harnais d'agent</text>
+  <rect x="394" y="330" width="668" height="292" fill="#eef7ec" stroke="#111" stroke-width="3"/>
+  <rect x="463" y="357" width="530" height="134" fill="#fff" stroke="#111" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="487" y="374" width="482" height="100" fill="#e6e8f7" stroke="#aaa" stroke-width="3"/>
+  <text x="728" y="416" text-anchor="middle" font-size="27" font-weight="700" fill="#a9b0e6">LLM</text>
+  <text x="728" y="452" text-anchor="middle" font-size="28" font-weight="700" fill="#888">avec raisonnement</text>
+  <g fill="#000">
+    <rect x="414" y="524" width="196" height="67"/><rect x="630" y="524" width="196" height="67"/><rect x="846" y="524" width="196" height="67"/>
+  </g>
+  <g font-size="26" font-weight="700" fill="#fff" text-anchor="middle">
+    <text x="512" y="567">Mémoire</text><text x="728" y="567">Outils</text><text x="944" y="567">Planification</text>
+  </g>
+  <g stroke="#111" stroke-width="2.5" stroke-dasharray="3 5">
+    <line x1="447" y1="598" x2="447" y2="710"/><line x1="728" y1="598" x2="728" y2="710"/><line x1="1008" y1="598" x2="1008" y2="710"/>
+  </g>
+  <g fill="#fff" stroke="#111" stroke-width="2.5">
+    <circle cx="435" cy="328" r="6"/><circle cx="1020" cy="328" r="6"/>
+    <circle cx="447" cy="592" r="6"/><circle cx="728" cy="592" r="6"/><circle cx="1008" cy="592" r="6"/>
+  </g>
+
+  <!-- utilisateur / environnement -->
+  <rect x="31" y="443" width="170" height="66" fill="#f2ece0" stroke="#111" stroke-width="2.5"/>
+  <text x="116" y="485" text-anchor="middle" font-size="26" font-weight="700" fill="#111">Utilisateur</text>
+  <rect x="1205" y="443" width="210" height="66" fill="#f2ece0" stroke="#111" stroke-width="2.5"/>
+  <text x="1310" y="485" text-anchor="middle" font-size="26" font-weight="700" fill="#111">Environnement</text>
+  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fo)">
+    <path d="M116,440 L116,393 Q116,368 141,368 L384,368"/>
+    <path d="M390,583 L141,583 Q116,583 116,558 L116,518"/>
+    <path d="M1066,368 L1285,368 Q1310,368 1310,393 L1310,432"/>
+    <path d="M1310,513 L1310,558 Q1310,583 1285,583 L1073,583"/>
+  </g>
+  <g font-size="24" fill="#111" text-anchor="middle">
+    <text x="236" y="348">Requête</text><text x="236" y="628">Réponse</text>
+    <text x="1224" y="348">Action</text><text x="1224" y="628">Retour</text>
+  </g>
+
+  <!-- ===== Mémoire ===== -->
+  <g stroke="#111" stroke-width="2.5">
+    <line x1="33" y1="717" x2="471" y2="717"/><line x1="509" y1="717" x2="947" y2="717"/><line x1="985" y1="717" x2="1424" y2="717"/>
+  </g>
+  <text x="210" y="756" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Mémoire</text>
+  <rect x="281" y="732" width="66" height="30" rx="6" fill="#111"/>
+  <text x="314" y="754" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Ch 4</text>
+  <g stroke="#111" stroke-width="1.5">
+    <rect x="44" y="792" width="16" height="50" rx="3" fill="#6b6b6b" stroke="none"/>
+    <rect x="67" y="792" width="16" height="50" rx="3" fill="#6b6b6b" stroke="none"/>
+    <rect x="90" y="792" width="16" height="50" rx="3" fill="#6b6b6b" stroke="none"/>
+    <rect x="113" y="792" width="16" height="50" rx="3" fill="#6b6b6b" stroke="none"/>
+    <rect x="136" y="792" width="16" height="50" rx="3" fill="#f0c97a"/>
+    <rect x="159" y="792" width="16" height="50" rx="3" fill="#f0c97a"/>
+    <rect x="182" y="792" width="16" height="50" rx="3" fill="#fff"/>
+    <rect x="205" y="792" width="16" height="50" rx="3" fill="#fff"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <path d="M288,794 L256,794 L256,846 L288,846"/>
+    <line x1="256" y1="818" x2="230" y2="818" marker-end="url(#fl)"/>
+  </g>
+  <rect x="288" y="775" width="170" height="38" rx="5" fill="#faf3e3" stroke="#111" stroke-width="2"/>
+  <rect x="288" y="827" width="170" height="38" rx="5" fill="#f0c97a" stroke="#111" stroke-width="2"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#111" text-anchor="middle">
+    <text x="373" y="801">USER.md</text><text x="373" y="853">SKILL.md</text>
+  </g>
+  <text x="252" y="902" text-anchor="middle" font-size="23" fill="#555">Sessions, compactage, skills</text>
+
+  <!-- ===== Outils ===== -->
+  <text x="688" y="756" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Outils</text>
+  <rect x="737" y="732" width="66" height="30" rx="6" fill="#111"/>
+  <text x="770" y="754" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Ch 5</text>
+  <rect x="526" y="797" width="120" height="46" rx="8" fill="#c0393b" stroke="#111" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="586" y="828" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#fff">edit()</text>
+  <line x1="652" y1="820" x2="700" y2="820" stroke="#111" stroke-width="2.5" marker-end="url(#fl)"/>
+  <rect x="708" y="782" width="224" height="76" rx="6" fill="#333"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="20">
+    <text x="725" y="812" fill="#ccc">- old line</text>
+    <text x="725" y="842" fill="#7ee08a">+ new line</text>
+  </g>
+  <text x="728" y="902" text-anchor="middle" font-size="23" fill="#555">Modifications, troncature, politique</text>
+
+  <!-- ===== Planification ===== -->
+  <text x="1148" y="756" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Planification</text>
+  <rect x="1255" y="732" width="66" height="30" rx="6" fill="#111"/>
+  <text x="1288" y="754" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Ch 6</text>
+  <rect x="985" y="797" width="112" height="46" rx="8" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+  <text x="1041" y="827" text-anchor="middle" font-size="20" fill="#111">réorienter</text>
+  <line x1="1100" y1="820" x2="1120" y2="820" stroke="#111" stroke-width="2.5" marker-end="url(#fl)"/>
+  <rect x="1126" y="793" width="86" height="54" fill="#dfe1f3" stroke="#111" stroke-width="2"/>
+  <text x="1169" y="828" text-anchor="middle" font-size="22" font-weight="700" fill="#5560b8">LLM</text>
+  <g fill="none" stroke="#111" stroke-width="2.5">
+    <line x1="1212" y1="820" x2="1244" y2="820"/>
+    <line x1="1244" y1="794" x2="1244" y2="846"/>
+    <line x1="1244" y1="794" x2="1274" y2="794" marker-end="url(#fl)"/>
+    <line x1="1244" y1="846" x2="1274" y2="846" marker-end="url(#fl)"/>
+  </g>
+  <rect x="1281" y="775" width="134" height="38" rx="5" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="1281" y="827" width="134" height="38" rx="5" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+  <text x="1348" y="801" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#111">plan.md</text>
+  <text x="1348" y="853" text-anchor="middle" font-size="20" font-weight="700" fill="#111">Build</text>
+  <text x="1203" y="902" text-anchor="middle" font-size="23" fill="#555">Réorientation, modes Plan / Build</text>
+</svg>

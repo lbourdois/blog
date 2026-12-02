@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 1034" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <path id="p0" d="M335,108 V272"/>
+    <path id="p1" d="M335,362 V416"/>
+    <path id="p2" d="M335,514 V556"/>
+    <path id="p3" d="M335,638 V688"/>
+    <path id="p4" d="M335,770 V848"/>
+    <path id="p5" d="M142,890 H80 V320 H138"/>
+  </defs>
+  <rect width="1456" height="1034" fill="#fff"/>
+
+  <!-- ===== colonne gauche ===== -->
+  <rect x="35" y="215" width="543" height="785" fill="#eef7ee" stroke="#222" stroke-width="3"/>
+  <rect x="140" y="33" width="390" height="73" fill="#f2ece0" stroke="#222" stroke-width="3.5"/>
+  <text x="335" y="80" text-anchor="middle" font-size="27" font-weight="700" fill="#111">Requête de l'utilisateur</text>
+  <line x1="335" y1="114" x2="335" y2="262" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <image x="28" y="146" width="66" height="60" href="data:image/png;base64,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"/>
+  <text x="100" y="190" font-size="34" font-weight="700" fill="#111">TinyAgent</text>
+
+
+  <rect x="142" y="280" width="388" height="80" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="336" y="330" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Construire le contexte</text>
+  <line x1="335" y1="366" x2="335" y2="406" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="142" y="420" width="388" height="92" fill="#dfe1f3" stroke="#333" stroke-width="4"/>
+  <text x="336" y="458" text-anchor="middle" font-size="28" font-weight="700" fill="#5560b8">LLM</text>
+  <text x="336" y="494" text-anchor="middle" font-size="28" font-weight="700" fill="#111">avec raisonnement</text>
+  <line x1="335" y1="518" x2="335" y2="546" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="142" y="560" width="388" height="76" fill="#0a8f80" stroke="#111" stroke-width="4"/>
+  <text x="336" y="609" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">Raisonnement</text>
+  <line x1="335" y1="642" x2="335" y2="678" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="142" y="692" width="388" height="76" fill="#c23b3b" stroke="#111" stroke-width="4"/>
+  <text x="336" y="741" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">Appel d'outil</text>
+  <line x1="335" y1="774" x2="335" y2="836" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+
+  <rect x="142" y="852" width="388" height="76" fill="#f0c97a" stroke="#111" stroke-width="4"/>
+  <text x="336" y="901" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Ajouter à la mémoire</text>
+
+  <path d="M142,890 H80 V320 H126" fill="none" stroke="#111" stroke-width="3.5" marker-end="url(#fl)"/>
+
+  <!-- connecteurs pointillés -->
+  <g stroke="#111" stroke-width="2.5" stroke-dasharray="5 6" fill="none">
+    <line x1="540" y1="320" x2="705" y2="320"/><line x1="540" y1="597" x2="705" y2="597"/>
+    <line x1="540" y1="730" x2="705" y2="730"/><line x1="540" y1="890" x2="705" y2="890"/>
+  </g>
+  <g fill="#fff" stroke="#111" stroke-width="2">
+    <circle cx="532" cy="320" r="7"/><circle cx="532" cy="597" r="7"/>
+    <circle cx="532" cy="730" r="7"/><circle cx="532" cy="890" r="7"/>
+  </g>
+
+  <!-- surbrillance de l'étape active (cycle 12 s) -->
+  <g fill="none" stroke="#d9480f" stroke-width="7">
+    <rect x="137" y="275" width="398" height="90" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0" keyTimes="0;0.06;0.2;0.86;0.96"/></rect>
+    <rect x="137" y="415" width="398" height="102" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.32"/></rect>
+    <rect x="137" y="555" width="398" height="86" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.35;0.45"/></rect>
+    <rect x="137" y="687" width="398" height="86" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.48;0.6"/></rect>
+    <rect x="137" y="847" width="398" height="86" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.64;0.76"/></rect>
+  </g>
+
+  <!-- ===== panneau prompt ===== -->
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.08;0.11;1"/>
+    <rect x="713" y="260" width="630" height="188" fill="#fff" stroke="#111" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <rect x="1234" y="260" width="109" height="32" fill="#111"/>
+    <text x="1288" y="284" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">prompt</text>
+    <rect x="738" y="281" width="130" height="42" rx="5" fill="#f2f2f2" stroke="#333" stroke-width="2.5"/>
+    <text x="803" y="310" text-anchor="middle" font-size="22" font-weight="700" fill="#111">Système</text>
+    <rect x="882" y="281" width="130" height="42" rx="5" fill="#f0c97a" stroke="#333" stroke-width="2.5">
+      <animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#333;#d9480f;#333" keyTimes="0;0.86;0.96"/>
+      <animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="2.5;6;2.5" keyTimes="0;0.86;0.96"/>
+    </rect>
+    <text x="947" y="310" text-anchor="middle" font-size="22" font-weight="700" fill="#111">Mémoire</text>
+    <rect x="1026" y="281" width="100" height="42" rx="5" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <text x="1076" y="310" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Outils</text>
+    <line x1="738" y1="350" x2="935" y2="350" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+    <line x1="1123" y1="350" x2="1320" y2="350" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="1029" y="357" text-anchor="middle" font-size="21" font-style="italic" fill="#777">requête actuelle</text>
+    <rect x="738" y="380" width="72" height="44" rx="5" fill="#d4999a"/>
+    <text x="774" y="409" text-anchor="middle" font-size="22" font-weight="700" fill="#111">user</text>
+    <rect x="823" y="377" width="214" height="48" rx="12" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <text x="930" y="409" text-anchor="middle" font-size="24" fill="#111">Corrige auth.py</text>
+  </g>
+
+  <!-- ===== Raisonner ===== -->
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.37;0.40;1"/>
+    <text x="713" y="555" font-size="24" font-weight="700" fill="#0a8f80">Raisonner</text>
+    <rect x="713" y="571" width="630" height="54" rx="12" fill="#fff" stroke="#0a8f80" stroke-width="3"/>
+    <text x="1028" y="606" text-anchor="middle" font-size="23" fill="#111"><tspan font-family="'JetBrains Mono', Consolas, monospace" font-weight="700" fill="#0a8f80">&lt;think&gt;</tspan> Lancer pytest sur auth.py <tspan font-family="'JetBrains Mono', Consolas, monospace" font-weight="700" fill="#0a8f80">&lt;/think&gt;</tspan></text>
+  </g>
+
+  <!-- ===== Agir ===== -->
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.50;0.53;1"/>
+    <text x="713" y="665" font-size="24" font-weight="700" fill="#c23b3b">Agir</text>
+    <rect x="713" y="702" width="250" height="56" rx="8" fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <text x="838" y="738" text-anchor="middle" font-size="23" font-weight="700" fill="#fff" font-family="'JetBrains Mono', Consolas, monospace">bash("pytest")</text>
+    <line x1="972" y1="730" x2="1014" y2="730" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  </g>
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.55;0.58;1"/>
+    <rect x="1030" y="669" width="313" height="121" rx="12" fill="#222" stroke="#111" stroke-width="3"/>
+    <circle cx="1055" cy="691" r="5" fill="#e0605a"/><circle cx="1073" cy="691" r="5" fill="#e3b75a"/><circle cx="1091" cy="691" r="5" fill="#6dbb6d"/>
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="24">
+      <text x="1050" y="738" fill="#8fb8e8">pytest</text>
+      <text x="1050" y="772" fill="#eee" xml:space="preserve">FAIL  auth.py:42</text>
+    </g>
+  </g>
+
+  <!-- ===== Observer ===== -->
+  <g opacity="0.15">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0.15;0.15;1;1" keyTimes="0;0.66;0.69;1"/>
+    <text x="713" y="830" font-size="24" font-weight="700" fill="#8a6100">Observer</text>
+    <rect x="713" y="843" width="630" height="113" rx="10" fill="#fbf3df" stroke="#f3cf7a" stroke-width="3"/>
+    <g font-size="22" fill="#111">
+      <text x="736" y="886">{</text>
+      <rect x="750" y="862" width="58" height="32" fill="#444"/><text x="779" y="886" text-anchor="middle" fill="#fff">role</text>
+      <text x="814" y="886">:</text>
+      <rect x="827" y="862" width="118" height="32" fill="#d9a6e6"/><text x="886" y="886" text-anchor="middle">assistant</text>
+      <text x="951" y="886">,</text>
+      <rect x="964" y="862" width="118" height="32" fill="#444"/><text x="1023" y="886" text-anchor="middle" fill="#fff">tool_calls</text>
+      <text x="1090" y="886">: bash("pytest") },</text>
+    </g>
+    <g font-size="22" fill="#111" opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.71;0.73;1"/>
+      <text x="736" y="930">{</text>
+      <rect x="750" y="906" width="58" height="32" fill="#444"/><text x="779" y="930" text-anchor="middle" fill="#fff">role</text>
+      <text x="814" y="930">:</text>
+      <rect x="827" y="906" width="62" height="32" fill="#d97f7a"/><text x="858" y="930" text-anchor="middle">tool</text>
+      <text x="895" y="930">,</text>
+      <rect x="908" y="906" width="98" height="32" fill="#444"/><text x="957" y="930" text-anchor="middle" fill="#fff">content</text>
+      <text x="1013" y="930">:</text>
+      <rect x="1028" y="905" width="190" height="34" rx="5" fill="#fff" stroke="#111" stroke-width="2"/><text x="1123" y="930" text-anchor="middle">FAIL auth.py:42</text>
+      <text x="1226" y="930">}</text>
+    </g>
+  </g>
+
+  <!-- ===== jeton ===== -->
+  <g fill="#d9480f">
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.06;1" calcMode="linear"><mpath xlink:href="#p0"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.06"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.24;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.24"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.32;0.35;1" calcMode="linear"><mpath xlink:href="#p2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.32;0.35"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.45;0.48;1" calcMode="linear"><mpath xlink:href="#p3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.45;0.48"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.6;0.64;1" calcMode="linear"><mpath xlink:href="#p4"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6;0.64"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.76;0.86;1" calcMode="linear"><mpath xlink:href="#p5"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.76;0.86"/></circle>
+  </g>
+</svg>

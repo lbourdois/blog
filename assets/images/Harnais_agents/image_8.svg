@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 570" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <path id="a2" d="M655,318 C690,410 230,420 212,326"/>
+    <path id="a1" d="M210,128 C190,55 610,45 656,160"/>
+    <path id="a3" d="M800,165 C795,90 830,64 892,62"/>
+    <path id="a4" d="M1046,62 C1150,58 1242,72 1242,162"/>
+    <path id="a5" d="M1242,315 C1248,385 1180,383 1094,383"/>
+    <path id="a6" d="M856,382 C818,380 800,360 800,320"/>
+  </defs>
+  <rect width="1440" height="570" fill="#fff"/>
+
+  <!-- flèches -->
+  <g fill="none" stroke="#111" stroke-width="3.2" stroke-linecap="round" marker-end="url(#fl)">
+    <use xlink:href="#a1"/><use xlink:href="#a2"/><use xlink:href="#a3"/>
+    <use xlink:href="#a4"/><use xlink:href="#a5"/><use xlink:href="#a6"/>
+  </g>
+
+  <!-- traces de raisonnement -->
+  <text x="210" y="168" text-anchor="middle" font-size="25" font-weight="700" fill="#111">traces de raisonnement</text>
+  <g fill="#0a8f80">
+    <rect x="105" y="188" width="210" height="30" rx="5"/>
+    <rect x="105" y="232" width="210" height="30" rx="5"/>
+    <rect x="105" y="276" width="210" height="30" rx="5">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;210;210" keyTimes="0;0.125;0.2;1"/>
+    </rect>
+  </g>
+
+  <!-- LLM -->
+  <rect x="590" y="180" width="268" height="118" fill="#dfe1f3" stroke="#222" stroke-width="4">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete"
+      values="#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.33;0.375;0.79;0.84"/>
+  </rect>
+  <text x="724" y="256" text-anchor="middle" font-size="46" font-weight="700" fill="#5560b8">LLM</text>
+
+  <!-- Environnement -->
+  <rect x="1085" y="180" width="310" height="120" fill="#f2ece0" stroke="#222" stroke-width="3">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete"
+      values="#f2ece0;#e8d9b5;#f2ece0" keyTimes="0;0.565;0.625"/>
+  </rect>
+  <text x="1240" y="252" text-anchor="middle" font-size="34" font-weight="700" fill="#111">Environnement</text>
+
+  <!-- étiquettes -->
+  <text x="970" y="72" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Actions
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.375;0.565"/>
+  </text>
+  <text x="970" y="106" text-anchor="middle" font-size="22" fill="#666">(outils)</text>
+  <text x="972" y="392" text-anchor="middle" font-size="28" font-weight="700" fill="#111">Observations
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.625;0.79"/>
+  </text>
+  <text x="972" y="426" text-anchor="middle" font-size="22" fill="#666">(sortie)</text>
+  <text x="724" y="478" text-anchor="middle" font-size="32" font-weight="700" fill="#111">ReAct</text>
+  <text x="724" y="512" text-anchor="middle" font-size="23" fill="#666">Raisonner + Agir (Yao et al., 2022)</text>
+
+  <!-- jetons qui circulent : cycle de 12 s -->
+  <g fill="#d9480f">
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0;0.125;1" calcMode="linear"><mpath xlink:href="#a2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.125"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.21;0.33;1" calcMode="linear"><mpath xlink:href="#a1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.21;0.33"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.375;0.46;1" calcMode="linear"><mpath xlink:href="#a3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.375;0.46"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.46;0.565;1" calcMode="linear"><mpath xlink:href="#a4"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.46;0.565"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.625;0.71;1" calcMode="linear"><mpath xlink:href="#a5"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.625;0.71"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.71;0.79;1" calcMode="linear"><mpath xlink:href="#a6"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.71;0.79"/></circle>
+  </g>
+</svg>

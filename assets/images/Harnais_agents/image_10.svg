@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 572" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1456" height="572" fill="#fff"/>
+
+  <!-- ===== gauche : carte d'identité ===== -->
+  <rect x="157" y="87" width="86" height="30" fill="#f0968a"/>
+  <rect x="216" y="87" width="27" height="62" fill="#f0968a"/>
+  <rect x="157" y="117" width="58" height="30" fill="#4f9cc6"/>
+  <rect x="157" y="117" width="28" height="86" fill="#4f9cc6"/>
+  <rect x="243" y="145" width="29" height="58" fill="#f4c158"/>
+  <text x="215" y="290" text-anchor="middle" font-size="60" font-weight="700" fill="#111">pi</text>
+  <text x="215" y="325" text-anchor="middle" font-size="25" font-style="italic" fill="#666">code minimaliste dans le terminal</text>
+  <text x="215" y="405" text-anchor="middle" font-size="26" fill="#111"><tspan font-weight="700">116K</tspan> lignes de cœur</text>
+  <text x="215" y="448" text-anchor="middle" font-size="26" fill="#111"><tspan font-weight="700">~1,4k</tspan> tokens au tour 1</text>
+
+  <line x1="418" y1="48" x2="418" y2="520" stroke="#111" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"/>
+
+  <!-- ===== terminal ===== -->
+  <rect x="743" y="45" width="330" height="85" rx="14" fill="#222" stroke="#111" stroke-width="3"/>
+  <circle cx="769" cy="68" r="5" fill="#e0605a"/><circle cx="787" cy="68" r="5" fill="#e3b75a"/><circle cx="805" cy="68" r="5" fill="#6dbb6d"/>
+  <text x="763" y="111" font-size="23" font-family="'JetBrains Mono', Consolas, monospace" fill="#eee"><tspan fill="#8fb8e8" font-weight="700">pi</tspan> "Corrige auth.py"</text>
+
+  <!-- ===== harnais ===== -->
+  <rect x="669" y="182" width="477" height="324" fill="#eef7ee" stroke="#111" stroke-width="3.5"/>
+  <line x1="908" y1="138" x2="908" y2="212" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <rect x="706" y="226" width="404" height="80" fill="#dfe1f3" stroke="#333" stroke-width="4"/>
+  <text x="908" y="279" text-anchor="middle" font-size="38" font-weight="700" fill="#5560b8">LLM</text>
+  <rect x="706" y="308" width="134" height="38" fill="#111"/>
+  <rect x="843" y="308" width="131" height="38" fill="#111"/>
+  <rect x="977" y="308" width="133" height="38" fill="#111"/>
+  <g font-size="19" font-weight="700" fill="#fff" text-anchor="middle">
+    <text x="773" y="334">Mémoire</text><text x="908" y="334">Outils</text><text x="1043" y="334">Planification</text>
+  </g>
+  <g fill="#c23b3b" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3">
+    <rect x="707" y="368" width="90" height="46" rx="8"/><rect x="811" y="368" width="90" height="46" rx="8"/>
+    <rect x="915" y="368" width="90" height="46" rx="8"/><rect x="1019" y="368" width="90" height="46" rx="8"/>
+  </g>
+  <g font-size="22" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="752" y="398">read</text><text x="856" y="398">write</text><text x="960" y="398">edit</text><text x="1064" y="398">bash</text>
+  </g>
+  <text x="908" y="450" text-anchor="middle" font-size="23" fill="#555">modifications ciblées, troncature</text>
+
+  <!-- ===== arbre JSONL ===== -->
+  <line x1="700" y1="323" x2="660" y2="323" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <g stroke="#111" stroke-width="2.5" fill="#f0c97a">
+    <rect x="462" y="278" width="182" height="74"/>
+    <rect x="453" y="287" width="182" height="74"/>
+    <rect x="444" y="296" width="182" height="74"/>
+  </g>
+  <text x="535" y="341" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Arbre JSONL</text>
+  <text x="535" y="408" text-anchor="middle" font-size="24" fill="#555">branches</text>
+
+  <!-- ===== réorientation ===== -->
+  <text x="1296" y="214" text-anchor="middle" font-size="23" fill="#555">réorientation en cours</text>
+  <line x1="1176" y1="260" x2="1128" y2="260" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+  <rect x="1180" y="243" width="60" height="34" rx="6" fill="#d4999a"/>
+  <text x="1210" y="267" text-anchor="middle" font-size="20" font-weight="700" fill="#111">user</text>
+  <rect x="1251" y="238" width="188" height="44" rx="12" fill="#fff" stroke="#111" stroke-width="2.5"/>
+  <text x="1345" y="268" text-anchor="middle" font-size="21" fill="#111">Vérifie les tests</text>
+</svg>

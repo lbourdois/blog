@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 708" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1456" height="708" fill="#fff"/>
+
+  <!-- logo + titre -->
+  <g fill="#e8453c">
+    <circle cx="42" cy="60" r="9"/><circle cx="90" cy="60" r="9"/>
+    <circle cx="66" cy="66" r="24"/>
+    <rect x="54" y="84" width="6" height="10" rx="3"/><rect x="72" y="84" width="6" height="10" rx="3"/>
+  </g>
+  <circle cx="58" cy="57" r="5" fill="#1e2a3a"/><circle cx="74" cy="57" r="5" fill="#1e2a3a"/>
+  <text x="118" y="80" font-size="36" font-weight="700" fill="#111">OpenClaw</text>
+
+  <!-- axes et graduations -->
+  <line x1="148" y1="140" x2="148" y2="560" stroke="#111" stroke-width="3"/>
+  <line x1="148" y1="560" x2="945" y2="560" stroke="#111" stroke-width="3"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" text-anchor="end" fill="#555">
+    <text x="131" y="180" font-weight="700" fill="#111">200k</text>
+    <text x="131" y="248">180k</text>
+    <text x="131" y="513">20k</text>
+    <text x="131" y="568">0</text>
+  </g>
+  <line x1="148" y1="172" x2="945" y2="172" stroke="#111" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="165" y="155" font-size="23" fill="#111">limite de la fenêtre</text>
+  <line x1="148" y1="240" x2="790" y2="240" stroke="#bbb" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="640" y="225" text-anchor="middle" font-size="23" fill="#111"><tspan font-style="italic">flush</tspan> silencieux à 180k</text>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="22" fill="#555" text-anchor="middle">
+    <text x="190" y="598">tour 1</text><text x="488" y="598">tour 24</text><text x="820" y="598">tour 48</text>
+  </g>
+  <text x="546" y="642" text-anchor="middle" font-size="23" fill="#555">Tours de conversation au fil du temps</text>
+
+  <!-- débordement hypothétique (apparaît au premier pic) -->
+  <g opacity="0">
+    <line x1="463" y1="240" x2="530" y2="165" stroke="#888" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <text x="545" y="148" font-size="22" font-style="italic" fill="#666">sans compactage : débordement</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.231;0.25;1"/>
+  </g>
+
+  <!-- courbe en dents de scie, tracée progressivement -->
+  <path d="M165,535 L463,240 L488,240 L488,503 L795,240 L820,240 L820,503 L925,408" pathLength="1000"
+    fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-dasharray="1000 1000">
+    <animate attributeName="stroke-dashoffset" dur="13s" repeatCount="indefinite"
+      values="1000;1000;728;728;541;279;279;92;0;0"
+      keyTimes="0;0.0385;0.231;0.292;0.354;0.546;0.692;0.754;0.815;1"/>
+  </path>
+
+  <!-- premier flush -->
+  <rect x="452" y="229" width="22" height="22" rx="4" fill="#f0c97a" stroke="#111" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.231;0.24;1"/>
+    <animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.231;0.292"/>
+  </rect>
+  <g opacity="0">
+    <circle cx="488" cy="503" r="10" fill="#a94fd0" stroke="#111" stroke-width="2.5"/>
+    <text x="508" y="538" font-size="23" fill="#111">résumé + 20k</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.354;0.364;1"/>
+  </g>
+
+  <!-- second flush : écriture sur disque -->
+  <rect x="784" y="229" width="22" height="22" rx="4" fill="#f0c97a" stroke="#111" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.546;0.556;1"/>
+    <animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.546;0.692"/>
+  </rect>
+  <line x1="820" y1="240" y2="240" stroke="#111" stroke-width="3" marker-end="url(#fl)" opacity="0">
+    <animate attributeName="x2" dur="13s" repeatCount="indefinite" values="820;820;986;986" keyTimes="0;0.556;0.585;1"/>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.556"/>
+  </line>
+  <g opacity="0">
+    <rect x="997" y="212" width="422" height="56" rx="8" fill="#c0393b" stroke="#111" stroke-width="2.5" stroke-dasharray="7 4"/>
+    <text x="1208" y="247" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700" fill="#fff">write("memory/2026-10-14.md")</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.585;0.6;1"/>
+  </g>
+  <g opacity="0">
+    <line x1="1208" y1="276" x2="1208" y2="336" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+    <rect x="1005" y="348" width="405" height="46" fill="#000"/>
+    <text x="1208" y="379" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="21" font-weight="700" fill="#fff">memory/2026-10-14.md</text>
+    <rect x="1005" y="394" width="405" height="98" fill="#faf3e3" stroke="#111" stroke-width="2.5"/>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.615;0.63;1"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="21" fill="#111">
+    <text x="1028" y="432" opacity="0">- Préfère pytest
+      <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.645;0.655;1"/></text>
+    <text x="1028" y="471" opacity="0">- Vol à 14 h 00
+      <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.665;0.675;1"/></text>
+  </g>
+  <text x="1208" y="535" text-anchor="middle" font-size="23" fill="#555" opacity="0">faits sauvegardés <tspan font-weight="700" fill="#333">avant</tspan> le compactage
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.68;0.695;1"/></text>
+
+  <circle cx="820" cy="503" r="10" fill="#a94fd0" stroke="#111" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.754;0.764;1"/>
+  </circle>
+</svg>

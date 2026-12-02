@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 820" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="flg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#999"/></marker>
+<marker id="fo" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1456" height="820" fill="#fff"/>
+<rect x="41" y="35" width="50" height="62" fill="#222"/><rect x="53.0" y="46.78" width="26.0" height="38.44" fill="#d0d0d0"/><rect x="53.0" y="46.78" width="26.0" height="13.0696" fill="#fff"/>
+<text x="118" y="80" font-size="38" font-weight="700" fill="#111" text-anchor="start">OpenCode</text>
+<rect x="787" y="177" width="174" height="54" fill="#f2ece0" stroke="#111" stroke-width="2.5"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#111;#999;#111" keyTimes="0;0.3571;0.9993"/><animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#f2ece0;#f8f6f0;#f2ece0" keyTimes="0;0.3571;0.9993"/><animate attributeName="stroke-dasharray" dur="14s" repeatCount="indefinite" calcMode="discrete" values="none;6 5;none" keyTimes="0;0.3571;0.9993"/></rect>
+<text x="874" y="213" font-size="26" font-weight="700" fill="#111" text-anchor="middle">Terminal<animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#111;#666;#111" keyTimes="0;0.3571;0.9993"/></text>
+<rect x="991" y="177" width="174" height="54" rx="0" fill="#f2ece0" stroke="#111" stroke-width="2.5"></rect>
+<text x="1078" y="213" font-size="26" font-weight="700" fill="#111" text-anchor="middle">Bureau</text>
+<rect x="1195" y="177" width="174" height="54" fill="#f2ece0" stroke="#111" stroke-width="2.5"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.4286;0.5143"/><animate attributeName="stroke-width" dur="14s" repeatCount="indefinite" calcMode="discrete" values="2.5;5;2.5" keyTimes="0;0.4286;0.5143"/></rect>
+<text x="1282" y="213" font-size="26" font-weight="700" fill="#111" text-anchor="middle">Web</text>
+<g opacity="0"><text x="874" y="152" font-size="21" font-weight="400" fill="#666" text-anchor="middle" font-style="italic">fermé à l’étape 2</text>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3571;0.3821;1"/></g>
+<g opacity="0"><text x="1282" y="152" font-size="21" font-weight="700" fill="#111" text-anchor="middle">reprend à l’étape 3</text>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4286;0.4536;1"/></g>
+<rect x="734" y="286" width="688" height="403" rx="0" fill="#eef7ee" stroke="#111" stroke-width="3.5"></rect>
+<path d="M874,238 L874,316" fill="none" stroke="#111" stroke-width="3" marker-end="url(#fl)"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#111;#999;#111" keyTimes="0;0.3571;0.9993"/></path>
+<path d="M1078,238 L1078,316" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<path d="M1282,238 L1282,316" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<rect x="781" y="329" width="594" height="53" rx="0" fill="#fff" stroke="#111" stroke-width="2.5"></rect>
+<text x="1078" y="365" font-size="28" font-weight="700" fill="#111" text-anchor="middle">Serveur</text>
+<path d="M1078,390 L1078,432" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<rect x="781" y="446" width="594" height="92" fill="#dfe1f3" stroke="#222" stroke-width="4"><animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.1357;0.1714;0.2357;0.2714;0.6143;0.6500"/></rect>
+<text x="1078" y="504" font-size="34" font-weight="700" fill="#5560b8" text-anchor="middle">Grand modèle de langage</text>
+<rect x="785" y="542" width="191" height="40" fill="#111"/>
+<text x="880.5" y="570.28" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Mémoire</text>
+<rect x="982" y="542" width="191" height="40" fill="#111"/>
+<text x="1077.5" y="570.28" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Outils</text>
+<rect x="1179" y="542" width="192" height="40" fill="#111"/>
+<text x="1275.0" y="570.28" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Planification</text>
+<rect x="33" y="317" width="530" height="56" fill="#111"/>
+<text x="298" y="353" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">opencode.db (SQLite)</text>
+<rect x="33" y="373" width="530" height="42" fill="#f2f2f2"/>
+<text x="52" y="402" font-size="20" font-weight="700" fill="#555" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">étape</text>
+<text x="140" y="402" font-size="20" font-weight="700" fill="#555" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">rôle</text>
+<text x="285" y="402" font-size="20" font-weight="700" fill="#555" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">événement</text>
+<rect x="33" y="417" width="530" height="62" fill="#faf3e1"/>
+<g opacity="0"><rect x="33" y="417" width="530" height="62" fill="#faf3e1"/><text x="60" y="456" font-size="22" font-weight="400" fill="#111" text-anchor="middle">1</text>
+<rect x="86" y="429" width="124" height="38" fill="#d49c9c"/><text x="148" y="455" font-size="20" font-weight="700" fill="#111" text-anchor="middle">user</text>
+<text x="228" y="456" font-size="22" font-weight="400" fill="#111" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">Fix auth.py</text>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2071;0.2286;1"/></g>
+<rect x="33" y="481" width="530" height="62" fill="#faf3e1"/>
+<g opacity="0"><rect x="33" y="481" width="530" height="62" fill="#faf3e1"/><text x="60" y="520" font-size="22" font-weight="400" fill="#111" text-anchor="middle">2</text>
+<rect x="86" y="493" width="124" height="38" fill="#e8b99a"/><text x="148" y="519" font-size="20" font-weight="700" fill="#111" text-anchor="middle">tool</text>
+<text x="228" y="520" font-size="22" font-weight="400" fill="#111" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">FAIL auth.py:42</text>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.3071;0.3286;1"/></g>
+<rect x="33" y="545" width="530" height="62" fill="#faf3e1"/>
+<g opacity="0"><rect x="33" y="545" width="530" height="62" fill="#f0c977"/><text x="60" y="584" font-size="22" font-weight="400" fill="#111" text-anchor="middle">3</text>
+<rect x="86" y="557" width="124" height="38" fill="#cfa6e0"/><text x="148" y="583" font-size="20" font-weight="700" fill="#111" text-anchor="middle">assistant</text>
+<text x="228" y="584" font-size="22" font-weight="700" fill="#111" text-anchor="start" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">edit(&quot;auth.py&quot;)</text>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.7000;0.7214;1"/></g>
+<rect x="35" y="419" width="526" height="120" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5429;0.5571;0.6143;0.6286;1"/></rect>
+<line x1="33" y1="415" x2="563" y2="415" stroke="#111" stroke-width="2.5"/>
+<line x1="33" y1="479" x2="563" y2="479" stroke="#111" stroke-width="2.5"/>
+<line x1="33" y1="543" x2="563" y2="543" stroke="#111" stroke-width="2.5"/>
+<line x1="33" y1="607" x2="563" y2="607" stroke="#111" stroke-width="2.5"/>
+<rect x="33" y="317" width="530" height="290" fill="none" stroke="#111" stroke-width="2"/>
+<text x="647" y="450" font-size="22" font-weight="400" fill="#111" text-anchor="middle">recharge</text>
+<path d="M572,470 L770,470" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<text x="647" y="552" font-size="22" font-weight="400" fill="#666" text-anchor="middle">ajoute</text>
+<path d="M775,518 L578,518" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" marker-end="url(#fl)"></path>
+<g opacity="0"><text x="36" y="710" font-size="22" font-weight="400" fill="#111" text-anchor="start">fermez le CLI et reprenez <tspan font-weight="700">exactement</tspan></text>
+<text x="36" y="739" font-size="22" font-weight="400" fill="#111" text-anchor="start"><tspan font-weight="700">la même session</tspan> depuis un autre client</text>
+<path d="M433,715 C500,716 522,690 512,622" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#fo)"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.7286;0.7536;1"/></g>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0214;0.0929;1" calcMode="linear" path="M874,238 L874,318"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0214;0.0929"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.0929;0.1357;1" calcMode="linear" path="M1078,390 L1078,436"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0929;0.1357"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1357;0.2071;1" calcMode="linear" path="M775,518 L578,518"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1357;0.2071"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2357;0.3071;1" calcMode="linear" path="M775,518 L578,518"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2357;0.3071"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.4286;0.5000;1" calcMode="linear" path="M1282,238 L1282,318"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4286;0.5000"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.5000;0.5429;1" calcMode="linear" path="M1078,390 L1078,436"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5000;0.5429"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.5429;0.6143;1" calcMode="linear" path="M572,470 L770,470"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5429;0.6143"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.6286;0.7000;1" calcMode="linear" path="M775,518 L578,518"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6286;0.7000"/></circle>
+</svg>
