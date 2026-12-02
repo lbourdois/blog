@@ -47,45 +47,45 @@ sidebar-ssm:
 sidebar-sample:
   - title: LES ARCHITECTURES DE BASE EN NLP
     children: 
-      - title: "LE BAG-OF-WORDS"
+      - title: "• LE BAG-OF-WORDS"
         url: /nlp/Bag-of-word/
-      - title: "LE WORD EMBEDDING"
+      - title: "• LE WORD EMBEDDING"
         url: /nlp/word_embedding/
-      - title: "RNN, LSTM, GRU ET ELMO"
+      - title: "• RNN, LSTM, GRU ET ELMO"
         url: /nlp/RNN-LSTM-GRU-ELMO/
-      - title: "SEQ2SEQ ET L'ATTENTION"
+      - title: "• SEQ2SEQ ET L'ATTENTION"
         url: /nlp/Seq2seq-et-attention/
-      - title: "LE TRANSFORMER"
+      - title: "• LE TRANSFORMER"
         url: /nlp/Transformer/
   - title: ARCHITECTURES ISSUES DU TRANSFORMER
     children:
-      - title: "BERT"
+      - title: "• BERT"
         url: /nlp/BERT/
-      - title: "LE GPT2"
+      - title: "• LE GPT2"
         url: /nlp/GPT2/
-      - title: "LES AUTRES ARCHITECTURES"
+      - title: "• LES AUTRES ARCHITECTURES"
         url: /nlp/Les-architectures-transformers/
-      - title: "ALBERT"
+      - title: "• ALBERT"
         url: /nlp/ALBERT/
-      - title: "LE REFORMER"
+      - title: "• LE REFORMER"
         url: /nlp/Reformer/
   - title: SUJETS TRANSVERSES
     children:
-      - title: "PRÉTRAITEMENT ET TOKENIZERS"
+      - title: "• PRÉTRAITEMENT ET TOKENIZERS"
         url: /nlp/Les-tokenizers/
-      - title: "TÂCHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
+      - title: "• TÂCHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
         url: /nlp/Taches-et-jeux-de-donnees-en-NLP/
-      - title: "L'AUGMENTATION DE DONNÉES EN NLP"
+      - title: "• L'AUGMENTATION DE DONNÉES EN NLP"
         url: /nlp/Data-augmentation-in-NLP/
-      - title: "L'ÉVALUATION DES LLM"
+      - title: "• L'ÉVALUATION DES LLM"
         url: /Guide-Evaluation-LLM/
   - title: DU LLM AUX AGENTS
     children:
-      - title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
+      - title: "• LES LLM AVEC RAISONNEMENT"
         url: /LLM_raisonnement/
-      - title: "UN GUIDE VISUEL SUR LES HARNAIS D'AGENTS"
+      - title: "• LES HARNAIS D'AGENTS"
         url: /Harnais_agents/
-      - title: "UN GUIDE VISUEL SUR LES AGENTS"
+      - title: "• LES AGENTS"
         url: /LLM_Agents/
     
 sidebar-ssl-images:
