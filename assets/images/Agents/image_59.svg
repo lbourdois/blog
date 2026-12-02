@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1076 716" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ac" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1076" height="716" fill="#fff"/>
+<rect x="516" y="44" width="472" height="60" fill="#c26262" stroke="#111" stroke-width="3"/>
+<g stroke="#111" stroke-width="2.5"><line x1="976" y1="74" x2="1000" y2="74"/><line x1="976" y1="62" x2="976" y2="86"/><line x1="1000" y1="62" x2="1000" y2="86"/></g>
+<line x1="506" y1="74" x2="516" y2="74" stroke="#111" stroke-width="3"/>
+<text x="488" y="81" text-anchor="end" font-size="18" font-weight="700" fill="#111">Architecture complète</text>
+<rect x="516" y="136" width="426" height="60" fill="#d4d4d4" stroke="#111" stroke-width="3"/>
+<g stroke="#111" stroke-width="2.5"><line x1="930" y1="166" x2="954" y2="166"/><line x1="930" y1="154" x2="930" y2="178"/><line x1="954" y1="154" x2="954" y2="178"/></g>
+<line x1="506" y1="166" x2="516" y2="166" stroke="#111" stroke-width="3"/>
+<text x="488" y="173" text-anchor="end" font-size="18" font-weight="700" fill="#111">Sans réflexion</text>
+<rect x="516" y="229" width="405" height="60" fill="#808080" stroke="#111" stroke-width="3"/>
+<g stroke="#111" stroke-width="2.5"><line x1="909" y1="259" x2="933" y2="259"/><line x1="909" y1="247" x2="909" y2="271"/><line x1="933" y1="247" x2="933" y2="271"/></g>
+<line x1="506" y1="259" x2="516" y2="259" stroke="#111" stroke-width="3"/>
+<text x="488" y="266" text-anchor="end" font-size="18" font-weight="700" fill="#111">Sans {réflexion, plan}</text>
+<rect x="516" y="321" width="335" height="60" fill="#a6a6a9" stroke="#111" stroke-width="3"/>
+<g stroke="#111" stroke-width="2.5"><line x1="839" y1="351" x2="863" y2="351"/><line x1="839" y1="339" x2="839" y2="363"/><line x1="863" y1="339" x2="863" y2="363"/></g>
+<line x1="506" y1="351" x2="516" y2="351" stroke="#111" stroke-width="3"/>
+<text x="488" y="358" text-anchor="end" font-size="18" font-weight="700" fill="#111">Sans {réflexion, plan, observation}</text>
+<rect x="516" y="413" width="362" height="60" fill="#3a3a3a" stroke="#111" stroke-width="3"/>
+<g stroke="#111" stroke-width="2.5"><line x1="866" y1="443" x2="890" y2="443"/><line x1="866" y1="431" x2="866" y2="455"/><line x1="890" y1="431" x2="890" y2="455"/></g>
+<line x1="506" y1="443" x2="516" y2="443" stroke="#111" stroke-width="3"/>
+<text x="488" y="450" text-anchor="end" font-size="18" font-weight="700" fill="#111">Humain (crowdworker)</text>
+<line x1="516" y1="12" x2="516" y2="505" stroke="#111" stroke-width="3"/><line x1="514" y1="503" x2="1040" y2="503" stroke="#111" stroke-width="3"/>
+<line x1="516" y1="503" x2="516" y2="513" stroke="#111" stroke-width="3"/><line x1="596" y1="503" x2="596" y2="510" stroke="#111" stroke-width="3"/><line x1="676" y1="503" x2="676" y2="513" stroke="#111" stroke-width="3"/><line x1="755" y1="503" x2="755" y2="510" stroke="#111" stroke-width="3"/><line x1="834" y1="503" x2="834" y2="513" stroke="#111" stroke-width="3"/><line x1="914" y1="503" x2="914" y2="510" stroke="#111" stroke-width="3"/><line x1="993" y1="503" x2="993" y2="513" stroke="#111" stroke-width="3"/><text x="516" y="537" text-anchor="middle" font-size="16" font-weight="700" fill="#111">0</text><text x="676" y="537" text-anchor="middle" font-size="16" font-weight="700" fill="#111">10</text><text x="834" y="537" text-anchor="middle" font-size="16" font-weight="700" fill="#111">20</text><text x="993" y="537" text-anchor="middle" font-size="16" font-weight="700" fill="#111">30</text>
+<rect x="250" y="44" width="245" height="62" fill="none" stroke="#8b1a1a" stroke-width="3"/>
+<rect x="268" y="413" width="227" height="62" fill="none" stroke="#8b1a1a" stroke-width="3"/>
+<rect x="632" y="548" width="290" height="62" fill="#fff" stroke="#8b1a1a" stroke-width="3"/>
+<text x="777" y="588" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Score TrueSkill</text>
+<text x="777" y="646" text-anchor="middle" font-size="20" fill="#9b1b1b">les <tspan font-weight="700" fill="#111">évaluateurs humains</tspan> notent la</text>
+<text x="777" y="673" text-anchor="middle" font-size="20" fill="#9b1b1b"><tspan font-weight="700" fill="#111">crédibilité</tspan> des comportements</text>
+<text x="140" y="142" text-anchor="middle" font-size="20" fill="#9b1b1b">en utilisant les</text>
+<text x="140" y="169" text-anchor="middle" font-size="20" fill="#9b1b1b">comportements d'<tspan font-weight="700" fill="#111">observation</tspan>,</text>
+<text x="140" y="196" text-anchor="middle" font-size="20" fill="#9b1b1b">de <tspan font-weight="700" fill="#111">planification</tspan> et</text>
+<text x="140" y="223" text-anchor="middle" font-size="20" fill="#9b1b1b">de <tspan font-weight="700" fill="#111">réflexion</tspan>.</text>
+<path d="M132,120 C130,70 180,60 240,72" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ac)"/>
+<text x="215" y="528" text-anchor="middle" font-size="20" fill="#9b1b1b">des humains ont <tspan font-weight="700" fill="#111">joué le rôle</tspan> de</text>
+<text x="215" y="555" text-anchor="middle" font-size="20" fill="#9b1b1b">chaque agent, comme <tspan font-weight="700" fill="#111">référence</tspan></text>
+<text x="215" y="582" text-anchor="middle" font-size="20" fill="#9b1b1b"><tspan font-weight="700" fill="#111">humaine simpliste</tspan></text>
+<text x="215" y="604" text-anchor="middle" font-size="16" fill="#111">(à ne pas confondre avec la performance</text>
+<text x="215" y="626" text-anchor="middle" font-size="16" fill="#111">maximale d'un expert humain)</text>
+<path d="M92,494 C85,440 140,430 258,442" fill="none" stroke="#111" stroke-width="2.5" marker-end="url(#ac)"/>
+</svg>

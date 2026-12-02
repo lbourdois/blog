@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1624 616" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="hd" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="hk" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="op" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="og" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<path id="a1" d="M332,260 L332,468"/><path id="a2" d="M224,505 L224,282"/><path id="a3" d="M485,118 C540,60 690,62 722,104"/><path id="a4" d="M1056,118 C1110,58 1262,62 1292,104"/><path id="a5" d="M1305,236 C1262,292 1112,290 1068,246"/><path id="a6" d="M732,236 C690,292 540,290 495,246"/></defs>
+<rect width="1624" height="616" fill="#fff"/>
+<text x="34" y="80" font-size="52" text-anchor="start" fill="#111"><tspan font-weight="700">Hôte</tspan><tspan> MCP</tspan></text>
+<rect x="34" y="102" width="428" height="156" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="326" y="134" width="156" height="96" fill="#f5e1ef" stroke="#111" stroke-width="3"/>
+<text x="404" y="172" font-size="36" text-anchor="middle" fill="#111"><tspan font-weight="700">Client</tspan></text>
+<text x="404" y="214" font-size="36" text-anchor="middle" fill="#111"><tspan>MCP</tspan></text>
+<g>
+<rect x="728" y="128" width="336" height="92" fill="#f3e3e0" stroke="#222" stroke-width="5"/>
+<text x="896" y="192" font-size="46" text-anchor="middle" fill="#111"><tspan font-weight="700">Serveur</tspan><tspan> MCP</tspan></text>
+<rect x="1295" y="126" width="283" height="96" fill="#e3e9f5" stroke="#333" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1436" y="192" font-size="50" text-anchor="middle" fill="#111"><tspan>Github</tspan></text>
+<g fill="none" stroke="#444" stroke-width="5" marker-end="url(#og)"><use xlink:href="#a3"/><use xlink:href="#a4"/><use xlink:href="#a5"/><use xlink:href="#a6"/></g>
+</g>
+<rect x="184" y="508" width="184" height="92" fill="#dfe1f3" stroke="#222" stroke-width="6"/>
+<text x="276" y="572" font-size="50" text-anchor="middle" fill="#5560b8"><tspan font-weight="700">LLM</tspan></text>
+<g fill="none" stroke="#444" stroke-width="5" marker-end="url(#og)"><use xlink:href="#a1"/><use xlink:href="#a2"/></g>
+<circle cx="370" cy="425" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.03;0.13"/></circle><text x="370" y="434" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="405" y="437" font-size="36" text-anchor="start" fill="#111"><tspan>envoyer </tspan><tspan font-weight="700">prompt</tspan><tspan> + </tspan><tspan font-weight="700">outils</tspan><tspan> au LLM</tspan></text>
+<circle cx="48" cy="348" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.17;0.27"/></circle><text x="48" y="357" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="84" y="360" font-size="32" text-anchor="start" fill="#111"><tspan>utiliser</tspan></text>
+<text x="106" y="405" font-size="30" text-anchor="middle" fill="#111"><tspan font-weight="700">/list_commits</tspan></text>
+<circle cx="405" cy="36" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.31;0.41"/></circle><text x="405" y="45" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="437" y="48" font-size="32" text-anchor="start" fill="#111"><tspan font-weight="700">communiquer</tspan><tspan> /list_commits</tspan></text>
+<circle cx="1050" cy="36" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.45;0.55"/></circle><text x="1050" y="45" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1082" y="48" font-size="32" text-anchor="start" fill="#111"><tspan font-weight="700">utiliser</tspan><tspan> /list_commits</tspan></text>
+<circle cx="1082" cy="316" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.59;0.69"/></circle><text x="1082" y="325" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1114" y="328" font-size="32" text-anchor="start" fill="#111"><tspan font-weight="700">renvoyer</tspan><tspan> les résultats</tspan></text>
+<circle cx="430" cy="307" r="19" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.73;0.83"/></circle><text x="430" y="316" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="462" y="319" font-size="32" text-anchor="start" fill="#111"><tspan font-weight="700">renvoyer</tspan><tspan> résultats + outil utilisé</tspan></text>
+<rect x="728" y="128" width="336" height="92" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0" keyTimes="0;0.41;0.45;0.69;0.73"/></rect>
+<rect x="1295" y="126" width="283" height="96" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.55;0.59"/></rect>
+<rect x="184" y="508" width="184" height="92" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.13;0.17"/></rect>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.03;0.13;1"><mpath xlink:href="#a1"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.13"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.17;0.27;1"><mpath xlink:href="#a2"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.17;0.27"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.31;0.41;1"><mpath xlink:href="#a3"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.31;0.41"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.45;0.55;1"><mpath xlink:href="#a4"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.45;0.55"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.59;0.69;1"><mpath xlink:href="#a5"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.59;0.69"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.73;0.83;1"><mpath xlink:href="#a6"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.73;0.83"/></circle>
+</svg>

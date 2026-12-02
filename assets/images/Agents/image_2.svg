@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 260" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+    <path id="p1" d="M365,148 L468,148"/>
+  </defs>
+  <rect width="1500" height="260" fill="#fff"/>
+
+  <text x="82" y="55" font-size="36" font-weight="700" fill="#111">Question</text>
+  <rect x="62" y="66" width="300" height="162" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+  <text x="212" y="138" text-anchor="middle" font-size="34" fill="#111">Combien font</text>
+  <text x="212" y="182" text-anchor="middle" font-size="34" fill="#111">1 + 1 ?</text>
+
+  <g stroke="#444" stroke-width="5" marker-end="url(#tri)">
+    <line x1="365" y1="148" x2="446" y2="148"/>
+    <line x1="732" y1="153" x2="810" y2="153"/>
+  </g>
+
+  <rect x="538" y="102" width="192" height="94" fill="#dfe1f3" stroke="#222" stroke-width="7">
+    <animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete"
+      values="#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3"
+      keyTimes="0;0.11;0.15;0.24;0.28;0.37;0.41;0.5;0.54;0.63;0.67"/>
+  </rect>
+  <text x="634" y="166" text-anchor="middle" font-size="44" font-weight="600" fill="#5560b8">LLM</text>
+
+  <!-- génération token par token -->
+  <g font-size="38" font-weight="600" fill="#fff" text-anchor="middle">
+    <g opacity="0"><rect x="855" y="103" width="80" height="86" rx="10" fill="#a855cc" stroke="#111" stroke-width="5"/><text x="895" y="160">La</text>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.15"/></g>
+    <g opacity="0"><rect x="945" y="103" width="172" height="86" rx="10" fill="#a855cc" stroke="#111" stroke-width="5"/><text x="1031" y="160">réponse</text>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.28"/></g>
+    <g opacity="0"><rect x="1127" y="103" width="92" height="86" rx="10" fill="#a855cc" stroke="#111" stroke-width="5"/><text x="1173" y="160">est</text>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.41"/></g>
+    <g opacity="0"><rect x="1229" y="103" width="58" height="86" rx="10" fill="#a855cc" stroke="#111" stroke-width="5"/><text x="1258" y="160">2</text>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.54"/></g>
+    <g opacity="0"><rect x="1297" y="103" width="58" height="86" rx="10" fill="#a855cc" stroke="#111" stroke-width="5"/><text x="1326" y="160">!</text>
+      <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.67"/></g>
+  </g>
+
+  <!-- jeton d'entrée -->
+  <circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.1;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.1"/></circle>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1032 568" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1032" height="568" fill="#fff"/>
+<text x="20" y="43" font-size="30" font-weight="700" fill="#333" text-anchor="start" >Sans mémoire à <tspan font-weight="700" fill="#8b0000">court terme</tspan></text>
+<rect x="16" y="52" width="588" height="495" rx="14" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="32" y="78" width="58" height="58" rx="8" fill="#333" stroke="none" stroke-width="3" />
+<circle cx="61.0" cy="98.88" r="11.02" fill="#fff"/>
+<path d="M41.86,127.88 C41.86,111.64 80.14,111.64 80.14,127.88 Z" fill="#fff"/>
+<rect x="96" y="72" width="322" height="96" rx="22" fill="#ececec" stroke="none" stroke-width="3" />
+<rect x="96" y="78" width="314" height="82" rx="20" fill="#d6d6d6" stroke="none" stroke-width="3" />
+<text x="116" y="112" font-size="27" font-weight="400" fill="#111" text-anchor="start" >Salut ! Je suis Maarten.</text>
+<text x="116" y="150" font-size="27" font-weight="400" fill="#111" text-anchor="start" >Combien font 1 + 1 ?</text>
+<rect x="157" y="189" width="348" height="95" rx="18" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="331" y="228" font-size="27" font-weight="400" fill="#fff" text-anchor="middle" >Bonjour Maarten ! La</text>
+<text x="331" y="266" font-size="27" font-weight="400" fill="#fff" text-anchor="middle" >réponse à 1 + 1 est 2.</text>
+<rect x="513" y="196" width="80" height="79" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="3" />
+<text x="553" y="246" font-size="27" font-weight="700" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="20" y1="310" x2="600" y2="310" stroke="#111" stroke-width="4" stroke-dasharray="5 7"/>
+<rect x="32" y="333" width="58" height="58" rx="8" fill="#333" stroke="none" stroke-width="3" />
+<circle cx="61.0" cy="353.88" r="11.02" fill="#fff"/>
+<path d="M41.86,382.88 C41.86,366.64 80.14,366.64 80.14,382.88 Z" fill="#fff"/>
+<rect x="96" y="338" width="440" height="52" rx="24" fill="#d6d6d6" stroke="none" stroke-width="3" />
+<text x="116" y="374" font-size="27" font-weight="400" fill="#111" text-anchor="start" >Comment je m’appelle déjà ?</text>
+<rect x="100" y="420" width="405" height="95" rx="18" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="302" y="459" font-size="27" font-weight="400" fill="#fff" text-anchor="middle" >Vous ne m’avez pas dit</text>
+<text x="302" y="497" font-size="27" font-weight="400" fill="#fff" text-anchor="middle" >votre nom. Je l’ignore !</text>
+<rect x="513" y="428" width="80" height="79" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="3" />
+<text x="553" y="478" font-size="27" font-weight="700" fill="#5560b8" text-anchor="middle" >LLM</text>
+<path d="M820,285 C820,215 760,197 632,197" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<path d="M820,360 C820,430 760,437 632,437" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="820" y="315" font-size="26" font-weight="400" fill="#111" text-anchor="middle" >conversations</text>
+<text x="820" y="345" font-size="26" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">indépendantes</tspan></text>
+</svg>

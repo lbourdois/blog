@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1520 556" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b1010" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<path id="p27a" d="M425,275 H510"/>
+<path id="p27g1" d="M805,242 H862 V68 H843"/>
+<path id="p27g2" d="M660,68 H620 V212"/>
+<path id="p27x1" d="M805,308 H862 V495 H843"/>
+<path id="p27x2" d="M660,495 H620 V340"/>
+<path id="p27z" d="M805,275 H1305"/>
+</defs>
+<rect width="1520" height="556" fill="#fff"/>
+<rect x="15" y="185" width="410" height="190" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="220" y="246" text-anchor="middle" font-size="34" font-weight="400" fill="#111">Recherche</text>
+<text x="220" y="292" text-anchor="middle" font-size="34" font-weight="400" fill="#111">« <tspan fill="#1155cc" font-weight="700">Mixture of</tspan></text>
+<text x="220" y="338" text-anchor="middle" font-size="34" font-weight="400" fill="#111"><tspan fill="#1155cc" font-weight="700">Experts</tspan> ».</text>
+<line x1="425" y1="275" x2="510" y2="275" stroke="#444" stroke-width="5"/>
+<path d="M805,242 H862 V68 H843 M660,68 H620 V200 M805,308 H862 V495 H843 M660,495 H620 V352" fill="none" stroke="#444" stroke-width="5"/>
+<path d="M604,196 L620,222 L636,196 Z M604,356 L620,330 L636,356 Z" fill="#444"/>
+<rect x="510" y="228" width="295" height="92" fill="#dff0dc" stroke="#111" stroke-width="5"><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#dff0dc;#b9e3b2;#dff0dc;#b9e3b2;#dff0dc;#b9e3b2;#dff0dc" keyTimes="0;0.08;0.12;0.35;0.4;0.65;0.7"/></rect>
+<text x="657" y="289" text-anchor="middle" font-size="40" font-weight="700" fill="#156e70">Agent LLM</text>
+<rect x="660" y="25" width="183" height="86" rx="13" fill="#333"/><text x="751" y="80" text-anchor="middle" font-size="34" font-weight="400" fill="#fff">google()</text>
+<rect x="660" y="452" width="183" height="86" rx="13" fill="#333"/><text x="751" y="507" text-anchor="middle" font-size="34" font-weight="400" fill="#fff">arxiv()</text>
+<rect x="660" y="25" width="183" height="86" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.22;0.27"/></rect>
+<rect x="660" y="452" width="183" height="86" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.52;0.57"/></rect>
+<line x1="805" y1="275" x2="1270" y2="275" stroke="#444" stroke-width="5"/><path d="M1265,257 L1296,275 L1265,293 Z" fill="#444"/>
+<rect x="1313" y="235" width="174" height="77" rx="10" fill="#a94fd0" stroke="#111" stroke-width="4"/><text x="1400" y="287" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">Réponse</text>
+<rect x="1313" y="235" width="174" height="77" rx="10" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.8;0.95"/></rect>
+<circle cx="877" cy="62" r="17" fill="#111"/><text x="877" y="70" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">1</text>
+<g opacity="0"><text x="905" y="36" text-anchor="start" font-size="26" font-weight="400" fill="#111">L'<tspan fill="#156e70" font-weight="700">Agent LLM</tspan> cherche d'abord</text><text x="905" y="74" text-anchor="start" font-size="26" font-weight="400" fill="#111">« <tspan fill="#1155cc" font-weight="700">Mixture of Experts</tspan> » sur <tspan font-weight="700">google</tspan>.</text><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.1;0.13;1"/></g>
+<circle cx="877" cy="508" r="17" fill="#111"/><text x="877" y="516" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">2</text>
+<g opacity="0"><text x="905" y="482" text-anchor="start" font-size="26" font-weight="400" fill="#111">Puis l'<tspan fill="#156e70" font-weight="700">Agent LLM</tspan> cherche des</text><text x="905" y="520" text-anchor="start" font-size="26" font-weight="400" fill="#111"><tspan fill="#1155cc" font-weight="700">articles pertinents</tspan> sur <tspan font-weight="700">ArXiv</tspan>.</text><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4;0.43;1"/></g>
+<circle cx="906" cy="270" r="17" fill="#111"/><text x="906" y="278" text-anchor="middle" font-size="23" font-weight="700" fill="#fff">3</text>
+<g opacity="0"><text x="1100" y="214" text-anchor="middle" font-size="26" font-weight="400" fill="#111">Enfin, l'<tspan fill="#156e70" font-weight="700">Agent LLM</tspan> résume</text><text x="1100" y="250" text-anchor="middle" font-size="26" font-weight="400" fill="#111">tous les résultats.</text><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.7;0.73;1"/></g>
+<text x="240" y="45" text-anchor="middle" font-size="24" font-weight="400" fill="#8b1010">L'<tspan fill="#111" font-weight="700">Agent LLM</tspan> choisit <tspan fill="#111" font-weight="700">quels</tspan></text>
+<text x="240" y="82" text-anchor="middle" font-size="24" font-weight="400" fill="#8b1010"><tspan fill="#111" font-weight="700">outils</tspan> utiliser et dans quel <tspan fill="#111" font-weight="700">ordre</tspan>.</text>
+<path d="M488,66 C556,84 548,150 546,194" fill="none" stroke="#8b1010" stroke-width="3" marker-end="url(#ahr)"/>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1"><mpath xlink:href="#p27a"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.12;0.22;1"><mpath xlink:href="#p27g1"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.12;0.22"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.27;0.35;1"><mpath xlink:href="#p27g2"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.27;0.35"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.42;0.52;1"><mpath xlink:href="#p27x1"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.42;0.52"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.57;0.65;1"><mpath xlink:href="#p27x2"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.57;0.65"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.72;0.8;1"><mpath xlink:href="#p27z"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.72;0.8"/></circle>
+</svg>

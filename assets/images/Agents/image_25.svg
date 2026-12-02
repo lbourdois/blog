@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1460 304" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b1010" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1460" height="304" fill="#fff"/>
+<rect x="17" y="17" width="653" height="268" rx="12" fill="#f4f4f4" stroke="#111" stroke-width="3"/>
+<text x="37" y="60" text-anchor="start" font-size="24" font-weight="400" fill="#111">Vous avez accès à l'outil `<tspan font-weight="700">multiply</tspan>` avec</text>
+<text x="37" y="102" text-anchor="start" font-size="24" font-weight="400" fill="#111">les paramètres `<tspan font-weight="700">a</tspan>` et `<tspan font-weight="700">b</tspan>`.</text>
+<text x="37" y="180" text-anchor="start" font-size="24" font-weight="400" fill="#111">Que vaut <tspan fill="#9b0f0f" font-weight="700">5</tspan> fois <tspan fill="#9b0f0f" font-weight="700">3</tspan> ?</text>
+<text x="37" y="258" text-anchor="start" font-size="24" font-weight="400" fill="#111">Si vous utilisez un outil, répondez en <tspan font-weight="700">JSON</tspan> valide.</text>
+<line x1="670" y1="151" x2="720" y2="151" stroke="#444" stroke-width="5"/>
+<rect x="720" y="113" width="185" height="76" fill="#dfe1f3" stroke="#222" stroke-width="4"/><text x="812" y="165" text-anchor="middle" font-size="38" font-weight="700" fill="#5560b8">LLM</text>
+<line x1="905" y1="151" x2="950" y2="151" stroke="#444" stroke-width="5"/><path d="M946,135 L975,151 L946,167 Z" fill="#444"/>
+<text x="1010" y="58" text-anchor="start" font-size="27" font-weight="400" fill="#111">{</text>
+<text x="1043" y="94" text-anchor="start" font-size="27" font-weight="400" fill="#111">"name": "<tspan fill="#c7b25b" font-weight="700">multiply</tspan>",</text>
+<text x="1043" y="130" text-anchor="start" font-size="27" font-weight="400" fill="#111">"content": {</text>
+<text x="1076" y="166" text-anchor="start" font-size="27" font-weight="400" fill="#111">"<tspan fill="#4a9bc8" font-weight="700">a</tspan>": <tspan fill="#9b0f0f" font-weight="700">5</tspan>,</text>
+<text x="1076" y="202" text-anchor="start" font-size="27" font-weight="400" fill="#111">"<tspan fill="#4a9bc8" font-weight="700">b</tspan>": <tspan fill="#9b0f0f" font-weight="700">3</tspan></text>
+<text x="1043" y="238" text-anchor="start" font-size="27" font-weight="400" fill="#111">}</text>
+<text x="1010" y="274" text-anchor="start" font-size="27" font-weight="400" fill="#111">}</text>
+<line x1="1297" y1="152" x2="1352" y2="152" stroke="#444" stroke-width="5"/><path d="M1348,136 L1377,152 L1348,168 Z" fill="#444"/>
+<text x="1386" y="160" text-anchor="start" font-size="30" font-weight="700" fill="#111">…</text>
+</svg>

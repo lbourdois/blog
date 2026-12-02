@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1272 176" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b1010" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1272" height="176" fill="#fff"/>
+<rect x="40" y="25" width="126" height="63" rx="9" fill="#333"/><text x="103.0" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">order()</text>
+<rect x="184" y="25" width="236" height="63" rx="9" fill="#333"/><text x="302.0" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">set_meeting()</text>
+<rect x="436" y="25" width="174" height="63" rx="9" fill="#333"/><text x="523.0" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">run_code()</text>
+<rect x="692" y="25" width="164" height="63" rx="9" fill="#333"/><text x="774.0" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">weather()</text>
+<rect x="868" y="25" width="148" height="63" rx="9" fill="#333"/><text x="942.0" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">search()</text>
+<rect x="1028" y="25" width="175" height="63" rx="9" fill="#333"/><text x="1115.5" y="66" text-anchor="middle" font-size="26" font-weight="400" fill="#fff">wikipedia()</text>
+<path d="M18,74 V100 H628 V74" fill="none" stroke="#555" stroke-width="3.5" stroke-dasharray="4 7"/>
+<path d="M680,74 V100 H1228 V74" fill="none" stroke="#555" stroke-width="3.5" stroke-dasharray="4 7"/>
+<text x="323" y="143" text-anchor="middle" font-size="30" font-weight="400" fill="#111">Exécuter des <tspan font-weight="700">actions</tspan></text>
+<text x="954" y="143" text-anchor="middle" font-size="30" font-weight="400" fill="#111">Rechercher des <tspan font-weight="700">données</tspan></text>
+</svg>

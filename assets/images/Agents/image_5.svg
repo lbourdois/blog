@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1332 584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+  </defs>
+  <rect width="1332" height="584" fill="#fff"/>
+  <text x="258" y="44" font-size="36" font-weight="700" fill="#111">Le LLM augmenté</text>
+  <rect x="258" y="58" width="866" height="520" fill="#f4f4f4" stroke="#111" stroke-width="4"/>
+  <rect x="342" y="94" width="718" height="158" fill="#dfe1f3" stroke="#222" stroke-width="8"/>
+  <text x="701" y="190" text-anchor="middle" font-size="42" font-weight="600" fill="#5560b8">Grand modèle de langage</text>
+
+  <g stroke="#111" stroke-width="3" stroke-dasharray="7 6" marker-start="url(#ah)" marker-end="url(#ah)">
+    <line x1="524" y1="272" x2="524" y2="362"/>
+    <line x1="824" y1="272" x2="824" y2="362"/>
+  </g>
+  <rect x="444" y="376" width="164" height="108" rx="22" fill="#383838"/>
+  <text x="526" y="443" text-anchor="middle" font-size="36" fill="#fff">Outils</text>
+  <rect x="716" y="376" width="216" height="108" rx="22" fill="#383838"/>
+  <text x="824" y="443" text-anchor="middle" font-size="36" fill="#fff">Mémoire</text>
+
+  <text x="526" y="526" text-anchor="middle" font-size="29" fill="#111">(par ex. <tspan font-weight="700" fill="#990000">calculatrice</tspan>)</text>
+  <text x="826" y="516" text-anchor="middle" font-size="29" fill="#111">(par ex. <tspan font-weight="700" fill="#1e6b2e">mémoire</tspan></text>
+  <text x="826" y="554" text-anchor="middle" font-size="29" fill="#111"><tspan font-weight="700" fill="#1e6b2e">conversationnelle</tspan>)</text>
+</svg>

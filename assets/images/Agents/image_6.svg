@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1592 464" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+    <marker id="chev" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <path id="pin" d="M402,130 L500,130"/>
+    <path id="ptool" d="M722,212 L722,262 L722,212"/>
+    <path id="pout" d="M1224,124 L1318,124"/>
+  </defs>
+  <rect width="1592" height="464" fill="#fff"/>
+
+  <text x="36" y="38" font-size="34" font-weight="700" fill="#111">Question de <tspan fill="#990000">mathématiques</tspan></text>
+  <rect x="36" y="52" width="364" height="160" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+  <text x="218" y="120" text-anchor="middle" font-size="35" fill="#111">Combien font</text>
+  <text x="218" y="167" text-anchor="middle" font-size="35" fill="#111">8 ∗ 9 ∗ 2 ∗ 3 / 1,34 ?</text>
+
+  <g stroke="#444" stroke-width="5" marker-end="url(#tri)">
+    <line x1="402" y1="130" x2="442" y2="130"/>
+    <line x1="1224" y1="124" x2="1270" y2="124"/>
+  </g>
+
+  <!-- outils / mémoire (sous le LLM) -->
+  <path d="M640,200 H804 V258 a20,20 0 0 1 -20,20 H660 a20,20 0 0 1 -20,-20 Z" fill="#383838">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#383838;#d9480f;#383838" keyTimes="0;0.32;0.5"/>
+  </path>
+  <text x="722" y="262" text-anchor="middle" font-size="36" fill="#fff">Outils</text>
+  <path d="M824,200 H1020 V258 a20,20 0 0 1 -20,20 H844 a20,20 0 0 1 -20,-20 Z" fill="#383838"/>
+  <text x="922" y="262" text-anchor="middle" font-size="36" fill="#fff">Mémoire</text>
+  <text x="726" y="304" text-anchor="middle" font-size="25" fill="#111">(<tspan font-weight="700" fill="#990000">calculatrice</tspan>)</text>
+  <text x="922" y="304" text-anchor="middle" font-size="25" fill="#111">(<tspan font-weight="700" fill="#1e6b2e">conversationnelle</tspan>)</text>
+
+  <!-- LLM augmenté -->
+  <rect x="502" y="56" width="720" height="156" fill="#dfe1f3" stroke="#222" stroke-width="7">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.13;0.6"/>
+  </rect>
+  <text x="862" y="122" text-anchor="middle" font-size="42" font-weight="600" fill="#5560b8">Grand modèle de langage</text>
+  <text x="862" y="174" text-anchor="middle" font-size="40" font-weight="700" fill="#111">« augmenté »</text>
+
+  <!-- réponse -->
+  <g opacity="0">
+    <rect x="1322" y="78" width="230" height="92" rx="18" fill="#a855cc" stroke="#111" stroke-width="6"/>
+    <text x="1437" y="140" text-anchor="middle" font-size="46" font-weight="700" fill="#fff">322,389</text>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.68"/>
+  </g>
+
+  <!-- annotation -->
+  <g opacity="0">
+    <text x="355" y="306" text-anchor="middle" font-size="30" fill="#111">identifie une <tspan font-weight="700" fill="#990000">question de maths</tspan></text>
+    <text x="355" y="346" text-anchor="middle" font-size="30" fill="#111">et choisit l'<tspan font-weight="700" fill="#990000">outil</tspan></text>
+    <text x="355" y="386" text-anchor="middle" font-size="30" fill="#111">correspondant</text>
+    <path d="M470,408 C560,475 724,455 724,328" fill="none" stroke="#111" stroke-width="3" marker-end="url(#chev)"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.16;0.22;1"/>
+  </g>
+
+  <!-- jetons -->
+  <g fill="#d9480f">
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.13;1" calcMode="linear"><mpath xlink:href="#pin"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.13"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.3;0.52;1" calcMode="linear"><mpath xlink:href="#ptool"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.52"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.6;0.68;1" calcMode="linear"><mpath xlink:href="#pout"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6;0.68"/></circle>
+  </g>
+</svg>

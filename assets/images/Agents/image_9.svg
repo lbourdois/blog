@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1228 1004" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+    <marker id="chev" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <path id="pd" d="M152,310 L152,372"/>
+  </defs>
+  <rect width="1228" height="1004" fill="#fff"/>
+
+  <!-- question -->
+  <text x="58" y="42" font-size="34" font-weight="700" fill="#111">Question</text>
+  <rect x="40" y="66" width="636" height="242" rx="26" fill="#f4f4f4" stroke="#111" stroke-width="7"/>
+  <g font-size="31" fill="#111">
+    <text x="64" y="112">J'ai <tspan font-weight="700">10</tspan> pommes. J'en ai donné <tspan font-weight="700">2</tspan>.</text>
+    <text x="64" y="152">J'en ai mangé <tspan font-weight="700">1</tspan>. Combien m'en</text>
+    <text x="64" y="192">reste-t-il ?</text>
+  </g>
+  <rect x="56" y="224" width="512" height="66" fill="#c7dfe0">
+    <animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#c7dfe0;#f3c7a8;#c7dfe0" keyTimes="0;0.04;0.14"/>
+  </rect>
+  <text x="66" y="270" font-size="33" font-weight="700" fill="#111">Réfléchissons étape par étape.</text>
+
+  <text x="958" y="148" text-anchor="middle" font-size="36" font-weight="600" fill="#111">Déclencher le <tspan font-weight="700" fill="#0f7f86">raisonnement</tspan></text>
+  <text x="958" y="192" text-anchor="middle" font-size="27" fill="#111">(généralement une chaîne de pensée)</text>
+  <path d="M880,212 C860,268 720,268 582,262" fill="none" stroke="#111" stroke-width="3" marker-end="url(#chev)"/>
+
+  <!-- LLM -->
+  <line x1="152" y1="310" x2="152" y2="372" stroke="#444" stroke-width="5"/>
+  <rect x="18" y="372" width="672" height="124" fill="#dfe1f3" stroke="#222" stroke-width="8">
+    <animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.22;0.62"/>
+  </rect>
+  <text x="354" y="450" text-anchor="middle" font-size="44" font-weight="600" fill="#5560b8">Grand modèle de langage</text>
+  <line x1="152" y1="496" x2="152" y2="548" stroke="#444" stroke-width="5" marker-end="url(#tri)"/>
+
+  <!-- étapes de raisonnement -->
+  <g font-size="33" fill="#fff">
+    <g opacity="0"><rect x="42" y="594" width="612" height="62" rx="8" fill="#077f8a" stroke="#222" stroke-width="3"/>
+      <text x="58" y="637">Vous avez <tspan font-weight="700">10</tspan> pommes</text>
+      <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.3"/></g>
+    <g opacity="0"><line x1="152" y1="656" x2="152" y2="674" stroke="#444" stroke-width="5"/><rect x="42" y="674" width="612" height="62" rx="8" fill="#077f8a" stroke="#222" stroke-width="3"/>
+      <text x="58" y="717">Vous en avez donné <tspan font-weight="700">2</tspan>, il en reste <tspan font-weight="700">8</tspan></text>
+      <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.41"/></g>
+    <g opacity="0"><line x1="152" y1="736" x2="152" y2="758" stroke="#444" stroke-width="5"/><rect x="42" y="758" width="612" height="62" rx="8" fill="#077f8a" stroke="#222" stroke-width="3"/>
+      <text x="58" y="801">Vous en avez mangé <tspan font-weight="700">1</tspan>, il en reste <tspan font-weight="700">7</tspan></text>
+      <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.52"/></g>
+  </g>
+  <g opacity="0">
+    <g fill="none" stroke="#111" stroke-width="3" marker-end="url(#chev)">
+      <path d="M822,712 C760,700 760,630 682,618"/>
+      <path d="M822,712 C770,700 740,692 682,692"/>
+      <path d="M822,712 C760,720 770,790 684,794"/>
+    </g>
+    <text x="832" y="702" font-size="36" font-weight="700" fill="#111">étapes de</text>
+    <text x="832" y="746" font-size="36" font-weight="700" fill="#0f7f86">raisonnement</text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.56"/>
+  </g>
+
+  <!-- réponse finale -->
+  <g opacity="0">
+    <line x1="152" y1="822" x2="152" y2="848" stroke="#444" stroke-width="5" marker-end="url(#tri)"/>
+    <rect x="66" y="904" width="440" height="70" rx="8" fill="#a855cc" stroke="#111" stroke-width="6"/>
+    <text x="286" y="952" text-anchor="middle" font-size="34" fill="#fff">Il vous reste <tspan font-weight="700">7</tspan> pommes</text>
+    <line x1="580" y1="942" x2="526" y2="942" stroke="#111" stroke-width="3" marker-end="url(#chev)"/>
+    <text x="596" y="954" font-size="38" font-weight="700" fill="#a855cc">réponse <tspan fill="#111">finale</tspan></text>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.66"/>
+  </g>
+
+  <!-- jeton -->
+  <circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.14;0.22;1" calcMode="linear"><mpath xlink:href="#pd"/></animateMotion>
+    <animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.14;0.22"/></circle>
+</svg>

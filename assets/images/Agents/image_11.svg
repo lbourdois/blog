@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1032 720" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1032" height="720" fill="#fff"/>
+<text x="307" y="47" font-size="40" font-weight="700" fill="#aaa" text-anchor="start" >Agent</text>
+<rect x="307" y="62" width="631" height="498" rx="0" fill="#fafafa" stroke="#bbb" stroke-width="3" />
+<text x="645" y="172" font-size="36" font-weight="700" fill="#b9b3e0" text-anchor="middle" >Capteurs</text>
+<line x1="990" y1="160" x2="765" y2="160" stroke="#bbb" stroke-width="4" marker-end="url(#ahl)" />
+<text x="1000" y="172" font-size="26" font-weight="700" fill="#bbb" text-anchor="start" >…</text>
+<line x1="645" y1="197" x2="645" y2="265" stroke="#bbb" stroke-width="4" />
+<rect x="427" y="265" width="460" height="102" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="3.5" />
+<text x="657" y="306" font-size="26" font-weight="700" fill="#111" text-anchor="middle" >Le « LLM augmenté »</text>
+<text x="657" y="344" font-size="26" font-weight="400" fill="#5560b8" text-anchor="middle" >Grand modèle de langage</text>
+<rect x="463" y="367" width="104" height="50" rx="12" fill="#3a3a3a" stroke="none" stroke-width="3" />
+<text x="515.0" y="403" font-size="22" font-weight="400" fill="#fff" text-anchor="middle" >Outils</text>
+<rect x="720" y="367" width="126" height="50" rx="12" fill="#3a3a3a" stroke="none" stroke-width="3" />
+<text x="783.0" y="403" font-size="22" font-weight="400" fill="#fff" text-anchor="middle" >Mémoire</text>
+<line x1="645" y1="418" x2="645" y2="462" stroke="#bbb" stroke-width="4" marker-end="url(#ahl)" />
+<text x="645" y="507" font-size="36" font-weight="700" fill="#e0b4b4" text-anchor="middle" >Actionneurs</text>
+<line x1="750" y1="495" x2="980" y2="495" stroke="#bbb" stroke-width="4" marker-end="url(#ahl)" />
+<text x="992" y="507" font-size="26" font-weight="700" fill="#bbb" text-anchor="start" >…</text>
+<path d="M415,370 C315,392 310,250 415,262" fill="none" stroke="#888" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aol)" />
+<text x="412" y="212" font-size="21" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700" fill="#0b7a84">Planification</tspan> <tspan font-weight="700" fill="#555">par</tspan></text>
+<text x="412" y="240" font-size="21" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700" fill="#0b7a84">raisonnement</tspan></text>
+<text x="12" y="76" font-size="25" font-weight="700" fill="#111" text-anchor="start" >Planification</text>
+<circle cx="22" cy="104" r="4" fill="#111"/>
+<text x="40" y="112" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Chaîne de pensée</text>
+<circle cx="22" cy="136" r="4" fill="#111"/>
+<text x="40" y="144" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Réflexion</text>
+<circle cx="22" cy="168" r="4" fill="#111"/>
+<text x="40" y="176" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Décomposition en</text>
+<text x="40" y="208" font-size="24" font-weight="400" fill="#111" text-anchor="start" >sous-objectifs</text>
+<path d="M215,133 C320,122 405,120 412,172" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="40" y="395" font-size="25" font-weight="700" fill="#111" text-anchor="start" >Outils</text>
+<circle cx="50" cy="423" r="4" fill="#111"/>
+<text x="68" y="431" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Recherche</text>
+<circle cx="50" cy="455" r="4" fill="#111"/>
+<text x="68" y="463" font-size="24" font-weight="400" fill="#111" text-anchor="start" >API</text>
+<circle cx="50" cy="487" r="4" fill="#111"/>
+<text x="68" y="495" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Appel de fonction</text>
+<path d="M268,490 C430,492 505,482 500,418" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="462" y="614" font-size="25" font-weight="700" fill="#111" text-anchor="start" >Mémoire</text>
+<circle cx="472" cy="642" r="4" fill="#111"/>
+<text x="490" y="650" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Mémoire à court terme</text>
+<circle cx="472" cy="674" r="4" fill="#111"/>
+<text x="490" y="682" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Mémoire à long terme</text>
+<circle cx="472" cy="706" r="4" fill="#111"/>
+<text x="490" y="714" font-size="24" font-weight="400" fill="#111" text-anchor="start" >Récupération</text>
+<path d="M752,660 C800,655 795,500 790,422" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+</svg>

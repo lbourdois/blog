@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1404 824" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="tri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="trib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="trig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#27a66b"/></marker>
+<marker id="trir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b5262c"/></marker>
+<marker id="tric" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45a5d0"/></marker>
+</defs>
+<rect width="1404" height="824" fill="#fff"/>
+<text x="378" y="56" font-size="40" font-weight="700" fill="#111">Prompt ReAct</text>
+<rect x="367" y="71" width="805" height="722" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="393" y="127" font-size="31" font-weight="700" fill="#111">Résous la question de l'utilisateur</text>
+<text x="393" y="215" font-size="31" fill="#111">Utilise les étapes entrelacées suivantes :</text>
+<circle cx="423" cy="282" r="5" fill="#111"/><text x="455" y="292" font-size="31" font-weight="700" fill="#0f8a2e">Réflexion</text>
+<circle cx="423" cy="326" r="5" fill="#111"/><text x="455" y="336" font-size="31" font-weight="700" fill="#0b2a8a">Action</text>
+<circle cx="423" cy="370" r="5" fill="#111"/><text x="455" y="380" font-size="31" font-weight="700" fill="#7a6a00">Observation</text>
+<rect x="388" y="444" width="764" height="48" fill="#d9f5d9"/>
+<text x="393" y="479" font-size="30" fill="#111">Une <tspan font-weight="700" fill="#0f8a2e">réflexion</tspan> raisonne sur la situation actuelle.</text>
+<rect x="388" y="532" width="560" height="135" fill="#dcdff7"/>
+<text x="393" y="566" font-size="30" fill="#111">Une <tspan font-weight="700" fill="#0b2a8a">action</tspan> peut être de deux types :</text>
+<circle cx="430" cy="601" r="5" fill="#111"/><text x="447" y="611" font-size="30" fill="#111">Calculator(formula)</text>
+<circle cx="430" cy="644" r="5" fill="#111"/><text x="447" y="654" font-size="30" fill="#111">Weather()</text>
+<rect x="388" y="702" width="764" height="54" fill="#fafadc"/>
+<text x="393" y="740" font-size="30" fill="#111">Une <tspan font-weight="700" fill="#7a6a00">observation</tspan> est le résultat d'une action.</text>
+<path d="M403,264 H320 V405 H403" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="3 5"/>
+<path d="M403,432 H320 V755 H403" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="200" y="322" text-anchor="middle" font-size="32" fill="#111">Étapes</text>
+<text x="200" y="364" text-anchor="middle" font-size="32" font-weight="700" fill="#111">ReAct</text>
+<text x="196" y="555" text-anchor="middle" font-size="32" font-weight="700" fill="#111">Descriptions</text>
+<text x="196" y="597" text-anchor="middle" font-size="32" fill="#111">des étapes</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1180 608" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+    <marker id="chev" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <path id="p1" d="M1016,266 L1016,163 L532,163"/>
+    <path id="p2" d="M398,196 L398,268"/>
+    <path id="ploop" d="M168,368 C60,380 60,262 168,262"/>
+    <path id="p3" d="M398,410 L398,462"/>
+    <path id="p4" d="M522,494 L1016,494 L1016,424"/>
+  </defs>
+  <rect width="1180" height="608" fill="#fff"/>
+
+  <text x="58" y="48" font-size="44" font-weight="700" fill="#111">Agent</text>
+  <rect x="58" y="62" width="632" height="530" fill="#f4f4f4" stroke="#111" stroke-width="4"/>
+
+  <text x="398" y="174" text-anchor="middle" font-size="38" font-weight="700" fill="#14148c">Capteurs</text>
+  <line x1="398" y1="196" x2="398" y2="268" stroke="#111" stroke-width="5"/>
+
+  <!-- onglets -->
+  <path d="M216,360 H318 V392 a14,14 0 0 1 -14,14 H230 a14,14 0 0 1 -14,-14 Z" fill="#383838"/>
+  <text x="267" y="397" text-anchor="middle" font-size="24" fill="#fff">Outils</text>
+  <path d="M454,360 H578 V392 a14,14 0 0 1 -14,14 H468 a14,14 0 0 1 -14,-14 Z" fill="#383838"/>
+  <text x="516" y="397" text-anchor="middle" font-size="24" fill="#fff">Mémoire</text>
+
+  <rect x="178" y="268" width="460" height="98" fill="#dfe1f3" stroke="#222" stroke-width="5">
+    <animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.24;0.46"/>
+  </rect>
+  <text x="408" y="310" text-anchor="middle" font-size="28" font-weight="600" fill="#5560b8">Grand modèle de langage</text>
+  <text x="408" y="347" text-anchor="middle" font-size="26" font-weight="700" fill="#111">« augmenté »</text>
+
+  <line x1="398" y1="408" x2="398" y2="438" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+  <text x="396" y="507" text-anchor="middle" font-size="38" font-weight="700" fill="#8b0000">Actionneurs</text>
+
+  <!-- planification -->
+  <path d="M168,368 C60,380 60,262 168,262" fill="none" stroke="#111" stroke-width="3" marker-end="url(#chev)"/>
+  <text x="168" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#0f7f86">Planification <tspan fill="#444">par</tspan></text>
+  <text x="168" y="240" text-anchor="middle" font-size="21" font-weight="700" fill="#444"><tspan fill="#0f7f86">raisonnement</tspan></text>
+
+  <rect x="886" y="266" width="276" height="132" fill="#ecdff0" stroke="#111" stroke-width="4">
+    <animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#ecdff0;#dcc2e4;#ecdff0" keyTimes="0;0.72;0.82"/>
+  </rect>
+  <text x="1024" y="345" text-anchor="middle" font-size="34" font-weight="700" fill="#111">Environnement</text>
+
+  <!-- perceptions -->
+  <polyline points="1016,266 1016,163 922,163" fill="none" stroke="#111" stroke-width="5"/>
+  <text x="826" y="172" text-anchor="middle" font-size="30" font-style="italic" fill="#111">Perceptions</text>
+  <text x="826" y="206" text-anchor="middle" font-size="26" font-style="italic" fill="#666">(par ex. <tspan font-weight="700" fill="#444">texte</tspan>)</text>
+  <line x1="732" y1="163" x2="552" y2="163" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+  <!-- actions -->
+  <line x1="522" y1="494" x2="772" y2="494" stroke="#111" stroke-width="5"/>
+  <text x="842" y="504" text-anchor="middle" font-size="30" font-style="italic" fill="#111">Actions</text>
+  <text x="852" y="538" text-anchor="middle" font-size="24" font-style="italic" fill="#666">(par ex. <tspan font-weight="700" fill="#444">recherche web</tspan>)</text>
+  <polyline points="914,494 1016,494 1016,446" fill="none" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+
+  <!-- jetons -->
+  <g fill="#d9480f">
+    <circle r="10" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.16;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.16"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.17;0.24;1" calcMode="linear"><mpath xlink:href="#p2"/></animateMotion>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.17;0.24"/></circle>
+    <circle r="9" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;0;1;1" keyTimes="0;0.26;0.35;0.351;0.44;1" calcMode="linear"><mpath xlink:href="#ploop"/></animateMotion>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.26;0.44"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.46;0.52;1" calcMode="linear"><mpath xlink:href="#p3"/></animateMotion>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.46;0.52"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.54;0.72;1" calcMode="linear"><mpath xlink:href="#p4"/></animateMotion>
+      <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.54;0.72"/></circle>
+  </g>
+</svg>

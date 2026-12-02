@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1460 540" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="hd" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="hk" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="op" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="og" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+</defs>
+<rect width="1460" height="540" fill="#fff"/>
+<text x="30" y="150" font-size="34" text-anchor="start" fill="#111"><tspan font-weight="700">Entrée</tspan><tspan> (une requête)</tspan></text>
+<rect x="18" y="162" width="400" height="148" rx="16" fill="#f4f4f4" stroke="#222" stroke-width="4"/>
+<text x="218" y="226" font-size="36" text-anchor="middle" fill="#111"><tspan>Rechercher</tspan></text>
+<text x="218" y="274" font-size="34" text-anchor="middle" fill="#111"><tspan>« </tspan><tspan font-weight="700" fill="#1a5fd0">Mixture of Experts</tspan><tspan> ».</tspan></text>
+<line x1="418" y1="236" x2="486" y2="236" stroke="#444" stroke-width="5"/>
+<line x1="648" y1="236" x2="718" y2="236" stroke="#444" stroke-width="5" marker-end="url(#og)"/>
+<rect x="486" y="195" width="158" height="80" fill="#dfe1f3" stroke="#222" stroke-width="6"/>
+<text x="565" y="250" font-size="42" text-anchor="middle" fill="#5560b8"><tspan font-weight="700">LLM</tspan></text>
+<rect x="486" y="195" width="158" height="80" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.18;0.24"/></rect>
+<text x="746" y="58" font-size="34" text-anchor="start" fill="#111"><tspan font-weight="700">Sortie</tspan><tspan> (un plan)</tspan></text>
+<rect x="746" y="70" width="692" height="336" rx="12" fill="#f4f4f4" stroke="#222" stroke-width="4"/>
+<g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3;0.33;0.94;0.97;1"/><text x="768" y="120" font-size="34" text-anchor="start" fill="#111"><tspan>Pour étudier les </tspan><tspan font-weight="700" fill="#1a5fd0">Mixture of Experts</tspan><tspan>,</tspan></text><text x="768" y="168" font-size="34" text-anchor="start" fill="#111"><tspan>je dois effectuer les tâches suivantes :</tspan></text></g>
+<rect x="768" y="226" width="640" height="148" fill="#cfe7f5" opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.38;0.41;0.94;0.97;1"/></rect>
+<g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.43;0.94;0.97;1"/><text x="778" y="262" font-size="34" text-anchor="start" fill="#111"><tspan>[ ] </tspan><tspan font-weight="700">Chercher</tspan><tspan> des informations sur </tspan><tspan font-weight="700">Google</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.94;0.97;1"/><text x="778" y="310" font-size="34" text-anchor="start" fill="#111"><tspan>[ ] </tspan><tspan font-weight="700">Lire</tspan><tspan> des articles sur </tspan><tspan font-weight="700">ArXiv</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6;0.63;0.94;0.97;1"/><text x="778" y="358" font-size="34" text-anchor="start" fill="#111"><tspan>[ ] </tspan><tspan font-weight="700">Résumer</tspan><tspan> les résultats</tspan></text></g>
+<path d="M597,452 C585,370 640,326 718,314" fill="none" stroke="#111" stroke-width="3" marker-end="url(#op)"/>
+<text x="450" y="490" font-size="28" text-anchor="start" fill="#111"><tspan font-weight="700">décomposer</tspan><tspan fill="#a01010"> la tâche en</tspan></text>
+<text x="450" y="528" font-size="28" text-anchor="start" fill="#111"><tspan font-weight="700">étapes</tspan><tspan fill="#a01010"> et créer un </tspan><tspan font-weight="700">plan</tspan></text>
+<path id="p39a" d="M418,236 L486,236" fill="none"/><path id="p39b" d="M648,236 L718,236" fill="none"/>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="11s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.06;0.17;1"><mpath xlink:href="#p39a"/></animateMotion><animate attributeName="opacity" dur="11s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.06;0.17"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="11s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.24;0.3;1"><mpath xlink:href="#p39b"/></animateMotion><animate attributeName="opacity" dur="11s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.3"/></circle>
+</svg>

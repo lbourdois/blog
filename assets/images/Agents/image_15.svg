@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 696" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="936" height="696" fill="#fff"/>
+<text x="190" y="42" font-size="31" font-weight="700" fill="#111" text-anchor="middle" >Mémoire à court terme</text>
+<text x="196" y="74" font-size="19" font-weight="400" fill="#111" text-anchor="middle" >(conversations et actions <tspan font-weight="700">récentes</tspan>)</text>
+<line x1="410" y1="12" x2="410" y2="565" stroke="#888" stroke-width="3" stroke-dasharray="6 8"/>
+<rect x="52" y="97" width="288" height="335" rx="12" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="85" y="110" width="130" height="42" rx="10" fill="#f2f2f2" stroke="#111" stroke-width="3.5" />
+<text x="150" y="140" font-size="24" font-weight="400" fill="#111" text-anchor="middle" >Question</text>
+<rect x="168" y="165" width="132" height="42" rx="8" fill="#a64fcc" stroke="#111" stroke-width="3.5" />
+<text x="234" y="195" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+<rect x="85" y="214" width="130" height="42" rx="10" fill="#f2f2f2" stroke="#111" stroke-width="3.5" />
+<text x="150" y="244" font-size="24" font-weight="400" fill="#111" text-anchor="middle" >Question</text>
+<rect x="64" y="268" width="99" height="42" rx="10" fill="#333" stroke="none" stroke-width="3" />
+<text x="113" y="298" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" >Outil</text>
+<rect x="168" y="268" width="132" height="42" rx="8" fill="#a64fcc" stroke="#111" stroke-width="3.5" />
+<text x="234" y="298" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+<rect x="85" y="318" width="130" height="42" rx="10" fill="#f2f2f2" stroke="#111" stroke-width="3.5" />
+<text x="150" y="348" font-size="24" font-weight="400" fill="#111" text-anchor="middle" >Question</text>
+<rect x="168" y="372" width="132" height="42" rx="8" fill="#a64fcc" stroke="#111" stroke-width="3.5" />
+<text x="234" y="402" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+<text x="680" y="42" font-size="31" font-weight="700" fill="#111" text-anchor="middle" >Mémoire à long terme</text>
+<text x="680" y="74" font-size="19" font-weight="400" fill="#111" text-anchor="middle" >(conversations et actions sur une</text>
+<text x="680" y="100" font-size="19" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">longue période</tspan> ou entre plusieurs <tspan font-weight="700">sessions</tspan>)</text>
+<rect x="470" y="128" width="420" height="226" rx="12" fill="#fff" stroke="#333" stroke-width="2" />
+<text x="530" y="152" font-size="14" font-weight="700" fill="#111" text-anchor="middle" >session 1</text>
+<rect x="488" y="160" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="520" y="186" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="488" y="211" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="520" y="237" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="488" y="237" width="28" height="20" rx="4" fill="#333" stroke="#333" stroke-width="2" />
+<rect x="488" y="294" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="520" y="320" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="488" y="320" width="28" height="20" rx="4" fill="#333" stroke="#333" stroke-width="2" />
+<text x="534" y="280" font-size="20" font-weight="700" fill="#111" text-anchor="middle" >⋮</text>
+<text x="678" y="152" font-size="14" font-weight="700" fill="#111" text-anchor="middle" >session 2</text>
+<rect x="636" y="160" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="668" y="186" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="636" y="186" width="28" height="20" rx="4" fill="#333" stroke="#333" stroke-width="2" />
+<rect x="636" y="211" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="668" y="237" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="636" y="294" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="668" y="320" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<text x="682" y="280" font-size="20" font-weight="700" fill="#111" text-anchor="middle" >⋮</text>
+<text x="830" y="152" font-size="14" font-weight="700" fill="#111" text-anchor="middle" >session 3</text>
+<rect x="788" y="160" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="820" y="186" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="788" y="211" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="820" y="237" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<rect x="788" y="237" width="28" height="20" rx="4" fill="#333" stroke="#333" stroke-width="2" />
+<rect x="788" y="294" width="60" height="20" rx="4" fill="#f4f4f4" stroke="#333" stroke-width="2" />
+<rect x="820" y="320" width="60" height="20" rx="4" fill="#a64fcc" stroke="#333" stroke-width="2" />
+<text x="834" y="280" font-size="20" font-weight="700" fill="#111" text-anchor="middle" >⋮</text>
+<line x1="543" y1="354" x2="543" y2="374" stroke="#444" stroke-width="4" />
+<line x1="685" y1="354" x2="685" y2="374" stroke="#444" stroke-width="4" />
+<line x1="836" y1="354" x2="836" y2="374" stroke="#444" stroke-width="4" />
+<line x1="541" y1="374" x2="838" y2="374" stroke="#444" stroke-width="4" />
+<line x1="685" y1="374" x2="685" y2="400" stroke="#444" stroke-width="4" marker-end="url(#ahg)" />
+<text x="697" y="403" font-size="16" font-weight="700" fill="#111" text-anchor="start" >Base de données</text>
+<rect x="544" y="410" width="279" height="80" rx="8" fill="#fff" stroke="#333" stroke-width="2" />
+<rect x="556" y="421" width="23" height="23" fill="#e79898" stroke="#777" stroke-width="1"/>
+<rect x="579" y="421" width="23" height="23" fill="#f2d6d6" stroke="#777" stroke-width="1"/>
+<rect x="602" y="421" width="23" height="23" fill="#f0dada" stroke="#777" stroke-width="1"/>
+<rect x="625" y="421" width="23" height="23" fill="#d96b6b" stroke="#777" stroke-width="1"/>
+<rect x="648" y="421" width="23" height="23" fill="#e06d6d" stroke="#777" stroke-width="1"/>
+<rect x="697" y="421" width="23" height="23" fill="#f6d6f6" stroke="#777" stroke-width="1"/>
+<rect x="720" y="421" width="23" height="23" fill="#e3a6ea" stroke="#777" stroke-width="1"/>
+<rect x="743" y="421" width="23" height="23" fill="#eab3ef" stroke="#777" stroke-width="1"/>
+<rect x="766" y="421" width="23" height="23" fill="#e874e4" stroke="#777" stroke-width="1"/>
+<rect x="789" y="421" width="23" height="23" fill="#c14fce" stroke="#777" stroke-width="1"/>
+<rect x="556" y="456" width="23" height="23" fill="#7fe4a0" stroke="#777" stroke-width="1"/>
+<rect x="579" y="456" width="23" height="23" fill="#a9e8b9" stroke="#777" stroke-width="1"/>
+<rect x="602" y="456" width="23" height="23" fill="#18c946" stroke="#777" stroke-width="1"/>
+<rect x="625" y="456" width="23" height="23" fill="#c9f2d4" stroke="#777" stroke-width="1"/>
+<rect x="648" y="456" width="23" height="23" fill="#e7f9e9" stroke="#777" stroke-width="1"/>
+<rect x="697" y="456" width="23" height="23" fill="#8b8be6" stroke="#777" stroke-width="1"/>
+<rect x="720" y="456" width="23" height="23" fill="#d1d1f5" stroke="#777" stroke-width="1"/>
+<rect x="743" y="456" width="23" height="23" fill="#3c3cd9" stroke="#777" stroke-width="1"/>
+<rect x="766" y="456" width="23" height="23" fill="#6e6ee0" stroke="#777" stroke-width="1"/>
+<rect x="789" y="456" width="23" height="23" fill="#e6e6fa" stroke="#777" stroke-width="1"/>
+<path d="M690,490 V606 H588" fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahg)" />
+<path d="M188,432 V632 H234" fill="none" stroke="#444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahg)" />
+<rect x="263" y="590" width="300" height="85" rx="0" fill="#dff0de" stroke="#222" stroke-width="4" />
+<text x="413" y="648" font-size="42" font-weight="700" fill="#0e6e74" text-anchor="middle" >Agent LLM</text>
+</svg>

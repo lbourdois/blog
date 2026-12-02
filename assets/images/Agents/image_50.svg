@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1484 580" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="tri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="trib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="trig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#27a66b"/></marker>
+<marker id="trir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b5262c"/></marker>
+<marker id="tric" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45a5d0"/></marker>
+<path id="s0" d="M768,172 V292"/>
+<path id="s1" d="M866,300 C950,200 1100,190 1222,290"/>
+<path id="s2" d="M1222,418 C1200,520 960,520 876,416"/>
+<path id="s3" d="M664,300 C580,200 430,190 312,290"/>
+<path id="s4" d="M312,418 C340,520 580,520 660,416"/>
+</defs>
+<rect width="1484" height="580" fill="#fff"/>
+<g fill="none" stroke="#444" stroke-width="6" marker-end="url(#tri)"><use xlink:href="#s0"/><use xlink:href="#s1"/><use xlink:href="#s2"/><use xlink:href="#s3"/><use xlink:href="#s4"/></g>
+<rect x="643" y="64" width="245" height="106" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="766" y="110" text-anchor="middle" font-size="31" font-weight="700" fill="#111">Requête de</text>
+<text x="766" y="148" text-anchor="middle" font-size="31" font-weight="700" fill="#111">l'utilisateur</text>
+<rect x="667" y="306" width="203" height="95" fill="#dfe1f3" stroke="#222" stroke-width="6"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.12;0.16;0.45;0.49;0.78;0.82"/></rect>
+<text x="768" y="373" text-anchor="middle" font-size="52" font-weight="700" fill="#5560b8">LLM</text>
+<rect x="171" y="307" width="270" height="107" fill="#f2aec0" stroke="#111" stroke-width="6"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.61;0.66"/></rect>
+<text x="306" y="378" text-anchor="middle" font-size="50" font-weight="700" fill="#111">Feedback</text>
+<rect x="1087" y="307" width="250" height="107" fill="#efc8ad" stroke="#111" stroke-width="6"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.28;0.33"/></rect>
+<text x="1212" y="378" text-anchor="middle" font-size="50" font-weight="700" fill="#111">Affiner</text>
+<circle cx="590" cy="33" r="20" fill="#111"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.02;0.16"/></circle><text x="590" y="43" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">0</text>
+<text x="628" y="43" font-size="29" fill="#111"><tspan font-weight="700">Générer</tspan> la sortie initiale</text>
+<circle cx="962" cy="190" r="20" fill="#111"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.16;0.33"/></circle><text x="962" y="200" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">1</text>
+<text x="1000" y="200" font-size="29" fill="#111"><tspan font-weight="700">Affiner</tspan> la sortie</text>
+<circle cx="842" cy="530" r="20" fill="#111"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.33;0.49"/></circle><text x="842" y="540" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">2</text>
+<text x="878" y="527" font-size="28" fill="#111">Renvoyer la <tspan font-weight="700">sortie affinée</tspan></text>
+<text x="878" y="562" font-size="28" fill="#111">pour obtenir un <tspan font-weight="700">feedback</tspan></text>
+<circle cx="93" cy="188" r="20" fill="#111"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.49;0.66"/></circle><text x="93" y="198" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">3</text>
+<text x="131" y="198" font-size="28" fill="#111">Obtenir un <tspan font-weight="700">feedback</tspan> sur la sortie affinée</text>
+<circle cx="60" cy="530" r="20" fill="#111"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.66;0.82"/></circle><text x="60" y="540" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4</text>
+<text x="96" y="527" font-size="28" fill="#111">Renvoyer le <tspan font-weight="700">feedback</tspan></text>
+<text x="96" y="562" font-size="28" fill="#111">pour obtenir un <tspan font-weight="700">affinage</tspan></text>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.03;0.12;1"><mpath xlink:href="#s0"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.12"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.16;0.28;1"><mpath xlink:href="#s1"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.16;0.28"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.33;0.45;1"><mpath xlink:href="#s2"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.33;0.45"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.49;0.61;1"><mpath xlink:href="#s3"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.49;0.61"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.66;0.78;1"><mpath xlink:href="#s4"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.66;0.78"/></circle>
+</svg>

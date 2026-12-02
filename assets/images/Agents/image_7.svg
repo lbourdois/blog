@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1180 608" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+    <marker id="thin" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M2,2 L10,6 L2,10" fill="none" stroke="#555" stroke-width="1.5"/></marker>
+    <path id="p1" d="M976,266 L976,163 L572,163"/>
+    <path id="p2" d="M476,196 L476,282"/>
+    <path id="p3" d="M476,388 L476,462"/>
+    <path id="p4" d="M592,494 L976,494 L976,424"/>
+  </defs>
+  <rect width="1180" height="608" fill="#fff"/>
+
+  <text x="314" y="48" font-size="44" font-weight="700" fill="#111">Agent</text>
+  <rect x="314" y="62" width="336" height="532" fill="#f4f4f4" stroke="#111" stroke-width="4"/>
+
+  <text x="466" y="174" text-anchor="middle" font-size="38" font-weight="700" fill="#14148c">Capteurs</text>
+  <line x1="476" y1="196" x2="476" y2="282" stroke="#111" stroke-width="5"/>
+  <rect x="376" y="282" width="192" height="104" fill="#dfe1f3" stroke="#111" stroke-width="4">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.3;0.42"/>
+  </rect>
+  <text x="472" y="345" text-anchor="middle" font-size="32" font-weight="700" fill="#111">Effecteurs</text>
+  <line x1="476" y1="388" x2="476" y2="438" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+  <text x="466" y="507" text-anchor="middle" font-size="38" font-weight="700" fill="#8b0000">Actionneurs</text>
+
+  <rect x="846" y="266" width="276" height="132" fill="#ecdff0" stroke="#111" stroke-width="4">
+    <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#ecdff0;#dcc2e4;#ecdff0" keyTimes="0;0.72;0.82"/>
+  </rect>
+  <text x="984" y="345" text-anchor="middle" font-size="34" font-weight="700" fill="#111">Environnement</text>
+
+  <!-- perceptions -->
+  <polyline points="976,266 976,163 884,163" fill="none" stroke="#111" stroke-width="5"/>
+  <text x="786" y="172" text-anchor="middle" font-size="30" font-style="italic" fill="#111">Perceptions</text>
+  <line x1="692" y1="163" x2="592" y2="163" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+  <!-- actions -->
+  <line x1="592" y1="494" x2="696" y2="494" stroke="#111" stroke-width="5"/>
+  <text x="776" y="504" text-anchor="middle" font-size="30" font-style="italic" fill="#111">Actions</text>
+  <polyline points="858,494 976,494 976,446" fill="none" stroke="#111" stroke-width="5" marker-end="url(#tri)"/>
+
+  <!-- annotations -->
+  <g font-size="25" fill="#111" text-anchor="middle">
+    <text x="128" y="146">utilisés pour <tspan font-weight="700" fill="#14148c">observer</tspan></text>
+    <text x="128" y="178" fill="#a855cc">l'environnement</text>
+    <text x="142" y="296">le « <tspan font-weight="700">cerveau</tspan> » qui</text>
+    <text x="142" y="326">convertit les</text>
+    <text x="142" y="356"><tspan font-weight="700" fill="#14148c">observations</tspan></text>
+    <text x="142" y="386">en <tspan font-weight="700" fill="#8b0000">actions</tspan></text>
+    <text x="146" y="484"><tspan font-weight="700">outils</tspan> pour <tspan font-weight="700" fill="#8b0000">interagir</tspan></text>
+    <text x="146" y="516">avec <tspan fill="#a855cc">l'environnement</tspan></text>
+  </g>
+  <g stroke="#555" stroke-width="1.5" marker-end="url(#thin)">
+    <line x1="236" y1="160" x2="372" y2="160"/>
+    <line x1="286" y1="336" x2="372" y2="336"/>
+    <line x1="282" y1="496" x2="336" y2="496"/>
+  </g>
+
+  <!-- jeton : boucle perception → action -->
+  <g fill="#d9480f">
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.18;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.18"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.21;0.3;1" calcMode="linear"><mpath xlink:href="#p2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.21;0.3"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.42;0.5;1" calcMode="linear"><mpath xlink:href="#p3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.42;0.5"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.53;0.72;1" calcMode="linear"><mpath xlink:href="#p4"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.53;0.72"/></circle>
+  </g>
+</svg>

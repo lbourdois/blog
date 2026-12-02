@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1628 972" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="hd" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="hk" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="op" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="og" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+</defs>
+<rect width="1628" height="972" fill="#fff"/>
+<rect x="64" y="18" width="626" height="134" rx="22" fill="#fff" stroke="#111" stroke-width="5" stroke-dasharray="4 7"/>
+<text x="377" y="74" font-size="38" text-anchor="middle" fill="#111"><tspan>Utilise </tspan><tspan font-weight="700" fill="#1a8a2a">&lt;think&gt;</tspan><tspan> pour </tspan><tspan fill="#1a8a2a">raisonner</tspan><tspan> et</tspan></text>
+<text x="377" y="124" font-size="38" text-anchor="middle" fill="#111"><tspan font-weight="700" fill="#a64fcf">&lt;answer&gt;</tspan><tspan> pour </tspan><tspan fill="#a64fcf">répondre</tspan><tspan>.</tspan></text>
+<text x="712" y="110" font-size="38" text-anchor="start" fill="#111"><tspan>Prompt </tspan><tspan font-weight="700">système</tspan></text>
+<line x1="196" y1="152" x2="196" y2="188" stroke="#111" stroke-width="6"/>
+<rect x="64" y="188" width="540" height="96" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="334" y="250" font-size="38" text-anchor="middle" fill="#111"><tspan>ex. : problèmes </tspan><tspan font-weight="700">LeetCode</tspan></text>
+<text x="628" y="255" font-size="38" text-anchor="start" fill="#111"><tspan>Prompt </tspan><tspan font-weight="700">utilisateur</tspan></text>
+<line x1="196" y1="284" x2="196" y2="320" stroke="#111" stroke-width="6"/>
+<rect x="88" y="320" width="900" height="180" fill="#dfe1f3" stroke="#222" stroke-width="6"/>
+<text x="538" y="434" font-size="66" text-anchor="middle" fill="#5560b8"><tspan font-weight="700">DeepSeek-V3-Base</tspan></text>
+<rect x="88" y="320" width="900" height="180" fill="none" stroke="#d9480f" stroke-width="8" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0" keyTimes="0;0.12;0.16;0.66;0.76"/></rect>
+<line x1="196" y1="500" x2="196" y2="590" stroke="#111" stroke-width="6" marker-end="url(#hk)"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.27;0.9;0.93;1"/>
+<rect x="72" y="660" width="244" height="94" rx="18" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="194" y="720" font-size="34" text-anchor="middle" fill="#1a8a2a"><tspan>Raisonnement</tspan></text>
+<rect x="72" y="776" width="244" height="94" rx="10" fill="#a64fcf" stroke="#111" stroke-width="6"/>
+<text x="194" y="836" font-size="40" text-anchor="middle" fill="#fff"><tspan font-weight="700">Réponse</tspan></text>
+</g>
+<rect x="340" y="646" width="388" height="64" fill="#dff3fb"/>
+<text x="534" y="694" font-size="36" text-anchor="middle" fill="#111"><tspan>(</tspan><tspan font-weight="700" fill="#1a8a2a">&lt;think&gt;</tspan><tspan> utilisé ?)</tspan></text>
+<rect x="340" y="780" width="388" height="58" fill="#dff3fb"/>
+<text x="534" y="826" font-size="36" text-anchor="middle" fill="#111"><tspan>(</tspan><tspan font-weight="700" fill="#a64fcf">&lt;answer&gt;</tspan><tspan> utilisé ?)</tspan></text>
+<line x1="332" y1="712" x2="758" y2="712" stroke="#111" stroke-width="5" marker-end="url(#hk)"/>
+<line x1="332" y1="844" x2="758" y2="844" stroke="#111" stroke-width="5" marker-end="url(#hk)"/>
+<text opacity="0" x="524" y="905" font-size="40" text-anchor="middle" fill="#111"><tspan font-weight="700">récompenses</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.42;0.45;0.9;0.93;1"/></text>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.42;0.45;0.9;0.93;1"/><text x="838" y="732" font-size="44" text-anchor="middle" fill="#111"><tspan font-weight="700">0,9</tspan></text><text x="836" y="862" font-size="44" text-anchor="middle" fill="#111"><tspan font-weight="700">0,2</tspan></text></g>
+<path opacity="0" d="M842,672 L892,672 L892,876 L842,876" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="3 4"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.42;0.45;0.9;0.93;1"/></path>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.47;0.5;0.9;0.93;1"/>
+<path id="loop44" d="M920,700 C1300,690 1270,440 1022,428" fill="none" stroke="#111" stroke-width="4" marker-end="url(#op)"/>
+<text x="1276" y="772" font-size="40" text-anchor="middle" fill="#a01010"><tspan>Mise à jour itérative du modèle par</tspan></text>
+<text x="1276" y="830" font-size="40" text-anchor="middle" fill="#111"><tspan font-weight="700">apprentissage par renforcement</tspan></text>
+<text x="1276" y="888" font-size="40" text-anchor="middle" fill="#111"><tspan fill="#a01010">à partir des </tspan><tspan font-weight="700">récompenses</tspan></text>
+</g>
+<path id="d44a" d="M196,40 L196,320" fill="none"/><path id="d44b" d="M196,500 L196,650" fill="none"/><path id="d44c" d="M332,712 L770,712" fill="none"/><path id="d44d" d="M332,844 L770,844" fill="none"/>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.03;0.12;1"><mpath xlink:href="#d44a"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.12"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.16;0.24;1"><mpath xlink:href="#d44b"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.16;0.24"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3;0.42;1"><mpath xlink:href="#d44c"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.42"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3;0.42;1"><mpath xlink:href="#d44d"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.42"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.66;1"><mpath xlink:href="#loop44"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.66"/></circle>
+</svg>

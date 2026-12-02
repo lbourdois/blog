@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 504" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+    <path id="p1" d="M372,305 L470,305"/>
+    <path id="p2" d="M736,308 L835,308"/>
+  </defs>
+  <rect width="1500" height="504" fill="#fff"/>
+
+  <!-- question -->
+  <text x="86" y="210" font-size="36" font-weight="700" fill="#111">Question</text>
+  <rect x="68" y="222" width="302" height="162" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+  <text x="219" y="295" text-anchor="middle" font-size="34" fill="#111">Combien font</text>
+  <text x="219" y="340" text-anchor="middle" font-size="34" fill="#111">1 + 1 ?</text>
+
+  <g stroke="#444" stroke-width="5" marker-end="url(#tri)">
+    <line x1="372" y1="305" x2="448" y2="305"/>
+    <line x1="736" y1="308" x2="812" y2="308"/>
+  </g>
+
+  <!-- LLM -->
+  <rect x="542" y="258" width="192" height="94" fill="#dfe1f3" stroke="#222" stroke-width="7">
+    <animate attributeName="fill" dur="9s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.14;0.26"/>
+  </rect>
+  <text x="638" y="322" text-anchor="middle" font-size="44" font-weight="600" fill="#5560b8">LLM</text>
+
+  <!-- probabilités -->
+  <text x="1200" y="75" text-anchor="middle" font-size="42" font-weight="700" fill="#111">Probabilité des tokens</text>
+  <g font-size="38" font-style="italic" fill="#111" text-anchor="end">
+    <text x="960" y="134">2</text>
+    <text x="960" y="214">3</text>
+    <text x="960" y="294">voiture</text>
+    <text x="960" y="374">télé</text>
+    <text x="960" y="454">vélo</text>
+  </g>
+  <g fill="#a855cc">
+    <rect x="972" y="92" height="56" width="464"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;464;464" keyTimes="0;0.36;0.5;1"/></rect>
+    <rect x="972" y="172" height="56" width="148"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;148;148" keyTimes="0;0.4;0.5;1"/></rect>
+    <rect x="972" y="252" height="56" width="100"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;100;100" keyTimes="0;0.43;0.5;1"/></rect>
+    <rect x="972" y="332" height="56" width="60"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;60;60" keyTimes="0;0.45;0.5;1"/></rect>
+    <rect x="972" y="412" height="56" width="28"><animate attributeName="width" dur="9s" repeatCount="indefinite" values="0;0;28;28" keyTimes="0;0.47;0.5;1"/></rect>
+  </g>
+
+  <!-- jeton -->
+  <g fill="#d9480f">
+    <circle r="10" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.14;1" calcMode="linear"><mpath xlink:href="#p1"/></animateMotion>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.14"/></circle>
+    <circle r="10" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.26;0.36;1" calcMode="linear"><mpath xlink:href="#p2"/></animateMotion>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.26;0.36"/></circle>
+  </g>
+</svg>

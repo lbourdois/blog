@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1648 280" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="hd" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="hk" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="op" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="og" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+</defs>
+<rect width="1648" height="280" fill="#fff"/>
+<text x="12" y="34" font-size="34" text-anchor="start" fill="#111"><tspan>activer </tspan><tspan font-weight="700">implicitement</tspan><tspan> le </tspan><tspan font-weight="700" fill="#1a8a2a">raisonnement</tspan></text>
+<rect x="22" y="60" width="484" height="196" rx="20" fill="#fff" stroke="#111" stroke-width="5"/>
+<text x="42" y="116" font-size="36" text-anchor="start" fill="#111"><tspan>Combien font 3 + 2 ?</tspan></text>
+<text x="42" y="190" font-size="36" text-anchor="start" fill="#111"><tspan>Réfléchissons</tspan></text>
+<text x="42" y="234" font-size="36" text-anchor="start" fill="#1a8a2a"><tspan>étape par étape.</tspan></text>
+<line x1="508" y1="172" x2="590" y2="172" stroke="#444" stroke-width="6" marker-end="url(#og)"/>
+<rect x="646" y="128" width="186" height="114" fill="#dfe1f3" stroke="#222" stroke-width="6"/>
+<text x="739" y="202" font-size="46" text-anchor="middle" fill="#5560b8"><tspan font-weight="700">LLM</tspan></text>
+<line x1="834" y1="168" x2="910" y2="168" stroke="#444" stroke-width="6" marker-end="url(#og)"/>
+<rect x="950" y="72" width="676" height="194" rx="20" fill="#fff" stroke="#111" stroke-width="5"/>
+<text x="1288" y="128" font-size="34" text-anchor="middle" fill="#111"><tspan>D'abord, j'ajoute 3 + 1, ce qui fait 4.</tspan></text>
+<text x="1288" y="178" font-size="34" text-anchor="middle" fill="#111"><tspan>Ensuite, j'ajoute 1 à 4, ce qui fait 5.</tspan></text>
+<text x="1288" y="228" font-size="34" text-anchor="middle" fill="#111"><tspan>La </tspan><tspan font-weight="700">réponse est 5</tspan><tspan>.</tspan></text>
+</svg>

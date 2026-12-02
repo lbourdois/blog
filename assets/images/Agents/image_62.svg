@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1232 648" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1232" height="648" fill="#fff"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.03;0.07;0.94;0.97;1"/><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" values="0,14;0,14;0,0;0,0" keyTimes="0;0.03;0.07;1"/>
+<text x="187" y="40" font-size="27" font-weight="700" fill="#111">Utilisateur IA</text><rect x="186" y="49" width="217" height="96" fill="#f0dff0" stroke="#222" stroke-width="3"/><text x="294.5" y="89.32" text-anchor="middle" font-size="25" fill="#111">Trader boursier</text><text x="294.5" y="127.72" text-anchor="middle" font-size="25" fill="#7a1a7a">Agent</text>
+<rect x="421" y="45" width="425" height="101" rx="8" fill="#f4f4f4" stroke="#6e1a6e" stroke-width="5"/>
+<text x="437" y="84" font-size="24" fill="#111"><tspan font-weight="700">Installe</tspan> les paquets nécessaires</text>
+<text x="437" y="115" font-size="24" fill="#111">au trading boursier.</text>
+<rect x="415" y="39" width="437" height="113" rx="11" fill="none" stroke="#d9480f" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.03;0.07;0.2;1"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.27999999999999997;0.94;0.97;1"/><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" values="0,14;0,14;0,0;0,0" keyTimes="0;0.24;0.27999999999999997;1"/>
+<text x="863" y="188" font-size="27" font-weight="700" fill="#111">Assistant IA</text><rect x="863" y="197" width="215" height="95" fill="#dff0df" stroke="#222" stroke-width="3"/><text x="970.5" y="236.9" text-anchor="middle" font-size="27" fill="#111">Programmeur</text><text x="970.5" y="274.9" text-anchor="middle" font-size="27" fill="#0f6b75">Agent</text>
+<rect x="421" y="167" width="425" height="159" rx="8" fill="#f4f4f4" stroke="#0f6b75" stroke-width="5"/>
+<text x="437" y="206" font-size="24" fill="#111">Il nous faut `<tspan font-weight="700">yfinance</tspan>` pour</text>
+<text x="437" y="237" font-size="24" fill="#111">l'analyse. Installation :</text>
+<text x="437" y="268" font-size="24" fill="#111"></text>
+<text x="437" y="299" font-size="24" fill="#111">`pip install <tspan font-weight="700">yfinance</tspan>`</text>
+<rect x="415" y="161" width="437" height="171" rx="11" fill="none" stroke="#d9480f" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.24;0.27999999999999997;0.41000000000000003;1"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.45;0.49;0.94;0.97;1"/><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" values="0,14;0,14;0,0;0,0" keyTimes="0;0.45;0.49;1"/>
+<text x="187" y="312" font-size="27" font-weight="700" fill="#111">Utilisateur IA</text><rect x="186" y="322" width="217" height="95" fill="#f0dff0" stroke="#222" stroke-width="3"/><text x="294.5" y="361.9" text-anchor="middle" font-size="25" fill="#111">Trader boursier</text><text x="294.5" y="399.9" text-anchor="middle" font-size="25" fill="#7a1a7a">Agent</text>
+<rect x="421" y="342" width="425" height="64" rx="8" fill="#f4f4f4" stroke="#6e1a6e" stroke-width="5"/>
+<text x="437" y="383" font-size="24" fill="#111"><tspan font-weight="700">Importe</tspan> les paquets</text>
+<rect x="415" y="336" width="437" height="76" rx="11" fill="none" stroke="#d9480f" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.45;0.49;0.62;1"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.66;0.94;0.97;1"/><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" values="0,14;0,14;0,0;0,0" keyTimes="0;0.62;0.66;1"/>
+<text x="863" y="468" font-size="27" font-weight="700" fill="#111">Assistant IA</text><rect x="863" y="478" width="215" height="95" fill="#dff0df" stroke="#222" stroke-width="3"/><text x="970.5" y="517.9" text-anchor="middle" font-size="27" fill="#111">Programmeur</text><text x="970.5" y="555.9" text-anchor="middle" font-size="27" fill="#0f6b75">Agent</text>
+<rect x="421" y="422" width="425" height="218" rx="8" fill="#f4f4f4" stroke="#0f6b75" stroke-width="5"/>
+<text x="437" y="462" font-size="24" fill="#111">Voici le code pour <tspan font-weight="700">importer</tspan> les</text>
+<text x="437" y="493" font-size="24" fill="#111">paquets :</text>
+<text x="437" y="524" font-size="24" fill="#111"></text>
+<text x="437" y="555" font-size="24" fill="#111">```python</text>
+<text x="437" y="586" font-size="24" fill="#111">import yfinance</text>
+<text x="437" y="617" font-size="24" fill="#111">```</text>
+<rect x="415" y="416" width="437" height="230" rx="11" fill="none" stroke="#d9480f" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.62;0.66;0.79;1"/></rect>
+</g>
+</svg>

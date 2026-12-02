@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1228 716" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="tri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="trib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="trig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#27a66b"/></marker>
+<marker id="trir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b5262c"/></marker>
+<marker id="tric" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45a5d0"/></marker>
+<path id="u_q" d="M259,242 V358"/>
+<path id="u_loop" d="M120,440 C40,430 40,330 120,335"/>
+<path id="u_a" d="M259,441 V610"/>
+<path id="m_q" d="M854,216 V262"/>
+<path id="m_d1" d="M780,365 L740,447"/><path id="m_u1" d="M740,447 L780,365"/>
+<path id="m_d2" d="M854,352 V450"/><path id="m_u2" d="M854,450 V352"/>
+<path id="m_d3" d="M943,365 L985,447"/><path id="m_u3" d="M985,447 L943,365"/>
+<path id="m_a" d="M860,556 V628"/>
+</defs>
+<rect width="1228" height="716" fill="#fff"/>
+<text x="282" y="82" text-anchor="middle" font-size="50" font-weight="700" fill="#111">Agent unique</text>
+<text x="882" y="82" text-anchor="middle" font-size="50" font-weight="700" fill="#111">Multi-agents</text>
+<line x1="546" y1="12" x2="546" y2="704" stroke="#888" stroke-width="3" stroke-dasharray="5 7"/>
+<path d="M259,242 V358" stroke="#444" stroke-width="5"/>
+<path d="M259,441 V600" stroke="#444" stroke-width="5" marker-end="url(#tri)"/>
+<rect x="178" y="178" width="160" height="64" rx="12" fill="#f4f4f4" stroke="#111" stroke-width="4"/><text x="258.0" y="221" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Requête</text>
+<rect x="130" y="358" width="300" height="83" fill="#dff2df" stroke="#222" stroke-width="5"></rect><text x="280.0" y="413.9" text-anchor="middle" font-size="40" font-weight="700" fill="#0e6b6b">Agent LLM</text>
+<path d="M120,440 C40,430 40,330 120,335" fill="none" stroke="#111" stroke-width="3.5" marker-end="url(#chev)"/>
+<text x="112" y="492" text-anchor="middle" font-size="26" fill="#9b1c1c">itère sur</text>
+<text x="112" y="524" text-anchor="middle" font-size="26" fill="#9b1c1c">son <tspan font-weight="700" fill="#111">propre</tspan></text>
+<text x="112" y="556" text-anchor="middle" font-size="26" font-weight="700" fill="#9b1c1c">comportement</text>
+<rect x="178" y="618" width="160" height="62" rx="10" fill="#a54fd1" stroke="#111" stroke-width="4"></rect><text x="258" y="660" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">Réponse</text>
+<path d="M854,216 V262" stroke="#444" stroke-width="5"/>
+<path d="M860,556 V620" stroke="#444" stroke-width="5" marker-end="url(#tri)"/>
+<g stroke="#111" stroke-width="3.5" fill="none" marker-start="url(#chev)" marker-end="url(#chev)"><path d="M780,365 L740,447"/><path d="M854,352 V450"/><path d="M943,365 L985,447"/></g>
+<rect x="773" y="154" width="162" height="64" rx="12" fill="#f4f4f4" stroke="#111" stroke-width="4"/><text x="854.0" y="197" text-anchor="middle" font-size="29" font-weight="700" fill="#111">Requête</text>
+<rect x="782" y="262" width="158" height="83" fill="#dff2df" stroke="#222" stroke-width="5"></rect><text x="861.0" y="317.9" text-anchor="middle" font-size="40" font-weight="700" fill="#0e6b6b">Agent</text>
+<rect x="605" y="473" width="158" height="83" fill="#dff2df" stroke="#222" stroke-width="5"></rect><text x="684.0" y="528.9" text-anchor="middle" font-size="40" font-weight="700" fill="#0e6b6b">Agent</text>
+<rect x="781" y="473" width="158" height="83" fill="#dff2df" stroke="#222" stroke-width="5"></rect><text x="860.0" y="528.9" text-anchor="middle" font-size="40" font-weight="700" fill="#0e6b6b">Agent</text>
+<rect x="958" y="473" width="158" height="83" fill="#dff2df" stroke="#222" stroke-width="5"></rect><text x="1037.0" y="528.9" text-anchor="middle" font-size="40" font-weight="700" fill="#0e6b6b">Agent</text>
+<text x="1200" y="357" text-anchor="end" font-size="26" fill="#9b1c1c">itèrent sur le</text>
+<text x="1200" y="389" text-anchor="end" font-size="26" font-weight="700" fill="#9b1c1c">comportement</text>
+<text x="1200" y="421" text-anchor="end" font-size="26" font-weight="700" fill="#111">des autres</text>
+<rect x="775" y="634" width="160" height="62" rx="10" fill="#a54fd1" stroke="#111" stroke-width="4"></rect><text x="855" y="676" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">Réponse</text>
+</svg>

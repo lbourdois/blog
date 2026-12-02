@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1460 420" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b1010" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<path id="p23a" d="M343,130 H385"/>
+<path id="p23b" d="M1000,125 H1078"/>
+</defs>
+<rect width="1460" height="420" fill="#fff"/>
+<rect x="22" y="58" width="321" height="144" rx="12" fill="#f4f4f4" stroke="#111" stroke-width="3"/>
+<text x="182" y="99" text-anchor="middle" font-size="24" font-weight="400" fill="#111">Je suis à <tspan font-weight="700">Amsterdam</tspan>.</text>
+<text x="182" y="139" text-anchor="middle" font-size="24" font-weight="400" fill="#111">Quel <tspan font-weight="700">temps</tspan> fera-t-il</text>
+<text x="182" y="178" text-anchor="middle" font-size="24" font-weight="400" fill="#111"><tspan font-weight="700">aujourd'hui</tspan> ?</text>
+<line x1="343" y1="130" x2="385" y2="130" stroke="#444" stroke-width="5"/>
+<rect x="385" y="88" width="156" height="72" fill="#dfe1f3" stroke="#222" stroke-width="4"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.11;0.19"/></rect>
+<text x="463" y="139" text-anchor="middle" font-size="40" font-weight="700" fill="#5560b8">LLM</text>
+<line x1="541" y1="124" x2="580" y2="124" stroke="#444" stroke-width="5"/><path d="M576,108 L605,124 L576,140 Z" fill="#444"/>
+<text opacity="0" x="590" y="38" text-anchor="start" font-size="28" font-weight="400" fill="#111">{<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.2;0.22;1"/></text>
+<text opacity="0" x="623" y="72" text-anchor="start" font-size="28" font-weight="400" fill="#111">"name": "get_weather",<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.24;0.26;1"/></text>
+<text opacity="0" x="623" y="106" text-anchor="start" font-size="28" font-weight="400" fill="#111">"content": {<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.28;0.3;1"/></text>
+<text opacity="0" x="656" y="140" text-anchor="start" font-size="28" font-weight="400" fill="#111">"date": "08/03/2025",<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.32;0.34;1"/></text>
+<text opacity="0" x="656" y="174" text-anchor="start" font-size="28" font-weight="400" fill="#111">"city": "Amsterdam"<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.36;0.38;1"/></text>
+<text opacity="0" x="623" y="208" text-anchor="start" font-size="28" font-weight="400" fill="#111">}<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4;0.42;1"/></text>
+<text opacity="0" x="590" y="242" text-anchor="start" font-size="28" font-weight="400" fill="#111">}<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.44;0.46;1"/></text>
+<path opacity="0" d="M868,318 C892,262 872,218 834,200" fill="none" stroke="#8b1010" stroke-width="3" marker-end="url(#ahr)"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.48;0.52;1"/></path>
+<g opacity="0"><text x="815" y="350" text-anchor="middle" font-size="27" font-weight="400" fill="#8b1010">Sortie structurée comme du</text><text x="815" y="385" text-anchor="middle" font-size="27" font-weight="400" fill="#8b1010"><tspan fill="#111" font-weight="700">JSON</tspan> pour alimenter l'outil.</text><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.48;0.52;1"/></g>
+<line x1="1000" y1="125" x2="1060" y2="125" stroke="#444" stroke-width="5"/><path d="M1055,109 L1083,125 L1055,141 Z" fill="#444"/>
+<rect x="1092" y="28" width="344" height="194" rx="10" fill="#333"/>
+<text opacity="0" x="1110" y="75" text-anchor="start" font-size="26" font-weight="400" fill="#111"><tspan fill="#5fd0ef">weather(</tspan><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.64;0.66;1"/></text>
+<text opacity="0" x="1140" y="110" text-anchor="start" font-size="26" font-weight="400" fill="#fff"><tspan fill="#5fd0ef">date</tspan>=<tspan fill="#d9a07f">"08/03/2025"</tspan>,<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.68;0.7;1"/></text>
+<text opacity="0" x="1140" y="145" text-anchor="start" font-size="26" font-weight="400" fill="#fff"><tspan fill="#5fd0ef">city</tspan>=<tspan fill="#d9a07f">"Amsterdam"</tspan><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.72;0.74;1"/></text>
+<text opacity="0" x="1110" y="185" text-anchor="start" font-size="26" font-weight="400" fill="#fff">)<animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.76;0.78;1"/></text>
+<rect x="1092" y="28" width="344" height="194" rx="10" fill="none" stroke="#d9480f" stroke-width="5" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.62;0.8"/></rect>
+<text x="1264" y="266" text-anchor="middle" font-size="26" font-weight="400" fill="#111">Interpréteur de <tspan font-weight="700">code</tspan></text>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.04;0.11;1"><mpath xlink:href="#p23a"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.11"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.56;0.63;1"><mpath xlink:href="#p23b"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.56;0.63"/></circle>
+</svg>

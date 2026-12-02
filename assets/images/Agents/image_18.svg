@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 812" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1320" height="812" fill="#fff"/>
+<text x="47" y="30" font-size="28" font-weight="400" fill="#111" text-anchor="start" >Action <tspan font-weight="700">1</tspan></text>
+<rect x="33" y="41" width="338" height="369" rx="10" fill="#efefef" stroke="#444" stroke-width="2" />
+<rect x="50" y="59" width="152" height="60" rx="10" fill="#f2f2f2" stroke="#111" stroke-width="3.5" />
+<text x="126" y="99" font-size="27" font-weight="700" fill="#111" text-anchor="middle" >Requête</text>
+<line x1="117" y1="119" x2="117" y2="142" stroke="#444" stroke-width="5" />
+<rect x="50" y="142" width="298" height="83" rx="0" fill="#dff0de" stroke="#222" stroke-width="4" />
+<text x="199" y="198" font-size="40" font-weight="700" fill="#0e6e74" text-anchor="middle" >Agent LLM</text>
+<rect x="48" y="237" width="227" height="62" rx="12" fill="#333" stroke="none" stroke-width="3" />
+<text x="161" y="280" font-size="32" font-weight="400" fill="#fff" text-anchor="middle" >calculatrice</text>
+<line x1="117" y1="299" x2="117" y2="330" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<rect x="50" y="338" width="152" height="60" rx="8" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="126" y="378" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+<line x1="371" y1="204" x2="437" y2="204" stroke="#444" stroke-width="4" />
+<rect x="437" y="166" width="158" height="75" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="4" />
+<text x="516" y="219" font-size="40" font-weight="700" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="595" y1="204" x2="690" y2="204" stroke="#444" stroke-width="4" marker-end="url(#ahg)" />
+<text x="516" y="291" font-size="28" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">Résumer</tspan></text>
+<text x="516" y="323" font-size="28" font-weight="400" fill="#111" text-anchor="middle" >l’action 1</text>
+<text x="47" y="462" font-size="28" font-weight="400" fill="#111" text-anchor="start" >Action <tspan font-weight="700">2</tspan></text>
+<rect x="33" y="473" width="338" height="330" rx="10" fill="#efefef" stroke="#444" stroke-width="2" />
+<rect x="50" y="491" width="152" height="60" rx="10" fill="#f2f2f2" stroke="#111" stroke-width="3.5" />
+<text x="126" y="531" font-size="27" font-weight="700" fill="#111" text-anchor="middle" >Requête</text>
+<line x1="117" y1="550" x2="117" y2="573" stroke="#444" stroke-width="5" />
+<rect x="50" y="573" width="298" height="83" rx="0" fill="#dff0de" stroke="#222" stroke-width="4" />
+<text x="199" y="629" font-size="40" font-weight="700" fill="#0e6e74" text-anchor="middle" >Agent LLM</text>
+<line x1="117" y1="656" x2="117" y2="715" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<rect x="50" y="727" width="152" height="60" rx="8" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="126" y="767" font-size="26" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+<line x1="371" y1="693" x2="437" y2="693" stroke="#444" stroke-width="4" />
+<rect x="437" y="657" width="158" height="75" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="4" />
+<text x="516" y="710" font-size="40" font-weight="700" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="595" y1="693" x2="690" y2="693" stroke="#444" stroke-width="4" marker-end="url(#ahg)" />
+<text x="516" y="778" font-size="27" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">Résumer</tspan></text>
+<text x="516" y="806" font-size="27" font-weight="400" fill="#111" text-anchor="middle" >les actions 1 + 2</text>
+<rect x="713" y="133" width="277" height="136" rx="14" fill="none" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.28;0.31;0.95;0.98;1"/><rect x="713" y="133" width="277" height="136" rx="14" fill="#fde0e0" stroke="#111" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="851" y="195" font-size="28" font-weight="400" fill="#111" text-anchor="middle" >Historique</text>
+<text x="851" y="233" font-size="28" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">résumé</tspan></text>
+</g>
+<rect x="713" y="630" width="277" height="136" rx="14" fill="none" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.74;0.77;0.95;0.98;1"/><rect x="713" y="630" width="277" height="136" rx="14" fill="#fde0e0" stroke="#111" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="851" y="692" font-size="28" font-weight="400" fill="#111" text-anchor="middle" >Historique</text>
+<text x="851" y="730" font-size="28" font-weight="400" fill="#111" text-anchor="middle" ><tspan font-weight="700">résumé</tspan></text>
+</g>
+<rect x="210" y="491" width="152" height="60" rx="10" fill="none" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.49;0.95;0.98;1"/><rect x="210" y="491" width="152" height="60" rx="10" fill="#fde0e0" stroke="#111" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="286" y="531" font-size="27" font-weight="700" fill="#111" text-anchor="middle" >Résumé</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.34;0.37;0.95;0.98;1"/><path d="M828,283 C820,430 700,505 395,520" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3;0.33;0.95;0.98;1"/><path d="M1090,392 C1135,320 1110,205 1015,192" fill="none" stroke="#8b0000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aor)" />
+<text x="1078" y="432" font-size="23" font-weight="400" fill="#8b0000" text-anchor="middle" >inclut des <tspan font-weight="700" fill="#111">informations de contexte</tspan></text>
+<text x="1078" y="464" font-size="23" font-weight="400" fill="#8b0000" text-anchor="middle" >sur la <tspan font-weight="700" fill="#111">situation actuelle</tspan> de l’agent</text>
+</g>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M117,119 L117,398" keyPoints="0;0;1;1" keyTimes="0;0.02;0.14;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.14"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M371,204 L516,204 L700,204" keyPoints="0;0;1;1" keyTimes="0;0.16;0.28;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.16;0.28"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M828,283 C820,430 700,505 395,520" keyPoints="0;0;1;1" keyTimes="0;0.36;0.46;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.46"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M286,551 L117,551 L117,787" keyPoints="0;0;1;1" keyTimes="0;0.48;0.6;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.48;0.6"/></circle>
+<circle r="9" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M371,693 L516,693 L700,693" keyPoints="0;0;1;1" keyTimes="0;0.62;0.74;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.62;0.74"/></circle>
+</svg>

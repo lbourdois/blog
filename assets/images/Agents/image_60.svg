@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1232 656" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1232" height="656" fill="#fff"/>
+<text x="40" y="36" font-size="29" font-weight="700" fill="#111">Profil</text>
+<rect x="30" y="50" width="1184" height="108" rx="16" fill="#dfeedd" stroke="#222" stroke-width="4"/>
+<text x="52" y="88" font-size="22" fill="#111"><tspan font-weight="700">Rôle</tspan> - Identité de l'agent. Stocke aussi des informations sur la <tspan font-weight="700">mémoire</tspan> et les <tspan font-weight="700">actions</tspan> disponibles.</text>
+<line x1="52" y1="108" x2="1176" y2="108" stroke="#999" stroke-width="2"/>
+<text x="52" y="143" font-size="21" font-style="italic" fill="#111">codeur, enseignant, etc.</text>
+<text x="40" y="221" font-size="29" font-weight="700" fill="#111">Mémoire</text>
+<rect x="30" y="235" width="573" height="168" rx="16" fill="#ddeaf0" stroke="#222" stroke-width="4"/>
+<text x="52" y="273" font-size="23" fill="#111"><tspan font-weight="700">Stocker l'information</tspan> - Base de données</text>
+<text x="52" y="304" font-size="23" fill="#111">liée à la perception, à la planification</text>
+<text x="52" y="335" font-size="23" fill="#111">et aux actions</text>
+<line x1="52" y1="356" x2="565" y2="356" stroke="#999" stroke-width="2"/>
+<text x="52" y="391" font-size="21" font-style="italic" fill="#111">mémoire à court terme, à long terme, RAG, etc.</text>
+<text x="644" y="221" font-size="29" font-weight="700" fill="#111">Action</text>
+<rect x="634" y="235" width="573" height="168" rx="16" fill="#eedcf0" stroke="#222" stroke-width="4"/>
+<text x="656" y="273" font-size="23" fill="#111"><tspan font-weight="700">Outils</tspan> - Méthodes pour interagir avec</text>
+<text x="656" y="304" font-size="23" fill="#111">l'environnement</text>
+<line x1="656" y1="325" x2="1169" y2="325" stroke="#999" stroke-width="2"/>
+<text x="656" y="360" font-size="21" font-style="italic" fill="#111">outils, appel de fonction, etc.</text>
+<rect x="944" y="343" width="92" height="46" rx="8" fill="#333"/><text x="990" y="374" text-anchor="middle" font-size="22" fill="#fff">google</text><rect x="1048" y="343" width="92" height="46" rx="8" fill="#333"/><text x="1094" y="374" text-anchor="middle" font-size="22" fill="#fff">ArXiv</text>
+<text x="40" y="448" font-size="29" font-weight="700" fill="#111">Planification</text>
+<rect x="30" y="462" width="573" height="168" rx="16" fill="#f3dede" stroke="#222" stroke-width="4"/>
+<text x="52" y="500" font-size="23" fill="#111"><tspan font-weight="700">Raisonnement</tspan> - Méthodes de raisonnement,</text>
+<text x="52" y="531" font-size="23" fill="#111">de planification et de réflexion</text>
+<line x1="52" y1="552" x2="565" y2="552" stroke="#999" stroke-width="2"/>
+<text x="52" y="587" font-size="21" font-style="italic" fill="#111">ReAct, Reflexion, etc.</text>
+<text x="644" y="448" font-size="29" font-weight="700" fill="#111">Perception</text>
+<rect x="634" y="462" width="573" height="168" rx="16" fill="#eef0dc" stroke="#222" stroke-width="4"/>
+<text x="656" y="500" font-size="23" fill="#111"><tspan font-weight="700">Informations sensorielles</tspan> -</text>
+<text x="656" y="531" font-size="23" fill="#111">Entrées de l'agent</text>
+<line x1="656" y1="552" x2="1169" y2="552" stroke="#999" stroke-width="2"/>
+<text x="656" y="587" font-size="21" font-style="italic" fill="#111">texte, images, son, etc.</text>
+<rect x="940" y="571" width="38" height="50" rx="7" fill="#111"/><circle cx="954" cy="584" r="3.2" fill="#fff"/><circle cx="954" cy="596" r="3.2" fill="#fff"/><circle cx="954" cy="608" r="3.2" fill="#fff"/><rect x="1004" y="574" width="44" height="44" fill="#111"/><rect x="1009" y="579" width="34" height="34" fill="#fff"/><path d="M1011,611 L1022,596 L1030,604 L1034,599 L1041,611 Z" fill="#111"/><circle cx="1035" cy="587" r="3.5" fill="#111"/><g stroke="#111" stroke-width="3.2" stroke-linecap="round"><line x1="1072" y1="592" x2="1072" y2="600"/><line x1="1080" y1="587" x2="1080" y2="605"/><line x1="1088" y1="581" x2="1088" y2="611"/><line x1="1096" y1="575" x2="1096" y2="617"/><line x1="1104" y1="584" x2="1104" y2="608"/><line x1="1112" y1="589" x2="1112" y2="603"/><line x1="1120" y1="593" x2="1120" y2="599"/></g>
+</svg>

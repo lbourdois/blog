@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1204 616" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1204" height="616" fill="#fff"/>
+<text x="172" y="38" font-size="40" font-weight="700" fill="#333" text-anchor="start" >Prompt</text>
+<rect x="167" y="52" width="655" height="328" rx="18" fill="none" stroke="#111" stroke-width="6" stroke-dasharray="1 10" stroke-linecap="round"/>
+<rect x="188" y="72" width="580" height="170" rx="0" fill="#d6f7dc" stroke="none" stroke-width="3" />
+<text x="210" y="106" font-size="27" font-weight="700" fill="#8b0000" text-anchor="start" >&lt;|User|&gt;</text>
+<text x="214" y="146" font-size="27" font-weight="400" fill="#111" text-anchor="start" >Parle-moi des lamas.</text>
+<text x="210" y="186" font-size="27" font-weight="700" fill="#8b0000" text-anchor="start" >&lt;|Assistant|&gt;</text>
+<text x="210" y="226" font-size="25" font-weight="400" fill="#111" text-anchor="start" >Le lama est un camélidé d’Amérique du Sud.</text>
+<rect x="188" y="268" width="580" height="95" rx="0" fill="#e2dafc" stroke="none" stroke-width="3" />
+<text x="210" y="306" font-size="27" font-weight="700" fill="#8b0000" text-anchor="start" >&lt;|User|&gt;</text>
+<text x="210" y="346" font-size="27" font-weight="400" fill="#111" text-anchor="start" >Quelle était ma question précédente ?</text>
+<path d="M970,140 C962,60 870,60 785,98" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="985" y="166" font-size="24" font-weight="400" fill="#1b6b1b" text-anchor="middle" ><tspan font-weight="700">historique</tspan></text>
+<text x="985" y="194" font-size="24" font-weight="400" fill="#1b6b1b" text-anchor="middle" >de la conversation</text>
+<path d="M970,355 C962,290 870,280 785,315" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="968" y="385" font-size="24" font-weight="400" fill="#2a14a8" text-anchor="middle" ><tspan font-weight="700">question</tspan></text>
+<line x1="280" y1="380" x2="280" y2="455" stroke="#111" stroke-width="6" marker-end="url(#ah)" />
+<rect x="190" y="478" width="502" height="130" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="4" />
+<text x="441" y="543" font-size="40" font-weight="700" fill="#5560b8" text-anchor="middle" >Grand modèle de langage</text>
+<text x="441" y="584" font-size="21" font-weight="400" fill="#111" text-anchor="middle" >Longueur de contexte <tspan font-weight="700">maximale</tspan> : <tspan font-weight="700">8 192</tspan> tokens</text>
+</svg>

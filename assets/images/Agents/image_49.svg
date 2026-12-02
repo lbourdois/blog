@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1176 588" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="tri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="trib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="trig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#27a66b"/></marker>
+<marker id="trir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b5262c"/></marker>
+<marker id="tric" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45a5d0"/></marker>
+<path id="r_act" d="M930,425 V518 H762"/>
+<path id="r_obs" d="M465,527 H142 V383 H302"/>
+<path id="r_ext" d="M142,527 V125 H215"/>
+<path id="r_st_ev" d="M400,338 V300"/>
+<path id="r_int" d="M400,220 V178"/>
+<path id="r_txt" d="M575,127 H962 V158"/>
+<path id="r_lt" d="M962,253 V318"/>
+<path id="r_st_ac" d="M507,383 H848"/>
+</defs>
+<rect width="1176" height="588" fill="#fff"/>
+<text x="270" y="47" font-size="46" font-weight="700" fill="#111">Agent</text>
+<rect x="178" y="57" width="966" height="393" fill="#f4f4f4" stroke="#111" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M465,527 H440" stroke="#45a5d0" stroke-width="4" fill="none"/>
+<path d="M255,527 H142 V125 H205" stroke="#45a5d0" stroke-width="4" fill="none" marker-end="url(#tric)"/>
+<path d="M142,383 H302" stroke="#444" stroke-width="4"/>
+<path d="M507,383 H838" stroke="#444" stroke-width="4" marker-end="url(#tri)"/>
+<path d="M400,338 V306" stroke="#444" stroke-width="4" marker-end="url(#tri)"/>
+<path d="M400,220 V184" stroke="#27a66b" stroke-width="4" marker-end="url(#trig)"/>
+<path d="M575,127 H962 V158" stroke="#b5262c" stroke-width="4" fill="none"/>
+<path d="M962,253 V306" stroke="#b5262c" stroke-width="4" marker-end="url(#trir)"/>
+<path d="M930,425 V518 H905" stroke="#111" stroke-width="4" fill="none"/>
+<path d="M796,518 H770" stroke="#111" stroke-width="4" marker-end="url(#trib)"/>
+<rect x="230" y="92" width="345" height="70" fill="#dfe1f3" stroke="#222" stroke-width="5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.45;0.5167"/></rect>
+<text x="402" y="139" text-anchor="middle" font-size="31" font-weight="700"><tspan fill="#b5262c">Auto-réflexion</tspan> <tspan fill="#5560b8">LLM</tspan></text>
+<rect x="258" y="222" width="292" height="68" fill="#dfe1f3" stroke="#222" stroke-width="5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.3667;0.4167"/></rect>
+<text x="404" y="267" text-anchor="middle" font-size="31" font-weight="700"><tspan fill="#27a66b">Évaluateur</tspan> <tspan fill="#5560b8">LLM</tspan></text>
+<text x="418" y="208" font-size="25" fill="#111"><tspan font-weight="700" fill="#27a66b">Feedback</tspan> interne</text>
+<rect x="853" y="322" width="231" height="103" fill="#dfe1f3" stroke="#222" stroke-width="5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222;#d9480f;#222" keyTimes="0;0;0.0417;0.7;0.7667"/></rect>
+<text x="968" y="370" text-anchor="middle" font-size="33" font-weight="700"><tspan fill="#111">Acteur</tspan> <tspan fill="#5560b8">LLM</tspan></text>
+<text x="968" y="404" text-anchor="middle" font-size="23" fill="#555">(ReAct)</text>
+<rect x="302" y="338" width="205" height="92" rx="18" fill="#fff3c4" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.3;0.35"/></rect>
+<text x="404" y="377" text-anchor="middle" font-size="25" fill="#111">Mémoire</text>
+<text x="404" y="409" text-anchor="middle" font-size="25" font-weight="700" fill="#111">à court terme</text>
+<rect x="866" y="160" width="196" height="93" rx="18" fill="#fff3c4" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.6;0.65"/></rect>
+<text x="964" y="199" text-anchor="middle" font-size="25" fill="#111">Mémoire</text>
+<text x="964" y="231" text-anchor="middle" font-size="25" font-weight="700" fill="#111">à long terme</text>
+<text x="770" y="111" text-anchor="middle" font-size="25" fill="#111"><tspan font-weight="700" fill="#b5262c">Texte</tspan> réflexif</text>
+<rect x="465" y="482" width="277" height="93" fill="#ecdff0" stroke="#111" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#ecdff0;#dcc0e6;#ecdff0" keyTimes="0;0.1417;0.1833"/></rect>
+<text x="603" y="541" text-anchor="middle" font-size="32" font-weight="700" fill="#111">Environnement</text>
+<text x="850" y="528" text-anchor="middle" font-size="27" font-weight="700" fill="#111">Action</text>
+<text x="348" y="536" text-anchor="middle" font-size="27" font-weight="700" fill="#111">Observation</text>
+<text x="68" y="166" text-anchor="middle" font-size="25" font-weight="700" fill="#45a5d0">Feedback</text>
+<text x="68" y="196" text-anchor="middle" font-size="25" fill="#111">externe</text>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0417;0.1417;1"><mpath xlink:href="#r_act"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0417;0.1417"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1833;0.3;1"><mpath xlink:href="#r_obs"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1833;0.3"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.25;0.4;1"><mpath xlink:href="#r_ext"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.25;0.4"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.325;0.3667;1"><mpath xlink:href="#r_st_ev"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.325;0.3667"/></circle>
+<circle r="10" fill="#27a66b" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4167;0.45;1"><mpath xlink:href="#r_int"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4167;0.45"/></circle>
+<circle r="10" fill="#b5262c" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.6;1"><mpath xlink:href="#r_txt"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.6"/></circle>
+<circle r="10" fill="#b5262c" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.65;0.7;1"><mpath xlink:href="#r_lt"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.65;0.7"/></circle>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6333;0.7;1"><mpath xlink:href="#r_st_ac"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6333;0.7"/></circle>
+</svg>

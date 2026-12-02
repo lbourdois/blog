@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1592 464" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="tri" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+    <marker id="chev" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1592" height="464" fill="#fff"/>
+
+  <text x="32" y="183" font-size="34" font-weight="700" fill="#111">Question de <tspan fill="#990000">mathématiques</tspan></text>
+  <rect x="18" y="195" width="366" height="162" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+  <text x="201" y="265" text-anchor="middle" font-size="35" fill="#111">Combien font</text>
+  <text x="201" y="312" text-anchor="middle" font-size="35" fill="#111">8 ∗ 9 ∗ 2 ∗ 3 / 1,34 ?</text>
+
+  <g stroke="#444" stroke-width="5" marker-end="url(#tri)">
+    <line x1="386" y1="276" x2="448" y2="276"/>
+    <line x1="736" y1="280" x2="812" y2="280"/>
+  </g>
+  <rect x="542" y="230" width="192" height="94" fill="#dfe1f3" stroke="#222" stroke-width="7"/>
+  <text x="638" y="294" text-anchor="middle" font-size="44" font-weight="600" fill="#5560b8">LLM</text>
+
+  <text x="1200" y="48" text-anchor="middle" font-size="42" font-weight="700" fill="#111">Probabilité des tokens</text>
+  <g font-size="40" font-style="italic" fill="#111" text-anchor="end">
+    <text x="962" y="108">320</text><text x="962" y="188">319</text><text x="962" y="262">311</text>
+    <text x="962" y="338">309</text><text x="962" y="426">312</text>
+  </g>
+  <g fill="#a855cc">
+    <rect x="972" y="64" width="464" height="56"/><rect x="972" y="144" width="148" height="56"/>
+    <rect x="972" y="224" width="100" height="56"/><rect x="972" y="304" width="60" height="56"/>
+    <rect x="972" y="384" width="28" height="56"/>
+  </g>
+
+  <g fill="none" stroke="#111" stroke-width="3" marker-end="url(#chev)">
+    <path d="M1526,252 C1526,160 1530,98 1460,98"/>
+    <path d="M1486,252 C1478,188 1340,178 1150,178"/>
+    <path d="M1452,252 C1450,222 1320,228 1092,247"/>
+    <path d="M1464,304 C1456,342 1300,336 1050,338"/>
+    <path d="M1496,304 C1490,372 1300,408 1032,412"/>
+  </g>
+  <rect x="1396" y="256" width="182" height="46" fill="#fff"/>
+  <text x="1487" y="291" text-anchor="middle" font-size="36" font-weight="700" fill="#990000">incorrect !</text>
+</svg>

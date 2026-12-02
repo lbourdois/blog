@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1624 828" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker><marker id="arr" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8e1010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1624" height="828" fill="#fff"/>
+<text x="325.0" y="58" font-size="50" font-weight="700" fill="#111" textLength="178.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Prompt</text>
+<rect x="316" y="80" width="708" height="664" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="342.0" y="150" font-size="33" font-weight="400" fill="#111" textLength="450.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Quel temps fait-il aujourd'hui ?</text>
+<text x="342.0" y="247" font-size="33" font-weight="400" fill="#111" textLength="275.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Vous disposez des </text><text x="617.0" y="247" font-size="33" font-weight="700" fill="#111" textLength="86.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">outils</text><text x="703.0" y="247" font-size="33" font-weight="400" fill="#111" textLength="143.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> suivants :</text>
+<g fill="#111"><circle cx="370" cy="296" r="6"/><circle cx="370" cy="356" r="6"/><circle cx="370" cy="420" r="6"/></g>
+<rect x="400" y="272" width="188" height="48" rx="8" fill="#363636"/>
+<text x="410.0" y="308" font-size="34" font-weight="700" fill="#fff" textLength="154.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">weather()</text>
+<rect x="400" y="332" width="348" height="48" rx="8" fill="#363636"/>
+<text x="410.0" y="368" font-size="34" font-weight="700" fill="#fff" textLength="157.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">calculator</text><text x="567.0" y="368" font-size="34" font-weight="400" fill="#fff" textLength="136.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(formula)</text>
+<text x="400.0" y="430" font-size="33" font-weight="400" fill="#111" textLength="24.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">…</text>
+<text x="342.0" y="527" font-size="33" font-weight="400" fill="#111" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Le </text><text x="384.0" y="527" font-size="33" font-weight="700" fill="#111" textLength="85.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">JSON</text><text x="469.0" y="527" font-size="33" font-weight="400" fill="#111" textLength="289.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> pour weather() est :</text>
+<text x="342.0" y="580" font-size="33" font-weight="400" fill="#111" textLength="24.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">…</text>
+<text x="342.0" y="670" font-size="31" font-weight="400" fill="#111" textLength="39.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Le </text><text x="381.0" y="670" font-size="31" font-weight="700" fill="#111" textLength="79.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">JSON</text><text x="460.0" y="670" font-size="31" font-weight="400" fill="#111" textLength="404.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> pour calculator(formula) est :</text>
+<text x="342.0" y="722" font-size="33" font-weight="400" fill="#111" textLength="24.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">…</text>
+<line x1="1024" y1="271" x2="1108" y2="271" stroke="#444" stroke-width="5"/>
+<rect x="1108" y="204" width="246" height="126" fill="#dee1f2" stroke="#222" stroke-width="7"></rect><text x="1231.0" y="290.0" text-anchor="middle" font-size="64" font-weight="500" fill="#5262c4">LLM</text>
+<line x1="1354" y1="271" x2="1466" y2="271" stroke="#444" stroke-width="5" marker-end="url(#ar)"/>
+<text x="1515" y="282" text-anchor="middle" font-size="44" font-weight="700" fill="#111">…</text>
+<text x="113.5" y="488" font-size="32" font-weight="700" fill="#111" textLength="93.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Suivre</text>
+<text x="58.0" y="528" font-size="32" font-weight="400" fill="#8e1010" textLength="204.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">manuellement</text>
+<text x="72.0" y="568" font-size="32" font-weight="400" fill="#8e1010" textLength="176.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">chaque outil</text>
+<path d="M186,456 C200,370 250,350 336,318" fill="none" stroke="#8e1010" stroke-width="3" marker-end="url(#arr)"/>
+<text x="1106.5" y="486" font-size="32" font-weight="700" fill="#111" textLength="198.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Mettre à jour</text><text x="1304.5" y="486" font-size="32" font-weight="400" fill="#8e1010" textLength="213.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> manuellement</text>
+<text x="1155.5" y="526" font-size="32" font-weight="400" fill="#8e1010" textLength="313.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">chaque outil à chaque</text>
+<text x="1139.0" y="566" font-size="32" font-weight="400" fill="#8e1010" textLength="293.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">modification de son </text><text x="1432.0" y="566" font-size="32" font-weight="700" fill="#111" textLength="53.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">API</text>
+<path d="M1096,458 C1000,390 960,360 795,360" fill="none" stroke="#8e1010" stroke-width="3" marker-end="url(#arr)"/>
+<text x="589.0" y="798" font-size="34" font-weight="700" fill="#111" textLength="115.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Décrire</text><text x="704.0" y="798" font-size="34" font-weight="400" fill="#8e1010" textLength="417.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> manuellement chaque outil</text>
+<path d="M1172,788 C1200,780 1150,680 975,662" fill="none" stroke="#8e1010" stroke-width="3" marker-end="url(#arr)"/>
+</svg>

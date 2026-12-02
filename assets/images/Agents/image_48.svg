@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1900 1168" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="tri" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker>
+<marker id="trib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker>
+<marker id="trig" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#27a66b"/></marker>
+<marker id="trir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b5262c"/></marker>
+<marker id="tric" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#45a5d0"/></marker>
+<path id="q1" d="M757,144 H1118"/>
+<path id="q2" d="M1265,520 V578"/>
+<path id="q3" d="M1265,663 V708 H762"/>
+<path id="q4" d="M400,757 V885"/>
+</defs>
+<rect width="1900" height="1168" fill="#fff"/>
+<rect x="218" y="14" width="1648" height="784" fill="#ebebeb" stroke="#111" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="102" y="378" text-anchor="middle" font-size="40" fill="#111">ReAct</text>
+<text x="102" y="430" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Cycle 1</text>
+<text x="510" y="58" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Requête de l'utilisateur</text>
+<rect x="263" y="87" width="494" height="134" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="289" y="143" font-size="32" fill="#111">Quel est le <tspan font-weight="700">prix</tspan> actuel d'un</text>
+<text x="289" y="187" font-size="32" fill="#111"><tspan font-weight="700">MacBook Pro</tspan> en USD ?</text>
+<path d="M757,144 H851" stroke="#444" stroke-width="6"/>
+<path d="M1036,144 H1110" stroke="#444" stroke-width="6" marker-end="url(#tri)"/>
+<path d="M1265,520 V578" stroke="#444" stroke-width="6"/>
+<path d="M1265,663 V708 H1036" fill="none" stroke="#444" stroke-width="6"/>
+<path d="M851,708 H768" stroke="#444" stroke-width="6" marker-end="url(#tri)"/>
+<path d="M400,757 V878" stroke="#444" stroke-width="6" marker-end="url(#tri)"/>
+<rect x="851" y="107" width="185" height="77" fill="#dfe1f3" stroke="#222" stroke-width="6"><animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.0714;0.1071"/></rect>
+<text x="943" y="163" text-anchor="middle" font-size="48" font-weight="700" fill="#5560b8">LLM</text>
+<rect x="851" y="667" width="185" height="77" fill="#dfe1f3" stroke="#222" stroke-width="6"><animate attributeName="fill" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#dfe1f3;#c3c8f0;#dfe1f3" keyTimes="0;0.4571;0.4929"/></rect>
+<text x="943" y="723" text-anchor="middle" font-size="48" font-weight="700" fill="#5560b8">LLM</text>
+<text x="1486" y="62" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Sortie du modèle</text>
+<rect x="1132" y="76" width="708" height="444" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<g opacity="0"><text x="1158" y="132" font-size="34" font-weight="700" fill="#0f8a2e">Réflexion</text><rect x="1152" y="142" width="680" height="46" fill="#d9f5d9"/><text x="1158" y="176" font-size="30" fill="#0f8a2e">Je dois chercher les prix actuels sur le web.</text><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1429;0.1643;0.95;0.9714;1"/></g>
+<g opacity="0"><text x="1158" y="263" font-size="34" font-weight="700" fill="#0b2a8a">Action</text><rect x="1152" y="272" width="528" height="228" fill="#dcdff7"/><g font-size="32" fill="#111"><text x="1158" y="306">{</text><text x="1190" y="350">"name": "<tspan font-weight="700">google</tspan>",</text><text x="1190" y="394">"content": {</text><text x="1222" y="438">"query": "<tspan font-weight="700">prix MacBook Pro</tspan>"</text><text x="1158" y="482">}</text></g><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2286;0.25;0.95;0.9714;1"/></g>
+<rect x="1140" y="577" width="548" height="86" rx="16" fill="#3b3b3b" stroke="#3b3b3b" stroke-width="5"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#3b3b3b;#d9480f;#3b3b3b" keyTimes="0;0.35;0.4143"/></rect>
+<text x="1414" y="633" text-anchor="middle" font-size="36" fill="#fff">google(“prix MacBook Pro”)</text>
+<text x="486" y="517" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Sortie du modèle</text>
+<rect x="244" y="531" width="505" height="226" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<g opacity="0"><text x="270" y="583" font-size="34" font-weight="700" fill="#7a6a00">Observation</text><rect x="262" y="592" width="468" height="135" fill="#fafadc"/><g font-size="29" fill="#111"><text x="270" y="627">Une recherche Google indique que</text><text x="270" y="667">le prix moyen d'un MacBook Pro</text><text x="270" y="707">est de 1299 $.</text></g><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5214;0.5429;0.95;0.9714;1"/></g>
+<rect x="218" y="898" width="676" height="240" fill="#ebebeb" stroke="#111" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="102" y="1006" text-anchor="middle" font-size="40" fill="#111">ReAct</text>
+<text x="102" y="1058" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Cycle <tspan font-style="italic">N</tspan></text>
+<rect x="247" y="920" width="618" height="196" rx="22" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<g opacity="0"><rect x="265" y="945" width="555" height="42" fill="#d9f5d9"/><text x="273" y="978" font-size="34" font-weight="700" fill="#0f8a2e">Réflexion :</text><line x1="494" y1="975" x2="790" y2="975" stroke="#111" stroke-width="3" stroke-dasharray="2 6"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6786;0.7;0.95;0.9714;1"/></g>
+<g opacity="0"><rect x="265" y="997" width="555" height="42" fill="#dcdff7"/><text x="273" y="1030" font-size="34" font-weight="700" fill="#0b2a8a">Action :</text><line x1="437" y1="1027" x2="790" y2="1027" stroke="#111" stroke-width="3" stroke-dasharray="2 6"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7143;0.7357;0.95;0.9714;1"/></g>
+<g opacity="0"><rect x="265" y="1049" width="555" height="42" fill="#fafadc"/><text x="273" y="1082" font-size="34" font-weight="700" fill="#7a6a00">Observation :</text><line x1="532" y1="1079" x2="790" y2="1079" stroke="#111" stroke-width="3" stroke-dasharray="2 6"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.75;0.7714;0.95;0.9714;1"/></g>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0286;0.1357;1"><mpath xlink:href="#q1"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0286;0.1357"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3071;0.35;1"><mpath xlink:href="#q2"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3071;0.35"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4143;0.5143;1"><mpath xlink:href="#q3"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4143;0.5143"/></circle>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6143;0.6714;1"><mpath xlink:href="#q4"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6143;0.6714"/></circle>
+</svg>

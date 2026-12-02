@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1232 236" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1232" height="236" fill="#fff"/>
+<text x="113" y="47" font-size="27" font-weight="700" fill="#111">Prompt</text>
+<rect x="106" y="58" width="388" height="103" rx="8" fill="#f2f2f2" stroke="#222" stroke-width="4"/>
+<text x="300" y="102" text-anchor="middle" font-size="27" fill="#111">Développe un bot de trading</text>
+<text x="300" y="139" text-anchor="middle" font-size="27" fill="#111">pour la bourse.</text>
+<text x="553" y="55" font-size="27" font-weight="700" fill="#111">Utilisateur IA</text>
+<rect x="553" y="66" width="217" height="95" fill="#f0dff0" stroke="#222" stroke-width="3"/><text x="661.5" y="105.9" text-anchor="middle" font-size="25" fill="#111">Trader boursier</text><text x="661.5" y="143.89999999999998" text-anchor="middle" font-size="25" fill="#7a1a7a">Agent</text>
+<text x="834" y="55" font-size="27" font-weight="700" fill="#111">Assistant IA</text>
+<rect x="834" y="66" width="216" height="95" fill="#dff0df" stroke="#222" stroke-width="3"/><text x="942.0" y="105.9" text-anchor="middle" font-size="27" fill="#111">Programmeur</text><text x="942.0" y="143.89999999999998" text-anchor="middle" font-size="27" fill="#0f6b75">Agent</text>
+<path d="M84,152 L84,183 L1088,183 L1088,152" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="563" y="217" text-anchor="middle" font-size="20" fill="#111">Défini par l'<tspan font-weight="700">utilisateur</tspan></text>
+</svg>

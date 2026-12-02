@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1736 1140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<marker id="ahg" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#444"/></marker>
+<marker id="ahr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#8b0000"/></marker>
+<marker id="ahl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#bbb"/></marker>
+<marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aor" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#8b0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="aol" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1736" height="1140" fill="#fff"/>
+<defs><linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff0000"/><stop offset="0.5" stop-color="#a3720a"/><stop offset="1" stop-color="#33ff00"/></linearGradient></defs>
+<text x="422" y="100" font-size="38" font-weight="700" fill="#111" text-anchor="middle" >Prompt simple</text>
+<text x="585" y="352" font-size="38" font-weight="700" fill="#111" text-anchor="middle" >Étapes fixes</text>
+<text x="722" y="695" font-size="38" font-weight="700" fill="#111" text-anchor="middle" >Étapes autonomes</text>
+<rect x="40" y="135" width="174" height="94" rx="22" fill="#f2f2f2" stroke="#111" stroke-width="6" />
+<text x="127" y="196" font-size="40" font-weight="400" fill="#111" text-anchor="middle" >Prompt</text>
+<line x1="216" y1="180" x2="283" y2="180" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<rect x="293" y="113" width="265" height="137" rx="12" fill="none" stroke="#555" stroke-width="2" />
+<rect x="331" y="136" width="190" height="92" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="7" />
+<text x="426.0" y="198.0" font-size="46" font-weight="500" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="560" y1="180" x2="627" y2="180" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<line x1="15" y1="293" x2="1155" y2="293" stroke="#666" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="40" y="434" width="174" height="94" rx="22" fill="#f2f2f2" stroke="#111" stroke-width="6" />
+<text x="127" y="495" font-size="40" font-weight="400" fill="#111" text-anchor="middle" >Prompt</text>
+<line x1="216" y1="480" x2="283" y2="480" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<rect x="289" y="373" width="593" height="190" rx="12" fill="none" stroke="#555" stroke-width="2" />
+<text x="458" y="420" font-size="34" font-weight="400" fill="#111" text-anchor="middle" >Étape 1</text>
+<text x="762" y="420" font-size="34" font-weight="400" fill="#111" text-anchor="middle" >Étape 2</text>
+<rect x="321" y="437" width="277" height="85" rx="10" fill="#707070" stroke="#222" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="459" y="491" font-size="27" font-weight="400" fill="#fff" text-anchor="middle" >Recherche vectorielle</text>
+<line x1="600" y1="480" x2="645" y2="480" stroke="#111" stroke-width="3" marker-end="url(#ah)" />
+<rect x="667" y="435" width="190" height="93" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="7" />
+<text x="762.0" y="497.5" font-size="46" font-weight="500" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="885" y1="480" x2="943" y2="480" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<line x1="15" y1="613" x2="1380" y2="613" stroke="#666" stroke-width="3" stroke-dasharray="8 8"/>
+<rect x="43" y="850" width="174" height="94" rx="22" fill="#f2f2f2" stroke="#111" stroke-width="6" />
+<text x="130" y="911" font-size="40" font-weight="400" fill="#111" text-anchor="middle" >Prompt</text>
+<line x1="220" y1="896" x2="287" y2="896" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<rect x="293" y="709" width="857" height="269" rx="12" fill="none" stroke="#555" stroke-width="2" />
+<rect x="322" y="850" width="190" height="94" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="7" />
+<text x="417.0" y="913.0" font-size="46" font-weight="500" fill="#5560b8" text-anchor="middle" >LLM</text>
+<line x1="512" y1="896" x2="617" y2="896" stroke="#111" stroke-width="3" />
+<line x1="762" y1="896" x2="933" y2="896" stroke="#111" stroke-width="3" marker-end="url(#ah)" />
+<path d="M1028,853 V783 H708 V838" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)" />
+<line x1="1153" y1="896" x2="1210" y2="896" stroke="#444" stroke-width="5" marker-end="url(#ahg)" />
+<path d="M598,1097 C540,1097 535,1060 537,1010" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)" />
+<text x="880" y="1063" font-size="30" font-weight="400" fill="#111" text-anchor="middle" >Généralement qualifié d'<tspan font-weight="700" fill="#0e6e74">Agent LLM</tspan>,</text>
+<text x="880" y="1102" font-size="30" font-weight="400" fill="#111" text-anchor="middle" >en raison de ses capacités <tspan font-weight="700" fill="#2d8a2d">autonomes</tspan>.</text>
+<rect x="1492" y="113" width="24" height="834" rx="0" fill="url(#gc)" stroke="none" stroke-width="3" />
+<text x="1505" y="95" font-size="36" font-weight="400" fill="#111" text-anchor="middle" >Moins</text>
+<text x="1505" y="990" font-size="36" font-weight="400" fill="#111" text-anchor="middle" >Plus</text>
+<text x="1628" y="512" font-size="44" font-weight="700" fill="#2d8a2d" text-anchor="middle" >Contrôle</text>
+<text x="1628" y="556" font-size="34" font-weight="400" fill="#555" text-anchor="middle" >(Autonomie)</text>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M216,180 L426,180 L638,180" keyPoints="0;0;1;1" keyTimes="0;0.03;0.139;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.139"/></circle>
+<rect x="638" y="142" width="172" height="76" rx="6" fill="none" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.139;0.169;0.94;0.97;1"/><rect x="638" y="142" width="172" height="76" rx="6" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="724" y="193" font-size="36" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+</g>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M216,480 L459,480 L762,480 L962,480" keyPoints="0;0;1;1" keyTimes="0;0.03;0.2228;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.2228"/></circle>
+<rect x="962" y="438" width="172" height="76" rx="6" fill="none" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.2228;0.2528;0.94;0.97;1"/><rect x="962" y="438" width="172" height="76" rx="6" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="1048" y="489" font-size="36" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+</g>
+<circle r="11" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M220,896 L690,896 L1021,896 L1021,783 L708,783 L708,896 L1021,896 L1021,783 L708,783 L708,896 L1021,896 L1226,896" keyPoints="0;0;1;1" keyTimes="0;0.03;0.7303;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.7303"/></circle>
+<rect x="617" y="853" width="145" height="85" rx="10" fill="#3fa9b5" stroke="#1d4f57" stroke-width="4" stroke-dasharray="7 5"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#1d4f57;#d9480f;#1d4f57;#d9480f;#1d4f57;#d9480f;#1d4f57" keyTimes="0;0.1414;0.1814;0.3663;0.4371;0.5864;0.6573"/></rect>
+<text x="690" y="909" font-size="36" font-weight="400" fill="#fff" text-anchor="middle" >Plan</text>
+<rect x="948" y="853" width="147" height="85" rx="10" fill="#c43c3c" stroke="#5a1212" stroke-width="4" stroke-dasharray="7 5"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#5a1212;#d9480f;#5a1212;#d9480f;#5a1212;#d9480f;#5a1212" keyTimes="0;0.227;0.2662;0.4471;0.4863;0.6673;0.7073"/></rect>
+<text x="1021" y="909" font-size="36" font-weight="400" fill="#fff" text-anchor="middle" >Action</text>
+<text x="848" y="765" font-size="34" text-anchor="middle" fill="#111"><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111;#d9480f;#111" keyTimes="0;0.2662;0.3763;0.4863;0.5964"/>Mettre à jour le <tspan font-weight="700" fill="#0b7a84">plan</tspan></text>
+<rect x="1226" y="858" width="172" height="76" rx="6" fill="none" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.7303;0.7603;0.94;0.97;1"/><rect x="1226" y="858" width="172" height="76" rx="6" fill="#a64fcc" stroke="#111" stroke-width="3" />
+<text x="1312" y="909" font-size="36" font-weight="700" fill="#fff" text-anchor="middle" >Réponse</text>
+</g>
+</svg>
