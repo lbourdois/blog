@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1628 836" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1628" height="836" fill="#fff"/>
+<rect x="392" y="48" width="900" height="180" fill="#dfe1f3" stroke="#222" stroke-width="8"></rect><text x="842.0" y="163.92" text-anchor="middle" font-size="72" font-weight="700" fill="#5866c3">DeepSeek-V3-Base</text>
+<line x1="520" y1="228" x2="520" y2="552" stroke="#111" stroke-width="8"/><path d="M498.0,548 L542.0,548 L520,588 Z" fill="#111"/>
+<text x="363" y="402" text-anchor="middle" font-size="46" font-weight="800" fill="#111">Finetuning</text><text x="363" y="460" text-anchor="middle" font-size="46" fill="#111">supervisé</text>
+<rect x="669" y="259" width="262" height="98" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/>
+<rect x="650" y="275" width="262" height="98" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/>
+<rect x="631" y="291" width="262" height="98" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/>
+<rect x="612" y="307" width="262" height="98" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/><text x="743.0" y="368.96" text-anchor="middle" font-size="36" font-weight="500" fill="#990b0b">Raisonnement</text>
+<rect x="661" y="432" width="262" height="98" rx="8" fill="#a953d0" stroke="#111" stroke-width="7"/>
+<rect x="642" y="448" width="262" height="98" rx="8" fill="#a953d0" stroke="#111" stroke-width="7"/>
+<rect x="623" y="464" width="262" height="98" rx="8" fill="#a953d0" stroke="#111" stroke-width="7"/>
+<rect x="604" y="480" width="262" height="98" rx="8" fill="#a953d0" stroke="#111" stroke-width="7"/><text x="735.0" y="543.4" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">Réponse</text>
+<path d="M912,246 H946 V586 H912" fill="none" stroke="#555" stroke-width="4" stroke-dasharray="9 9"/>
+<rect x="992" y="354" width="138" height="46" fill="#333"/>
+<g font-size="34" fill="#111">
+  <text x="1061" y="389" text-anchor="middle" font-weight="700" fill="#fff">800 000</text>
+  <text x="1140" y="389">échantillons de</text>
+  <text x="1218" y="436" text-anchor="middle">haute qualité de <tspan font-weight="700" fill="#990b0b">raisonnement</tspan></text>
+  <text x="1218" y="482" text-anchor="middle">et de <tspan font-weight="700">non raisonnement</tspan></text>
+</g>
+<rect x="392" y="608" width="900" height="180" fill="#0f1f80" stroke="#aaa" stroke-width="8"></rect><text x="842.0" y="723.92" text-anchor="middle" font-size="72" font-weight="700" fill="#fff">DeepSeek-R1</text>
+</svg>

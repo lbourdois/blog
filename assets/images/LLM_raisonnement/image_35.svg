@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1804 680" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker><marker id="ahk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c8c8c8"/></marker><marker id="op" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></marker><marker id="opg" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#6db36d" stroke-width="1.6" stroke-linecap="round"/></marker><marker id="opd" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#444" stroke-width="1.6" stroke-linecap="round"/></marker></defs>
+<rect width="1804" height="680" fill="#fff"/>
+<text x="38" y="88" font-size="33" fill="#111">Exemple de <tspan font-weight="700" fill="#8b0a0a">prompt de raisonnement</tspan></text>
+<rect x="34" y="102" width="470" height="488" rx="26" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="60" y="160" font-size="31" fill="#111"><tspan font-weight="700">Q :</tspan> Combien font 3 + 2 ?</text>
+<text x="60" y="246" font-size="31" font-weight="700" fill="#8b0a0a">Réflexions<tspan fill="#111" font-weight="400"> :</tspan></text>
+<rect x="58" y="310" width="347" height="44" fill="#fbc4c4"/><rect x="58" y="356" width="336" height="44" fill="#fbc4c4"/><rect x="58" y="402" width="391" height="44" fill="#fbc4c4"/>
+<text x="62" y="343" font-size="29" fill="#111">D'abord, <tspan font-weight="700">3</tspan> et <tspan font-weight="700">1</tspan> donnent <tspan font-weight="700">4</tspan>.</text>
+<text x="62" y="389" font-size="29" fill="#111">Ensuite, <tspan font-weight="700">4</tspan> et <tspan font-weight="700">1</tspan> donnent <tspan font-weight="700">5</tspan>.</text>
+<text x="62" y="435" font-size="29" fill="#111">Je pense que la réponse est <tspan font-weight="700">5</tspan>.</text>
+<text x="60" y="532" font-size="31" font-weight="700" fill="#111">Réponse :</text>
+<rect x="218" y="498" width="56" height="44" fill="#a84fd0" stroke="#111" stroke-width="3"/><text x="246" y="532" text-anchor="middle" font-size="31" font-weight="700" fill="#fff">5</text>
+<text x="526" y="560" text-anchor="middle" font-size="40" font-weight="700" fill="#111">+</text>
+<text x="716" y="480" text-anchor="middle" font-size="31" fill="#111">Nouvelle <tspan font-weight="700">question</tspan></text>
+<rect x="556" y="498" width="320" height="98" rx="24" fill="#f4f4f4" stroke="#111" stroke-width="6"/><text x="716.0" y="557.8" text-anchor="middle" font-size="30" fill="#111">Combien font 3 + 2 ?</text>
+<path d="M10,575 V622 H898 V575" fill="none" stroke="#666" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="438" y="662" text-anchor="middle" font-size="32" font-style="italic" fill="#111">prompt complet</text>
+<line x1="876" y1="547" x2="962" y2="547" stroke="#444" stroke-width="6" marker-end="url(#ah)"/>
+<rect x="995" y="490" width="286" height="118" fill="#dfe1f3" stroke="#222" stroke-width="7"></rect><text x="1138.0" y="565.6" text-anchor="middle" font-size="46" fill="#5560b8">LLM</text>
+<line x1="1281" y1="547" x2="1356" y2="547" stroke="#444" stroke-width="6" marker-end="url(#ah)"/>
+<text x="1792" y="80" text-anchor="end" font-size="44" font-weight="700" fill="#111">Probabilité des tokens</text>
+<text x="1792" y="124" text-anchor="end" font-size="34" fill="#111">(distribution des propositions)</text>
+<text x="1462" y="262" text-anchor="end" font-size="40" font-weight="700" fill="#111">Réflexions</text><rect x="1476" y="220" width="292" height="56" fill="#8b0a0a"/><text x="1462" y="342" text-anchor="end" font-size="40" fill="#111">D'abord</text><rect x="1476" y="300" width="148" height="56" fill="#8b0a0a"/><text x="1462" y="422" text-anchor="end" font-size="40" fill="#111">5</text><rect x="1476" y="380" width="100" height="56" fill="#55aad0"/><text x="1462" y="502" text-anchor="end" font-size="40" fill="#111">3</text><rect x="1476" y="460" width="60" height="56" fill="#55aad0"/><text x="1462" y="582" text-anchor="end" font-size="40" fill="#111">4</text><rect x="1476" y="540" width="28" height="56" fill="#55aad0"/>
+<text x="878" y="288" text-anchor="middle" font-size="36" fill="#111">Cibler les tokens de « <tspan font-weight="700" fill="#8b0a0a">raisonnement</tspan> »</text>
+<path d="M760,254 C700,160 380,160 240,236" fill="none" stroke="#111" stroke-width="3" marker-end="url(#op)"/>
+<path d="M990,250 C1060,140 1210,140 1290,222" fill="none" stroke="#111" stroke-width="3" marker-end="url(#op)"/>
+</svg>

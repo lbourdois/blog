@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1776 656" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1776" height="656" fill="#fff"/>
+<path d="M148,20 V62" fill="none" stroke="#333" stroke-width="5" />
+<path d="M148,160 V195" fill="none" stroke="#333" stroke-width="5" />
+<rect x="66" y="62" width="164" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="148.0" y="121.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">1</tspan></text>
+<rect x="66" y="195" width="164" height="118" rx="0" fill="#f3e3db" stroke="#222" stroke-width="6" />
+<rect x="69" y="198" width="158" height="112" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.09;0.16"/></rect>
+<text x="148" y="272" font-size="46" text-anchor="middle" fill="#c47e57" font-weight="500" >ORM</text>
+<path d="M148,313 V352" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.16;0.19;0.95;0.98;1"/>
+<text x="148" y="415" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >0,4</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" path="M148,20 V350" keyPoints="0;0;1;1" keyTimes="0;0.04;0.16;1" calcMode="linear"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.16"/></circle>
+<path d="M580,20 V62" fill="none" stroke="#333" stroke-width="5" />
+<path d="M580,160 V195" fill="none" stroke="#333" stroke-width="5" />
+<rect x="498" y="62" width="164" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="580.0" y="121.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">2</tspan></text>
+<rect x="498" y="195" width="164" height="118" rx="0" fill="#f3e3db" stroke="#222" stroke-width="6" />
+<rect x="501" y="198" width="158" height="112" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.19;0.26"/></rect>
+<text x="580" y="272" font-size="46" text-anchor="middle" fill="#c47e57" font-weight="500" >ORM</text>
+<path d="M580,313 V352" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.26;0.29;0.95;0.98;1"/>
+<text x="580" y="415" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >0,6</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" path="M580,20 V350" keyPoints="0;0;1;1" keyTimes="0;0.14;0.26;1" calcMode="linear"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.14;0.26"/></circle>
+<path d="M1036,20 V62" fill="none" stroke="#333" stroke-width="5" />
+<path d="M1036,160 V195" fill="none" stroke="#333" stroke-width="5" />
+<rect x="954" y="62" width="164" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1036.0" y="121.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">3</tspan></text>
+<rect x="954" y="195" width="164" height="118" rx="0" fill="#f3e3db" stroke="#222" stroke-width="6" />
+<rect x="957" y="198" width="158" height="112" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.29;0.36"/></rect>
+<text x="1036" y="272" font-size="46" text-anchor="middle" fill="#c47e57" font-weight="500" >ORM</text>
+<path d="M1036,313 V352" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.36;0.39;0.95;0.98;1"/>
+<text x="1036" y="415" font-size="40" text-anchor="middle" fill="#111" font-weight="700" ><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.5;0.95"/>0,9</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" path="M1036,20 V350" keyPoints="0;0;1;1" keyTimes="0;0.24;0.36;1" calcMode="linear"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.36"/></circle>
+<path d="M1484,20 V62" fill="none" stroke="#333" stroke-width="5" />
+<path d="M1484,160 V195" fill="none" stroke="#333" stroke-width="5" />
+<rect x="1402" y="62" width="164" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1484.0" y="121.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700" font-style="italic">n</tspan></text>
+<rect x="1402" y="195" width="164" height="118" rx="0" fill="#f3e3db" stroke="#222" stroke-width="6" />
+<rect x="1405" y="198" width="158" height="112" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.39;0.46"/></rect>
+<text x="1484" y="272" font-size="46" text-anchor="middle" fill="#c47e57" font-weight="500" >ORM</text>
+<path d="M1484,313 V352" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.49;0.95;0.98;1"/>
+<text x="1484" y="415" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >0,2</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" path="M1484,20 V350" keyPoints="0;0;1;1" keyTimes="0;0.34;0.46;1" calcMode="linear"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.34;0.46"/></circle>
+<circle cx="70" cy="562" r="34" fill="#ddd" stroke="#222" stroke-width="4"/>
+<text x="70" y="576.4" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >2</text>
+<text x="470" y="522" font-size="36" text-anchor="middle" fill="#111" font-weight="700" >Modèle de récompense des résultats</text>
+<text x="470" y="568" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >(ORM) pour <tspan font-weight="700" font-style="italic" fill="#c47e57">vérifier</tspan> (classer)</text>
+<text x="470" y="614" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >la <tspan font-weight="700">qualité</tspan> des <tspan font-weight="700" fill="#a64fd0">réponses</tspan>.</text>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.58;0.62;0.95;0.98;1"/>
+<path d="M1036,440 V482" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<rect x="945" y="502" width="160" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1025.0" y="561.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">3</tspan></text>
+<text x="1128" y="572" font-size="42" text-anchor="start" fill="#111" font-weight="400" ><tspan fill="#a64fd0">Réponse</tspan><tspan font-weight="700"> finale</tspan></text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" path="M1036,440 V500" keyPoints="0;0;1;1" keyTimes="0;0.53;0.58;1" calcMode="linear"/><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.53;0.58"/></circle>
+</svg>

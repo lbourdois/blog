@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1776 960" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1776" height="960" fill="#fff"/>
+<rect x="500" y="20" width="356" height="96" rx="22" fill="#f3f3f3" stroke="#111" stroke-width="6" />
+<text x="678" y="83" font-size="40" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<path d="M552,116 V152" fill="none" stroke="#444" stroke-width="5" />
+<rect x="415" y="152" width="573" height="116" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="8" />
+<text x="702" y="226" font-size="42" text-anchor="middle" fill="#5560b8" font-weight="600" >Grand modèle de langage</text>
+<path d="M552,268 V328 M112,328 H1432 M112,328 V412 M992,328 V412 M1432,328 V412 M552,328 V412" fill="none" stroke="#444" stroke-width="4" />
+<circle cx="1225" cy="105" r="36" fill="#ddd" stroke="#222" stroke-width="4"/>
+<text x="1225" y="119.4" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >1</text>
+<text x="1330" y="207" font-size="40" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700">Générer </tspan><tspan font-style="italic">n</tspan><tspan font-weight="700" fill="#a64fd0"> réponses</tspan></text>
+<text x="1330" y="250" font-size="28" text-anchor="middle" fill="#111" font-weight="400" >(chacune avec des étapes de <tspan font-weight="700" fill="#8b0a0a">raisonnement</tspan>)</text>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M552,268 V328 H112 V410" keyPoints="0;0;1;1" keyTimes="0;0.03;0.11;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.11"/></circle>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="38" y="412" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="120" y="456" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 1</tspan></text>
+</g>
+<rect x="221" y="412" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="223" y="414" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.28;0.32"/></rect>
+<text x="268" y="457" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.32;0.345;0.95;0.98;1"/>
+<text x="383" y="458" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,1</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="38" y="492" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="120" y="536" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 2</tspan></text>
+</g>
+<rect x="221" y="492" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="223" y="494" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.4"/></rect>
+<text x="268" y="537" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.425;0.95;0.98;1"/>
+<path d="M317,525 H338" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<text x="383" y="538" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,1</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="38" y="574" width="165" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="120.5" y="633.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">1</tspan></text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.48;0.505;0.95;0.98;1"/>
+<text x="270" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >score</text>
+<path d="M340,588 H428" fill="none" stroke="#444" stroke-width="2" />
+<text x="383" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="700" >0,1</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M552,268 V328 H552 V410" keyPoints="0;0;1;1" keyTimes="0;0.03;0.11;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.11"/></circle>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="478" y="412" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="560" y="456" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 1</tspan></text>
+</g>
+<rect x="661" y="412" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="663" y="414" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.28;0.32"/></rect>
+<text x="708" y="457" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.32;0.345;0.95;0.98;1"/>
+<text x="823" y="458" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,2</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="478" y="492" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="560" y="536" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 2</tspan></text>
+</g>
+<rect x="661" y="492" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="663" y="494" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.4"/></rect>
+<text x="708" y="537" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.425;0.95;0.98;1"/>
+<path d="M757,525 H778" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<text x="823" y="538" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,1</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="478" y="574" width="165" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="560.5" y="633.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">2</tspan></text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.48;0.505;0.95;0.98;1"/>
+<text x="710" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >score</text>
+<path d="M780,588 H868" fill="none" stroke="#444" stroke-width="2" />
+<text x="823" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="700" >0,15</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M552,268 V328 H992 V410" keyPoints="0;0;1;1" keyTimes="0;0.03;0.11;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.11"/></circle>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="918" y="412" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="1000" y="456" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 1</tspan></text>
+</g>
+<rect x="1101" y="412" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="1103" y="414" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.28;0.32"/></rect>
+<text x="1148" y="457" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.32;0.345;0.95;0.98;1"/>
+<text x="1263" y="458" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,8</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="918" y="492" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="1000" y="536" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 2</tspan></text>
+</g>
+<rect x="1101" y="492" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="1103" y="494" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.4"/></rect>
+<text x="1148" y="537" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.425;0.95;0.98;1"/>
+<path d="M1197,525 H1218" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1263" y="538" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,9</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="918" y="574" width="165" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1000.5" y="633.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">3</tspan></text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.48;0.505;0.95;0.98;1"/>
+<text x="1150" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >score</text>
+<path d="M1220,588 H1308" fill="none" stroke="#444" stroke-width="2" />
+<text x="1263" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="700" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.56;0.95"/>0,85</text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M552,268 V328 H1432 V410" keyPoints="0;0;1;1" keyTimes="0;0.03;0.11;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.11"/></circle>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="1358" y="412" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="1440" y="456" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 1</tspan></text>
+</g>
+<rect x="1541" y="412" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="1543" y="414" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.28;0.32"/></rect>
+<text x="1588" y="457" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.32;0.345;0.95;0.98;1"/>
+<text x="1703" y="458" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,1</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="1358" y="492" width="165" height="66" rx="8" fill="#f3f3f3" stroke="#333" stroke-width="3" />
+<text x="1440" y="536" font-size="28" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">Pensée</tspan><tspan fill="#888"> 2</tspan></text>
+</g>
+<rect x="1541" y="492" width="94" height="66" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<rect x="1543" y="494" width="90" height="62" fill="#f9c39f" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.4"/></rect>
+<text x="1588" y="537" font-size="30" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.425;0.95;0.98;1"/>
+<path d="M1637,525 H1658" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1703" y="538" font-size="36" text-anchor="middle" fill="#111" font-weight="500" >0,5</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="1358" y="574" width="165" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1440.5" y="633.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700" font-style="italic">n</tspan></text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.48;0.505;0.95;0.98;1"/>
+<text x="1590" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >score</text>
+<path d="M1660,588 H1748" fill="none" stroke="#444" stroke-width="2" />
+<text x="1703" y="636" font-size="36" text-anchor="middle" fill="#111" font-weight="700" >0,3</text>
+</g>
+<circle cx="175" cy="850" r="36" fill="#ddd" stroke="#222" stroke-width="4"/>
+<text x="175" y="864.4" font-size="40" text-anchor="middle" fill="#111" font-weight="700" >2</text>
+<text x="560" y="812" font-size="36" text-anchor="middle" fill="#111" font-weight="700" >Modèle de récompense des processus</text>
+<text x="560" y="860" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >(PRM) pour <tspan font-weight="700" font-style="italic" fill="#c47e57">vérifier</tspan> (classer)</text>
+<text x="560" y="908" font-size="36" text-anchor="middle" fill="#111" font-weight="400" >la <tspan font-weight="700">qualité</tspan> du <tspan font-weight="700" fill="#8b0a0a">raisonnement</tspan>.</text>
+<g opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.62;0.65;0.95;0.98;1"/>
+<path d="M992,690 V780" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<rect x="918" y="800" width="164" height="98" rx="18" fill="#a64fd0" stroke="#111" stroke-width="7"></rect>
+<text x="1000.0" y="859.8" font-size="30" text-anchor="middle" fill="#fff" font-weight="500" >réponse <tspan font-weight="700">3</tspan></text>
+<text x="1102" y="866" font-size="42" text-anchor="start" fill="#111" font-weight="400" ><tspan fill="#a64fd0">Réponse</tspan><tspan font-weight="700"> finale</tspan></text>
+</g>
+<circle r="10" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" path="M992,690 V795" keyPoints="0;0;1;1" keyTimes="0;0.58;0.62;1" calcMode="linear"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.58;0.62"/></circle>
+</svg>

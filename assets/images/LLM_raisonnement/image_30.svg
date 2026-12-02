@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 624" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="936" height="624" fill="#fff"/>
+<path d="M483,8 V612" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="3 7"/>
+<text x="238" y="38" font-size="34" text-anchor="middle" fill="#111" font-weight="700" >Sélection</text>
+<text x="238" y="66" font-size="19" text-anchor="middle" fill="#111" font-weight="400" >(sélectionne un chemin à l'aide</text>
+<text x="238" y="90" font-size="19" text-anchor="middle" fill="#111" font-weight="400" >du <tspan font-weight="700">score de sélection</tspan>)</text>
+<text x="745" y="38" font-size="34" text-anchor="middle" fill="#111" font-weight="700" >Expansion</text>
+<text x="745" y="66" font-size="18" text-anchor="middle" fill="#111" font-weight="400" >(crée 3 nouvelles étapes de</text>
+<text x="745" y="90" font-size="18" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#8b0a0a">raisonnement</tspan>, en choisit une au hasard)</text>
+<path d="M440,152 H520" fill="none" stroke="#444" stroke-width="6" marker-end="url(#ah)"/>
+<rect x="162" y="128" width="153" height="50" rx="14" fill="#f3f3f3" stroke="#111" stroke-width="4" />
+<text x="238" y="162" font-size="26" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<path d="M210,178 V208" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="160" y="220" width="160" height="70" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="6" />
+<text x="240" y="268" font-size="32" text-anchor="middle" fill="#5560b8" font-weight="600" >LLM</text>
+<path d="M243,290 V333 H355 V362 M243,333 V362" fill="none" stroke="#999" stroke-width="4" />
+<path d="M243,290 V333 H136 V362" fill="none" stroke="#999" stroke-width="4" />
+<path d="M243,290 L243,333 L136,333 L136,362" fill="none" stroke="#8b0a0a" stroke-width="5" stroke-dasharray="181 181" stroke-dashoffset="181" ><animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" values="181;181;0;0;181;181" keyTimes="0;0.08;0.2;0.95;0.98;1"/></path>
+<rect x="92" y="362" width="88" height="54" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#8b0a0a;#222" keyTimes="0;0.2;0.98"/></rect>
+<text x="136" y="385" font-size="22" text-anchor="middle" fill="#555" font-weight="400" >0,4</text>
+<text x="136" y="407" font-size="17" text-anchor="middle" fill="#d9a9a9" font-weight="700" >Pensée</text>
+<rect x="198" y="362" width="88" height="54" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"></rect>
+<text x="242" y="385" font-size="22" text-anchor="middle" fill="#555" font-weight="400" >0,2</text>
+<text x="242" y="407" font-size="17" text-anchor="middle" fill="#d9a9a9" font-weight="700" >Pensée</text>
+<rect x="310" y="362" width="88" height="54" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"></rect>
+<text x="354" y="385" font-size="22" text-anchor="middle" fill="#555" font-weight="400" >0,1</text>
+<text x="354" y="407" font-size="17" text-anchor="middle" fill="#d9a9a9" font-weight="700" >Pensée</text>
+<text x="250" y="555" font-size="30" text-anchor="middle" fill="#111" font-weight="400" >Étapes de <tspan font-weight="700" fill="#8b0a0a">raisonnement</tspan></text>
+<text x="250" y="590" font-size="21" text-anchor="middle" fill="#111" font-weight="400" >(initialisées avec des valeurs aléatoires)</text>
+<path d="M92,516 C40,500 30,410 78,388" fill="none" stroke="#111" stroke-width="3" marker-end="url(#ao)"/>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3;0.34;0.95;0.98;1"/>
+<rect x="670" y="128" width="153" height="50" rx="14" fill="#f3f3f3" stroke="#111" stroke-width="4" />
+<text x="746" y="162" font-size="26" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<path d="M718,178 V208" fill="none" stroke="#444" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="668" y="220" width="160" height="70" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="6" />
+<text x="748" y="268" font-size="32" text-anchor="middle" fill="#5560b8" font-weight="600" >LLM</text>
+<path d="M751,290 V333 H863 V362 M751,333 V362" fill="none" stroke="#999" stroke-width="4" />
+<path d="M751,290 V333 H644 V362" fill="none" stroke="#999" stroke-width="4" />
+<path d="M751,290 V333 H644 V362" fill="none" stroke="#8b0a0a" stroke-width="5" />
+<rect x="596" y="362" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#8b0a0a" stroke-width="3" />
+<text x="640" y="398" font-size="28" text-anchor="middle" fill="#555" font-weight="400" >0,4</text>
+<rect x="708" y="362" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+<text x="752" y="398" font-size="28" text-anchor="middle" fill="#555" font-weight="400" >0,2</text>
+<rect x="818" y="362" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+<text x="862" y="398" font-size="28" text-anchor="middle" fill="#555" font-weight="400" >0,1</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.42;0.445;0.95;0.98;1"/>
+<path d="M640,414 V433 H612 V458" fill="none" stroke="#999" stroke-width="4" />
+<rect x="568" y="458" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="10s" repeatCount="indefinite" calcMode="discrete" values="#222;#8b0a0a;#222" keyTimes="0;0.76;0.98"/></rect>
+<text x="612" y="495" font-size="30" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.47;0.495;0.95;0.98;1"/>
+<path d="M640,414 V433 H714 V458" fill="none" stroke="#999" stroke-width="4" />
+<rect x="670" y="458" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"></rect>
+<text x="714" y="495" font-size="30" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.52;0.545;0.95;0.98;1"/>
+<path d="M640,414 V433 H820 V458" fill="none" stroke="#999" stroke-width="4" />
+<rect x="776" y="458" width="88" height="52" rx="10" fill="#f3f3f3" stroke="#222" stroke-width="3"></rect>
+<text x="820" y="495" font-size="30" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+</g>
+<path d="M640,414 L640,433 L612,433 L612,458" fill="none" stroke="#8b0a0a" stroke-width="5" stroke-dasharray="74 74" stroke-dashoffset="74" ><animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" values="74;74;0;0;74;74" keyTimes="0;0.74;0.77;0.95;0.98;1"/></path>
+<rect y="452" width="96" height="64" rx="12" fill="none" stroke="#d9480f" stroke-width="4" opacity="0" x="564"><animate attributeName="x" dur="10s" repeatCount="indefinite" calcMode="discrete" values="564;666;772;564;772;666;564" keyTimes="0;0.58;0.61;0.64;0.67;0.7;0.73"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.58;0.78"/></rect>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.74;0.77;0.95;0.98;1"/>
+<text x="745" y="560" font-size="22" text-anchor="middle" fill="#d9480f" font-weight="700" >choisi au hasard</text>
+</g>
+</svg>

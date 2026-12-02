@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 624" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker><marker id="ar" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#cc3b3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1500" height="624" fill="#fff"/>
+<rect x="283" y="18" width="322" height="79" rx="20" fill="#f4f4f4" stroke="#111" stroke-width="6"/>
+<text x="444" y="72" font-size="38" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<line x1="332" y1="97" x2="332" y2="150" stroke="#444" stroke-width="10" marker-end="url(#ad)"/>
+<rect x="253" y="172" width="792" height="196" fill="#dfe1f3" stroke="#222" stroke-width="6"></rect><text x="649.0" y="260.2" font-size="48" text-anchor="middle" fill="#5560b8" font-weight="700" >LLM</text><text x="649.0" y="312.7" font-size="42" text-anchor="middle" fill="#111" font-weight="700" >avec raisonnement</text>
+<line x1="332" y1="368" x2="332" y2="428" stroke="#444" stroke-width="10" marker-end="url(#ad)"/>
+<text x="38" y="478" font-size="40" text-anchor="start" fill="#111" font-weight="400" >Calcul à</text>
+<text x="38" y="537" font-size="40" text-anchor="start" fill="#111" font-weight="400" >l'<tspan font-weight="700">inférence</tspan></text>
+<rect x="283" y="452" width="214" height="96" rx="18" fill="#a9cbe6" stroke="#111" stroke-width="6"/>
+<text x="297" y="514" font-size="36" text-anchor="start" fill="#fff" font-weight="400" font-style="italic">Réflexion...</text>
+<text x="388" y="598" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Jours</text>
+<rect x="540" y="452" width="328" height="96" rx="18" fill="#7eb1dc" stroke="#111" stroke-width="6"/>
+<text x="554" y="514" font-size="36" text-anchor="start" fill="#fff" font-weight="400" font-style="italic">Réflexion...</text>
+<text x="703" y="598" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Semaines</text>
+<rect x="911" y="452" width="620" height="96" rx="18" fill="#5294cf" stroke="#111" stroke-width="6"/>
+<text x="925" y="514" font-size="36" text-anchor="start" fill="#fff" font-weight="400" font-style="italic">Réflexion...</text>
+<text x="1056" y="598" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Mois</text>
+</svg>

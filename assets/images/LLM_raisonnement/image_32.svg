@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1832 560" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1832" height="560" fill="#fff"/>
+<rect x="10" y="280" width="350" height="96" rx="22" fill="#f3f3f3" stroke="#111" stroke-width="6" />
+<text x="185" y="341" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Combien font 3 + 2 ?</text>
+<path d="M362,328 H420" fill="none" stroke="#444" stroke-width="6" marker-end="url(#ah)"/>
+<rect x="460" y="272" width="285" height="116" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="7" />
+<text x="602" y="347" font-size="46" text-anchor="middle" fill="#5560b8" font-weight="600" >LLM</text>
+<path d="M747,328 H830" fill="none" stroke="#444" stroke-width="6" marker-end="url(#ah)"/>
+<text x="1312" y="47" font-size="44" text-anchor="middle" fill="#111" font-weight="700" >Probabilité des tokens</text>
+<text x="1312" y="92" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >(distribution des propositions)</text>
+<rect x="1064" y="120" width="464" height="56" fill="#52a7cf"/>
+<text x="1050" y="163" font-size="40" text-anchor="end" fill="#111" font-weight="400" >5</text>
+<rect x="1064" y="200" width="148" height="56" fill="#52a7cf"/>
+<text x="1050" y="243" font-size="40" text-anchor="end" fill="#111" font-weight="400" >3</text>
+<rect x="1064" y="280" width="100" height="56" fill="#8b0a0a"/>
+<text x="1050" y="323" font-size="40" text-anchor="end" fill="#111" font-weight="400" >Ajouter</text>
+<rect x="1064" y="360" width="60" height="56" fill="#52a7cf"/>
+<text x="1050" y="403" font-size="40" text-anchor="end" fill="#111" font-weight="400" >4</text>
+<rect x="1064" y="440" width="28" height="56" fill="#8b0a0a"/>
+<text x="1050" y="483" font-size="40" text-anchor="end" fill="#111" font-weight="400" >Si</text>
+<path d="M1555,302 C1650,240 1640,170 1560,148" fill="none" stroke="#111" stroke-width="3" marker-end="url(#ao)"/>
+<text x="1525" y="342" font-size="42" text-anchor="middle" fill="#111" font-weight="700" >glouton</text>
+<text x="1525" y="385" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >(sélectionne le token</text>
+<text x="1525" y="425" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >au score le plus élevé)</text>
+</svg>

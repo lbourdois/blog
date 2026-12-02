@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1384 744" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker><marker id="ar" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#cc3b3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1384" height="744" fill="#fff"/>
+<text x="100" y="122" font-size="38" text-anchor="middle" fill="#111" font-weight="700" >1 token</text>
+<text x="100" y="165" font-size="32" text-anchor="middle" fill="#555" font-weight="400" >(calcul)</text>
+<text x="100" y="280" font-size="38" text-anchor="middle" fill="#111" font-weight="700" >6 tokens</text>
+<text x="100" y="323" font-size="32" text-anchor="middle" fill="#555" font-weight="400" >(calcul)</text>
+<text x="100" y="507" font-size="38" text-anchor="middle" fill="#111" font-weight="700" >15 tokens</text>
+<text x="100" y="550" font-size="32" text-anchor="middle" fill="#555" font-weight="400" >(calcul)</text>
+<text x="275" y="35" font-size="36" text-anchor="middle" fill="#a64fcf" font-weight="400" >Réponse</text>
+<path d="M228,98 V68 H320 V98 M274,68 V46" fill="none" stroke="#111" stroke-width="4"/>
+<g><rect x="243" y="92" width="62" height="86" rx="12" fill="#a64fcf" stroke="#111" stroke-width="5" /><text x="274.0" y="149.4" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >5</text></g>
+<line x1="215" y1="210" x2="965" y2="210" stroke="#666" stroke-width="3" stroke-dasharray="8 8"/>
+<line x1="215" y1="378" x2="965" y2="378" stroke="#666" stroke-width="3" stroke-dasharray="8 8"/>
+<g><rect x="238" y="243" width="191" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="333.5" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >Ajouter</text></g>
+<g><rect x="444" y="243" width="64" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="476.0" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >3</text></g>
+<g><rect x="523" y="243" width="76" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="561.0" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >et</text></g>
+<g><rect x="614" y="243" width="64" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="646.0" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >2</text></g>
+<g><rect x="693" y="243" width="145" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="765.5" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >donne</text></g>
+<g><rect x="853" y="243" width="64" height="87" rx="12" fill="#a64fcf" stroke="#111" stroke-width="5" /><text x="885.0" y="300.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >5</text></g>
+<g><rect x="238" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="277.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >3</text></g>
+<g><rect x="329" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="368.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >+</text></g>
+<g><rect x="420" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="459.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >1</text></g>
+<g><rect x="511" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="550.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >=</text></g>
+<g><rect x="602" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="641.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >4</text></g>
+<g><rect x="693" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="732.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >,</text></g>
+<g><rect x="784" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="823.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >4</text></g>
+<g><rect x="875" y="410" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="914.0" y="467.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >+</text></g>
+<g><rect x="235" y="515" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="274.0" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >1</text></g>
+<g><rect x="326" y="515" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="365.0" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >=</text></g>
+<g><rect x="417" y="515" width="78" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="456.0" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >5</text></g>
+<g><rect x="508" y="515" width="80" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="548.0" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >le</text></g>
+<g><rect x="601" y="515" width="131" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="666.5" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >total</text></g>
+<g><rect x="745" y="515" width="89" height="87" rx="12" fill="#5294cf" stroke="#111" stroke-width="5" /><text x="789.5" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >est</text></g>
+<g><rect x="847" y="515" width="64" height="87" rx="12" fill="#a64fcf" stroke="#111" stroke-width="5" /><text x="879.0" y="572.9" font-size="40" text-anchor="middle" fill="#fff" font-weight="700" >5</text></g>
+<path d="M215,595 V618 H965 V595 M592,618 V658" fill="none" stroke="#555" stroke-width="4"/>
+<text x="600" y="708" font-size="38" text-anchor="middle" fill="#111" font-weight="400" ><tspan fill="#5294cf">« Réflexion »</tspan> + <tspan fill="#a64fcf">réponse</tspan></text>
+<text x="998" y="85" font-size="34" text-anchor="middle" fill="#555" font-weight="400" >nb de tokens</text>
+<line x1="995" y1="112" x2="995" y2="700" stroke="#444" stroke-width="9" marker-end="url(#ad)"/>
+<text x="1200" y="232" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >Plus de <tspan font-weight="700">tokens</tspan></text>
+<text x="1200" y="272" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >=</text>
+<text x="1200" y="312" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >Plus de <tspan font-weight="700">calcul</tspan></text>
+<text x="1200" y="352" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >=</text>
+<text x="1200" y="392" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >Plus de temps</text>
+<text x="1200" y="432" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >pour « <tspan font-weight="700" fill="#5294cf">réfléchir</tspan> »</text>
+<text x="1200" y="472" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >=</text>
+<text x="1200" y="512" font-size="34" text-anchor="middle" fill="#111" font-weight="400" >De <tspan font-weight="700" fill="#a64fcf">meilleures</tspan></text>
+<text x="1200" y="552" font-size="34" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#a64fcf">performances</tspan></text>
+</svg>

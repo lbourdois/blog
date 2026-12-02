@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1476 1416" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1476" height="1416" fill="#fff"/>
+<path d="M675,25 V1360" fill="none" stroke="#888" stroke-width="4" stroke-dasharray="6 10"/>
+<text x="338" y="50" font-size="44" text-anchor="middle" fill="#111" font-weight="700" >Simulation</text>
+<text x="338" y="100" font-size="30" text-anchor="middle" fill="#111" font-weight="400" >(échantillonne depuis l'étape choisie</text>
+<text x="338" y="142" font-size="30" text-anchor="middle" fill="#111" font-weight="400" >jusqu'à obtenir une <tspan font-weight="700" fill="#a64fd0">réponse</tspan>)</text>
+<text x="1080" y="50" font-size="44" text-anchor="middle" fill="#111" font-weight="700" >Rétropropagation</text>
+<text x="1080" y="100" font-size="28" text-anchor="middle" fill="#111" font-weight="400" >(note les nœuds avec le <tspan fill="#c47e57" font-weight="600">PRM</tspan> ou l'<tspan fill="#c47e57" font-weight="600">ORM</tspan></text>
+<text x="1080" y="140" font-size="28" text-anchor="middle" fill="#111" font-weight="400" >et met à jour les nœuds <tspan font-weight="700" fill="#8b0a0a">parents</tspan>)</text>
+<path d="M606,330 H735" fill="none" stroke="#444" stroke-width="7" marker-end="url(#ah)"/>
+<rect x="225" y="188" width="228" height="80" rx="18" fill="#f3f3f3" stroke="#111" stroke-width="6" />
+<text x="339" y="245" font-size="44" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<path d="M300,268 V310" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<rect x="225" y="333" width="240" height="97" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="8" />
+<text x="345" y="400" font-size="50" text-anchor="middle" fill="#5560b8" font-weight="600" >LLM</text>
+<path d="M347,505 H513 V540 M347,505 V540" fill="none" stroke="#888" stroke-width="5" />
+<path d="M347,430 V505 H185 V540" fill="none" stroke="#8b0a0a" stroke-width="7" />
+<path d="M185,650 H450 V686 M293,650 V686" fill="none" stroke="#888" stroke-width="5" />
+<path d="M185,613 V650 H135 V686" fill="none" stroke="#8b0a0a" stroke-width="7" />
+<rect x="117" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#8b0a0a" stroke-width="5" />
+<text x="184" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0,4</text>
+<rect x="280" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="347" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0,2</text>
+<rect x="443" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="510" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0,1</text>
+<rect x="68" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#8b0a0a" stroke-width="5" />
+<text x="135" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+<rect x="223" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="290" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+<rect x="380" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="447" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+<path d="M135,762 L97,873 L157,944 L127,1017 L109,1107 L135,1170" fill="none" stroke="#888" stroke-width="4" stroke-dasharray="451 451" stroke-dashoffset="451" ><animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite" values="451;451;0;0;451;451" keyTimes="0;0.05;0.3;0.95;0.98;1"/></path>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.06;0.085;0.95;0.98;1"/>
+<rect x="67" y="857" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="127" y="928" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="97" y="1001" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="79" y="1091" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.31;0.335;0.95;0.98;1"/>
+<rect x="68" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+</g>
+<path d="M135,762 L319,890 L289,962 L289,1040 L319,1100 L315,1170" fill="none" stroke="#888" stroke-width="4" stroke-dasharray="519 519" stroke-dashoffset="519" ><animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite" values="519;519;0;0;519;519" keyTimes="0;0.05;0.3;0.95;0.98;1"/></path>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.06;0.085;0.95;0.98;1"/>
+<rect x="289" y="874" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="259" y="946" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="259" y="1024" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="289" y="1084" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.31;0.335;0.95;0.98;1"/>
+<rect x="248" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+</g>
+<path d="M135,762 L475,873 L493,962 L505,1028 L487,1117 L497,1170" fill="none" stroke="#888" stroke-width="4" stroke-dasharray="662 662" stroke-dashoffset="662" ><animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite" values="662;662;0;0;662;662" keyTimes="0;0.05;0.3;0.95;0.98;1"/></path>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.06;0.085;0.95;0.98;1"/>
+<rect x="445" y="857" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.145;0.95;0.98;1"/>
+<rect x="463" y="946" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.95;0.98;1"/>
+<rect x="475" y="1012" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.265;0.95;0.98;1"/>
+<rect x="457" y="1101" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.31;0.335;0.95;0.98;1"/>
+<rect x="430" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.33;0.355;0.95;0.98;1"/>
+<text x="520" y="1330" font-size="38" text-anchor="end" fill="#111" font-weight="400" ><tspan font-weight="700" fill="#a64fd0">réponses</tspan> échantillonnées</text>
+<path d="M535,1318 C610,1300 640,1230 580,1212" fill="none" stroke="#111" stroke-width="4" marker-end="url(#ao)"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.38;0.42;0.95;0.98;1"/>
+<rect x="1083" y="188" width="228" height="80" rx="18" fill="#f3f3f3" stroke="#111" stroke-width="6" />
+<text x="1197" y="245" font-size="44" text-anchor="middle" fill="#111" font-weight="400" >Question</text>
+<path d="M1158,268 V310" fill="none" stroke="#444" stroke-width="5" marker-end="url(#ah)"/>
+<rect x="1083" y="333" width="240" height="97" rx="0" fill="#dfe1f3" stroke="#222" stroke-width="8" />
+<text x="1203" y="400" font-size="50" text-anchor="middle" fill="#5560b8" font-weight="600" >LLM</text>
+<path d="M1205,505 H1371 V540 M1205,505 V540" fill="none" stroke="#888" stroke-width="5" />
+<path d="M1205,430 V505 H1043 V540" fill="none" stroke="#8b0a0a" stroke-width="7" />
+<path d="M1043,650 H1308 V686 M1151,650 V686" fill="none" stroke="#888" stroke-width="5" />
+<path d="M1043,613 V650 H993 V686" fill="none" stroke="#8b0a0a" stroke-width="7" />
+<rect x="975" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#8b0a0a" stroke-width="5" />
+<rect x="1138" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="1205" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0,2</text>
+<rect x="1301" y="540" width="135" height="73" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="1368" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0,1</text>
+<rect x="926" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#8b0a0a" stroke-width="5" />
+<rect x="1081" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="1148" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+<rect x="1238" y="686" width="135" height="76" rx="14" fill="#f3f3f3" stroke="#222" stroke-width="5" />
+<text x="1305" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" >0</text>
+<path d="M993,762 L955,873 L1015,944 L985,1017 L967,1107 L993,1170" fill="none" stroke="#888" stroke-width="4" />
+<rect x="925" y="857" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.5;0.98"/></rect>
+<rect x="985" y="928" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.525;0.98"/></rect>
+<rect x="955" y="1001" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.55;0.98"/></rect>
+<rect x="937" y="1091" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.575;0.98"/></rect>
+<rect x="926" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+<path d="M993,762 L1177,890 L1147,962 L1147,1040 L1177,1100 L1173,1170" fill="none" stroke="#888" stroke-width="4" />
+<rect x="1147" y="874" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.5;0.98"/></rect>
+<rect x="1117" y="946" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.525;0.98"/></rect>
+<rect x="1117" y="1024" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.55;0.98"/></rect>
+<rect x="1147" y="1084" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.575;0.98"/></rect>
+<rect x="1106" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+<path d="M993,762 L1333,873 L1351,962 L1363,1028 L1345,1117 L1355,1170" fill="none" stroke="#888" stroke-width="4" />
+<rect x="1303" y="857" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.5;0.98"/></rect>
+<rect x="1321" y="946" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.525;0.98"/></rect>
+<rect x="1333" y="1012" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.55;0.98"/></rect>
+<rect x="1315" y="1101" width="60" height="32" rx="7" fill="#f3f3f3" stroke="#222" stroke-width="3"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#188a86;#222" keyTimes="0;0.575;0.98"/></rect>
+<rect x="1288" y="1170" width="135" height="75" rx="14" fill="#a64fd0" stroke="#222" stroke-width="6" />
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.38;0.42;0.95;0.98;1"/><text x="1042" y="592" font-size="40" text-anchor="middle" fill="#555" font-weight="400" ><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.8"/>0,4</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.8;0.81;0.95;0.98;1"/>
+<text x="1042" y="592" font-size="40" text-anchor="middle" fill="#d9480f" font-weight="700" >0,8</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.38;0.42;0.95;0.98;1"/><text x="993" y="740" font-size="40" text-anchor="middle" fill="#555" font-weight="400" ><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.74"/>0</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.74;0.75;0.95;0.98;1"/>
+<text x="993" y="740" font-size="40" text-anchor="middle" fill="#d9480f" font-weight="700" >0,9</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.485;0.95;0.98;1"/>
+<rect x="728" y="957" width="110" height="60" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<text x="783" y="999" font-size="34" text-anchor="middle" fill="#c47e57" font-weight="500" >PRM</text>
+<text x="787" y="893" font-size="32" text-anchor="middle" fill="#c47e57" font-weight="400" >note le</text>
+<text x="787" y="940" font-size="32" text-anchor="middle" fill="#188a86" font-weight="600" >processus</text>
+<path d="M852,988 Q880,930.5 919,873" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M852,988 Q880,966.0 979,944" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M852,988 Q880,1002.5 949,1017" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M852,988 Q880,1047.5 931,1107" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6;0.625;0.95;0.98;1"/>
+<rect x="957" y="1322" width="108" height="60" rx="0" fill="#f3e3db" stroke="#333" stroke-width="3" />
+<text x="1011" y="1364" font-size="34" text-anchor="middle" fill="#c47e57" font-weight="500" >ORM</text>
+<text x="1075" y="1378" font-size="34" text-anchor="start" fill="#111" font-weight="400" ><tspan fill="#c47e57">note les </tspan><tspan fill="#a64fd0">réponses</tspan></text>
+<path d="M1005,1320 Q1000.0,1270 995,1256" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M1005,1320 Q1090.0,1270 1175,1256" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+<path d="M1005,1320 Q1180.0,1270 1355,1256" fill="none" stroke="#111" stroke-width="2" marker-end="url(#ao)"/>
+</g>
+<circle r="12" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M993,1170 L967,1107 L985,1017 L1015,944 L955,873 L993,762 L993,686" keyPoints="0;0;1;1" keyTimes="0;0.65;0.74;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.65;0.74"/></circle>
+<circle r="12" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" path="M993,686 V650 H1043 V613" keyPoints="0;0;1;1" keyTimes="0;0.75;0.8;1" calcMode="linear"/><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.75;0.8"/></circle>
+</svg>

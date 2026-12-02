@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 436" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#444"/></marker><marker id="ar" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#cc3b3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1500" height="436" fill="#fff"/>
+<text x="405" y="128" font-size="33" text-anchor="end" fill="#111" font-weight="400" >LLM « <tspan font-weight="700">classiques</tspan> »</text>
+<text x="405" y="324" font-size="33" text-anchor="end" fill="#111" font-weight="400" >LLM avec <tspan font-weight="700">raisonnement</tspan></text>
+<rect x="445" y="77" width="505" height="74" fill="#d88585" stroke="#222" stroke-width="2"/><text x="459" y="126.0" font-size="33" text-anchor="start" fill="#fff" font-weight="400" >Pré-entraînement</text>
+<rect x="965" y="77" width="302" height="74" fill="#c084cf" stroke="#222" stroke-width="2"/><text x="979" y="126.0" font-size="33" text-anchor="start" fill="#fff" font-weight="400" >Finetuning</text>
+<rect x="1289" y="77" width="10" height="74" fill="#5294cf" stroke="#222" stroke-width="2"/>
+<path d="M432,92 V63 H1277 V92" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="7 6"/>
+<text x="868" y="46" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Calcul à l'<tspan font-weight="700">entraînement</tspan></text>
+<line x1="1300" y1="77" x2="1322" y2="58" stroke="#888" stroke-width="2"/>
+<text x="1326" y="55" font-size="30" text-anchor="start" fill="#111" font-weight="400" >Inférence</text>
+<rect x="445" y="274" width="353" height="76" fill="#d88585" stroke="#222" stroke-width="2"/><text x="459" y="324.0" font-size="33" text-anchor="start" fill="#fff" font-weight="400" >Pré-entraînement</text>
+<rect x="817" y="274" width="301" height="76" fill="#c084cf" stroke="#222" stroke-width="2"/><text x="831" y="324.0" font-size="33" text-anchor="start" fill="#fff" font-weight="400" >Finetuning</text>
+<rect x="1141" y="274" width="169" height="76" fill="#5294cf" stroke="#222" stroke-width="2"/><text x="1155" y="324.0" font-size="33" text-anchor="start" fill="#fff" font-weight="400" >Inférence</text>
+<path d="M1131,335 V365 H1325 V335" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="7 6"/>
+<text x="1233" y="413" font-size="32" text-anchor="middle" fill="#111" font-weight="400" >Calcul à l'<tspan font-weight="700">inférence</tspan></text>
+</svg>

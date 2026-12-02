@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2332 1308" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <path id="pt_in" d="M341,328 H434"/>
+    <path id="pt_out" d="M935,328 H1004"/>
+    <path id="ps_in" d="M492,928 H584"/>
+    <path id="ps_out" d="M935,928 H1004"/>
+    <path id="p_curve" d="M1418,925 C1660,920 1660,560 1415,268"/>
+    <path id="p_upd" d="M1418,925 H1894"/>
+  </defs>
+  <rect width="2332" height="1308" fill="#fff"/>
+<rect x="27" y="280" width="314" height="96" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/><text x="184" y="318" text-anchor="middle" font-size="34" fill="#111">Combien font</text><text x="184" y="356" text-anchor="middle" font-size="34" fill="#111">3 + 2 ?</text>
+<line x1="341" y1="328" x2="400" y2="328" stroke="#444" stroke-width="8"/><path d="M396,306.0 L396,350.0 L436,328 Z" fill="#444"/>
+<text x="926" y="252" text-anchor="end" font-size="54" font-weight="800" fill="#111">Enseignant</text>
+<rect x="475" y="270" width="458" height="118" fill="#050a2e" stroke="#aaa" stroke-width="7"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#aaa;#d9480f;#aaa" keyTimes="0;0.08;0.13"/></rect><text x="704.0" y="352.04" text-anchor="middle" font-size="64" font-weight="700" fill="#fff">DeepSeek-R1</text>
+<line x1="935" y1="328" x2="970" y2="328" stroke="#444" stroke-width="8"/><path d="M966,306.0 L966,350.0 L1006,328 Z" fill="#444"/>
+<text x="1414" y="48" text-anchor="middle" font-size="46" font-weight="800" fill="#111">Probabilité des tokens</text>
+<text x="1414" y="96" text-anchor="middle" font-size="36" fill="#111">(distribution des propositions)</text>
+<text x="1152" y="162" text-anchor="end" font-size="44" fill="#111" opacity="0">Ajouter<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.16;0.185;0.94;0.97;1"/></text>
+<rect x="1168" y="120" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;464;464;0;0" keyTimes="0;0.16;0.2;0.94;0.97;1"/></rect>
+<text x="1152" y="242" text-anchor="end" font-size="44" fill="#111" opacity="0">Si<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.172;0.197;0.94;0.97;1"/></text>
+<rect x="1168" y="200" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;148;148;0;0" keyTimes="0;0.172;0.212;0.94;0.97;1"/></rect>
+<text x="1152" y="322" text-anchor="end" font-size="44" fill="#111" opacity="0">5<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.184;0.209;0.94;0.97;1"/></text>
+<rect x="1168" y="280" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;100;100;0;0" keyTimes="0;0.184;0.224;0.94;0.97;1"/></rect>
+<text x="1152" y="402" text-anchor="end" font-size="44" fill="#111" opacity="0">3<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.196;0.221;0.94;0.97;1"/></text>
+<rect x="1168" y="360" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;60;60;0;0" keyTimes="0;0.196;0.236;0.94;0.97;1"/></rect>
+<text x="1152" y="482" text-anchor="end" font-size="44" fill="#111" opacity="0">4<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.208;0.233;0.94;0.97;1"/></text>
+<rect x="1168" y="440" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;28;28;0;0" keyTimes="0;0.208;0.248;0.94;0.97;1"/></rect>
+<rect x="178" y="880" width="314" height="96" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/><text x="335" y="918" text-anchor="middle" font-size="34" fill="#111">Combien font</text><text x="335" y="956" text-anchor="middle" font-size="34" fill="#111">3 + 2 ?</text>
+<line x1="492" y1="928" x2="550" y2="928" stroke="#444" stroke-width="8"/><path d="M546,906.0 L546,950.0 L586,928 Z" fill="#444"/>
+<text x="926" y="852" text-anchor="end" font-size="54" font-weight="800" fill="#111">Élève</text>
+<rect x="615" y="872" width="316" height="118" fill="#1a4d0a" stroke="#aaa" stroke-width="7"><animate attributeName="stroke" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#aaa;#d9480f;#aaa" keyTimes="0;0.3;0.35"/></rect><text x="773.0" y="952.6" text-anchor="middle" font-size="60" font-weight="700" fill="#fff">Qwen-32B</text>
+<line x1="935" y1="928" x2="970" y2="928" stroke="#444" stroke-width="8"/><path d="M966,906.0 L966,950.0 L1006,928 Z" fill="#444"/>
+<text x="1152" y="762" text-anchor="end" font-size="44" fill="#111" opacity="0">5<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.37;0.395;0.94;0.97;1"/></text>
+<rect x="1168" y="720" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;236;236;0;0" keyTimes="0;0.37;0.41;0.94;0.97;1"/></rect>
+<text x="1152" y="842" text-anchor="end" font-size="44" fill="#111" opacity="0">4<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.382;0.407;0.94;0.97;1"/></text>
+<rect x="1168" y="800" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;148;148;0;0" keyTimes="0;0.382;0.422;0.94;0.97;1"/></rect>
+<text x="1152" y="922" text-anchor="end" font-size="44" fill="#111" opacity="0">Ajouter<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.394;0.419;0.94;0.97;1"/></text>
+<rect x="1168" y="880" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;100;100;0;0" keyTimes="0;0.394;0.434;0.94;0.97;1"/></rect>
+<text x="1152" y="1002" text-anchor="end" font-size="44" fill="#111" opacity="0">3<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.406;0.431;0.94;0.97;1"/></text>
+<rect x="1168" y="960" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;60;60;0;0" keyTimes="0;0.406;0.446;0.94;0.97;1"/></rect>
+<text x="1152" y="1082" text-anchor="end" font-size="44" fill="#111" opacity="0">Si<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.418;0.443;0.94;0.97;1"/></text>
+<rect x="1168" y="1040" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;28;28;0;0" keyTimes="0;0.418;0.458;0.94;0.97;1"/></rect>
+<text x="1172" y="1200" text-anchor="middle" font-size="44" font-weight="800" fill="#111">Distribution originale</text>
+<text x="1172" y="1256" text-anchor="middle" font-size="44" fill="#111">de probabilité</text>
+<use xlink:href="#p_curve" fill="none" stroke="#111" stroke-width="6" stroke-dasharray="820" stroke-dashoffset="820"><animate attributeName="stroke-dashoffset" dur="13s" repeatCount="indefinite" values="820;820;0;0;820;820" keyTimes="0;0.47;0.57;0.94;0.97;1"/></use>
+<g opacity="0"><path d="M1398,302 L1415,268 L1452,272" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.57;0.595;0.94;0.97;1"/></g>
+<g text-anchor="middle" fill="#111" opacity="0">
+  <text x="1890" y="400" font-size="52" font-weight="800">Distiller la distribution</text>
+  <text x="1890" y="448" font-size="38">L'élève corrige sa distribution</text>
+  <text x="1890" y="494" font-size="38">en se basant sur l'enseignant.</text>
+  <animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.52;0.545;0.94;0.97;1"/>
+</g>
+<line x1="1418" y1="925" x2="1860" y2="925" stroke="#444" stroke-width="6"/><path d="M1856,903.0 L1856,947.0 L1896,925 Z" fill="#444"/>
+<text x="1960" y="762" text-anchor="end" font-size="44" fill="#111" opacity="0">Ajouter<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.72;0.745;0.94;0.97;1"/></text>
+<rect x="1976" y="720" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;332;332;0;0" keyTimes="0;0.72;0.76;0.94;0.97;1"/></rect>
+<text x="1960" y="842" text-anchor="end" font-size="44" fill="#111" opacity="0">Si<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.732;0.757;0.94;0.97;1"/></text>
+<rect x="1976" y="800" height="55" width="0" fill="#8e0909"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;148;148;0;0" keyTimes="0;0.732;0.772;0.94;0.97;1"/></rect>
+<text x="1960" y="922" text-anchor="end" font-size="44" fill="#111" opacity="0">3<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.744;0.769;0.94;0.97;1"/></text>
+<rect x="1976" y="880" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;100;100;0;0" keyTimes="0;0.744;0.784;0.94;0.97;1"/></rect>
+<text x="1960" y="1002" text-anchor="end" font-size="44" fill="#111" opacity="0">4<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.756;0.781;0.94;0.97;1"/></text>
+<rect x="1976" y="960" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;60;60;0;0" keyTimes="0;0.756;0.796;0.94;0.97;1"/></rect>
+<text x="1960" y="1082" text-anchor="end" font-size="44" fill="#111" opacity="0">5<animate attributeName="opacity" dur="13s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.768;0.793;0.94;0.97;1"/></text>
+<rect x="1976" y="1040" height="55" width="0" fill="#52a8d0"><animate attributeName="width" dur="13s" repeatCount="indefinite" values="0;0;28;28;0;0" keyTimes="0;0.768;0.808;0.94;0.97;1"/></rect>
+<text x="2030" y="1200" text-anchor="middle" font-size="42" font-weight="800" fill="#111">Distribution mise à jour</text>
+<text x="2030" y="1256" text-anchor="middle" font-size="42" fill="#111">de probabilité</text>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.08;1" calcMode="linear"><mpath xlink:href="#pt_in"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.08"/></circle><circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.12;0.16;1" calcMode="linear"><mpath xlink:href="#pt_out"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.12;0.16"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.24;0.3;1" calcMode="linear"><mpath xlink:href="#ps_in"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.24;0.3"/></circle><circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.33;0.37;1" calcMode="linear"><mpath xlink:href="#ps_out"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.33;0.37"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.47;0.57;1" calcMode="linear"><mpath xlink:href="#p_curve"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.47;0.57"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.62;0.72;1" calcMode="linear"><mpath xlink:href="#p_upd"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.62;0.72"/></circle>
+</svg>

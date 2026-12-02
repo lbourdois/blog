@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 328" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker><marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="952" height="328" fill="#fff"/>
+<text x="300" y="24" font-size="17" text-anchor="middle" fill="#1aa38a" font-weight="400" >Constante pour équilibrer</text>
+<text x="300" y="50" font-size="17" text-anchor="middle" fill="#1aa38a" font-weight="400" >l'<tspan font-weight="700">exploitation</tspan> et l'<tspan font-weight="700">exploration</tspan>.</text>
+<path d="M445,46 C525,50 565,100 556,160" fill="none" stroke="#1aa38a" stroke-width="2"/>
+<path d="M548,150 L556,163 L563,149" fill="none" stroke="#1aa38a" stroke-width="2"/>
+<text x="8" y="190" font-size="21" text-anchor="start" fill="#111" font-weight="700" >score de sélection =</text>
+<rect x="248" y="136" width="272" height="98" rx="0" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="384" y="172" font-size="18" text-anchor="middle" fill="#111" font-weight="400" ><tspan font-weight="700">récompense</tspan> totale du <tspan fill="#8b0a0a">nœud</tspan></text>
+<path d="M260,185 H508" fill="none" stroke="#111" stroke-width="3" />
+<text x="384" y="218" font-size="18" text-anchor="middle" fill="#111" font-weight="400" >nombre de <tspan font-weight="700">visites</tspan> du <tspan fill="#8b0a0a">nœud</tspan></text>
+<text x="535" y="192" font-size="22" text-anchor="middle" fill="#111" font-weight="400" >+</text>
+<text x="557" y="194" font-size="30" text-anchor="middle" fill="#1aa38a" font-weight="700" >c</text>
+<rect x="577" y="105" width="368" height="129" rx="0" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M588,148 H605 L622,215 L645,120 H938" fill="none" stroke="#777" stroke-width="6" stroke-linejoin="round"/>
+<text x="790" y="165" font-size="17" text-anchor="middle" fill="#111" font-weight="400" >nombre de <tspan font-weight="700">visites</tspan> du <tspan fill="#8b0a0a">nœud</tspan> parent</text>
+<path d="M650,178 H932" fill="none" stroke="#111" stroke-width="3" />
+<text x="790" y="207" font-size="17" text-anchor="middle" fill="#111" font-weight="400" >nombre de <tspan font-weight="700">visites</tspan> du <tspan fill="#8b0a0a">nœud</tspan></text>
+<text x="384" y="268" font-size="24" text-anchor="middle" fill="#111" font-weight="700" >Terme d'exploitation</text>
+<text x="384" y="292" font-size="16" text-anchor="middle" fill="#333" font-weight="400" >(favorise les chemins bien notés)</text>
+<text x="760" y="268" font-size="24" text-anchor="middle" fill="#111" font-weight="700" >Terme d'exploration</text>
+<text x="760" y="292" font-size="16" text-anchor="middle" fill="#333" font-weight="400" >(favorise les chemins peu visités)</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1628 1620" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="chev" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2,1 L10,6 L2,11" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <path id="p_down" d="M505,212 V318"/>
+    <path id="p_think" d="M645,420 H1082"/>
+    <path id="p_ans" d="M645,672 H1082"/>
+    <path id="p_acc" d="M512,702 V822 H1084"/>
+    <path id="p_pref" d="M512,702 V1087 H828"/>
+    <path id="p_rm" d="M1016,1087 H1084"/>
+    <path id="p_rl1" d="M1240,610 C1600,600 1580,150 1340,122"/>
+    <path id="p_left" d="M370,112 C60,300 30,1300 350,1440"/>
+  </defs>
+  <rect width="1628" height="1620" fill="#fff"/>
+<rect x="400" y="28" width="900" height="180" fill="#0f1f80" stroke="#aaa" stroke-width="8"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#aaa;#d9480f;#aaa" keyTimes="0;0.62;0.7"/></rect><text x="850.0" y="143.92" text-anchor="middle" font-size="72" font-weight="700" fill="#fff">DeepSeek-R1</text>
+<line x1="505" y1="210" x2="505" y2="286" stroke="#111" stroke-width="8"/><path d="M483.0,282 L527.0,282 L505,322 Z" fill="#111"/>
+<rect x="383" y="368" width="246" height="96" rx="20" fill="#f3f3f3" stroke="#111" stroke-width="7"/><text x="506.0" y="428.24" text-anchor="middle" font-size="34" font-weight="500" fill="#990b0b">Raisonnement</text><rect x="383" y="484" width="246" height="98" rx="10" fill="#f3f3f3" stroke="#333" stroke-width="3" stroke-dasharray="5 5"/><text x="506" y="546" text-anchor="middle" font-size="38" font-weight="500" fill="#990b0b">Résumé</text><rect x="383" y="603" width="246" height="96" rx="8" fill="#a953d0" stroke="#111" stroke-width="7"/><text x="506.0" y="665.4" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">Réponse</text>
+<text x="846" y="312" text-anchor="middle" font-size="42" font-weight="800" fill="#111">Récompense de <tspan fill="#4a78a8">&lt;format&gt;</tspan></text>
+<rect x="652" y="352" width="388" height="70" fill="#e1f5fd"/><rect x="652" y="600" width="388" height="70" fill="#e1f5fd"/>
+<text x="846" y="398" text-anchor="middle" font-size="36" fill="#111">(<tspan font-weight="800" fill="#990b0b">&lt;think&gt;</tspan> utilisé ?)</text>
+<text x="846" y="648" text-anchor="middle" font-size="36" fill="#111">(<tspan font-weight="800" fill="#a953d0">&lt;answer&gt;</tspan> utilisé ?)</text>
+<line x1="645" y1="420" x2="1055" y2="420" stroke="#111" stroke-width="6"/><path d="M1053,403.0 L1053,437.0 L1085,420 Z" fill="#111"/>
+<line x1="645" y1="672" x2="1055" y2="672" stroke="#111" stroke-width="6"/><path d="M1053,655.0 L1053,689.0 L1085,672 Z" fill="#111"/>
+<rect x="526" y="756" width="550" height="140" fill="#fff6cc"/>
+<text x="800" y="802" text-anchor="middle" font-size="33" fill="#111">le code <tspan font-weight="800">compile</tspan>-t-il ?</text>
+<text x="800" y="876" text-anchor="middle" font-size="33" fill="#111">passe-t-il les <tspan font-weight="800">tests unitaires</tspan> ?</text>
+<text x="820" y="945" text-anchor="middle" font-size="42" font-weight="800" fill="#111">Récompense de <tspan fill="#a8aa36">précision</tspan></text>
+<path d="M512,700 V1087 H802 M512,822 H1058" fill="none" stroke="#111" stroke-width="6"/><path d="M1056,805.0 L1056,839.0 L1088,822 Z" fill="#111"/><path d="M800,1070.0 L800,1104.0 L832,1087 Z" fill="#111"/>
+<rect x="850" y="1028" width="164" height="116" fill="#f2e4dc" stroke="#222" stroke-width="7"><animate attributeName="stroke" dur="14s" repeatCount="indefinite" calcMode="discrete" values="#222;#d9480f;#222" keyTimes="0;0.44;0.5"/></rect><text x="932" y="1102" text-anchor="middle" font-size="44" font-weight="500" fill="#c4825a">RM</text>
+<line x1="1016" y1="1087" x2="1058" y2="1087" stroke="#111" stroke-width="6"/><path d="M1056,1070.0 L1056,1104.0 L1088,1087 Z" fill="#111"/>
+<g text-anchor="middle" fill="#111">
+  <text x="560" y="1140" font-size="36" font-weight="800">Récompenses de <tspan fill="#c4825a">préférence</tspan></text>
+  <text x="580" y="1186" font-size="33">Utilité</text>
+  <text x="580" y="1230" font-size="33">Innocuité</text>
+  <text x="580" y="1274" font-size="33">Préférence humaine</text>
+</g>
+<text x="1150" y="438" text-anchor="middle" font-size="44" font-weight="800" fill="#111" opacity="0">0,9<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.17;0.195;0.94;0.97;1"/></text>
+<text x="1148" y="690" text-anchor="middle" font-size="44" font-weight="800" fill="#111" opacity="0">0,2<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.25;0.275;0.94;0.97;1"/></text>
+<text x="1150" y="840" text-anchor="middle" font-size="44" font-weight="800" fill="#111" opacity="0">0,7<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.34;0.365;0.94;0.97;1"/></text>
+<text x="1148" y="1105" text-anchor="middle" font-size="44" font-weight="800" fill="#111" opacity="0">0,5<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.53;0.555;0.94;0.97;1"/></text>
+<path d="M1152,380 H1204 V1192 H1152" fill="none" stroke="#333" stroke-width="4" stroke-dasharray="3 5"/>
+<g fill="none" stroke="#111" stroke-width="5" marker-end="url(#chev)"><use xlink:href="#p_rl1"/><use xlink:href="#p_left"/></g>
+<g text-anchor="middle" fill="#111">
+  <text x="1398" y="700" font-size="56" font-weight="800">RL</text>
+  <text x="1398" y="748" font-size="34">(mise à jour itérative</text>
+  <text x="1398" y="794" font-size="34">du modèle selon les</text>
+  <text x="1398" y="840" font-size="34"><tspan font-weight="800">récompenses</tspan>)</text>
+</g>
+<g opacity="0.25"><rect x="384" y="1350" width="900" height="176" fill="#050a2e" stroke="#aaa" stroke-width="8"></rect><text x="834.0" y="1463.92" text-anchor="middle" font-size="72" font-weight="700" fill="#fff">DeepSeek-R1</text><text x="834" y="1588" text-anchor="middle" font-size="44" font-weight="800" fill="#111">Le modèle final</text><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0.25;0.25;1;1;0.25;0.25" keyTimes="0;0.8;0.825;0.94;0.97;1"/></g>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.02;0.09;1" calcMode="linear"><mpath xlink:href="#p_down"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.02;0.09"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.17;1" calcMode="linear"><mpath xlink:href="#p_think"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1;0.17"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.18;0.25;1" calcMode="linear"><mpath xlink:href="#p_ans"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.18;0.25"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.26;0.34;1" calcMode="linear"><mpath xlink:href="#p_acc"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.26;0.34"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.36;0.44;1" calcMode="linear"><mpath xlink:href="#p_pref"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.36;0.44"/></circle><circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.5;0.53;1" calcMode="linear"><mpath xlink:href="#p_rm"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.53"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.55;0.62;1" calcMode="linear"><mpath xlink:href="#p_rl1"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.55;0.62"/></circle>
+<circle r="13" fill="#d9480f" opacity="0"><animateMotion dur="14s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.68;0.8;1" calcMode="linear"><mpath xlink:href="#p_left"/></animateMotion><animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.68;0.8"/></circle>
+</svg>
