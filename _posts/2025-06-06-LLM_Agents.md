@@ -1,5 +1,7 @@
 ---
 title: "UN GUIDE VISUEL SUR LES AGENTS"
+categories:
+  - NLP
 tags:
   - NLP
   - Agent IA
