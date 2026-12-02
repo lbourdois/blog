@@ -1,5 +1,7 @@
 ---
 title: "UN GUIDE VISUEL SUR LES HARNAIS D'AGENTS"
+categories:
+  - NLP
 tags:
   - NLP
   - Agents
