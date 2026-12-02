@@ -78,15 +78,15 @@ sidebar-sample:
       - title: "• L'AUGMENTATION DE DONNÉES EN NLP"
         url: /nlp/Data-augmentation-in-NLP/
       - title: "• L'ÉVALUATION DES LLM"
-        url: /Guide-Evaluation-LLM/
+        url: /nlp/Guide-Evaluation-LLM/
   - title: DU LLM AUX AGENTS
     children:
       - title: "• LES LLM AVEC RAISONNEMENT"
-        url: /LLM_raisonnement/
+        url: /nlp/LLM_raisonnement/
       - title: "• LES HARNAIS D'AGENTS"
-        url: /Harnais_agents/
+        url: /nlp/Harnais_agents/
       - title: "• LES AGENTS"
-        url: /LLM_Agents/
+        url: /nlp/LLM_Agents/
     
 sidebar-ssl-images:
   - title: TACHES DE PRETEXTE EN VISION
