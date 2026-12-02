@@ -1,5 +1,7 @@
 ---
 title: "UN GUIDE SUR L'ÉVALUATION DES LLM"
+categories:
+  - NLP
 tags:
   - NLP
   - Evaluation LLM
