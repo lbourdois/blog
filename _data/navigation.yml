@@ -45,16 +45,18 @@ sidebar-ssm:
     url: /ssm/ssm_en_2023
     
 sidebar-sample:
-  - title: LE BAG-OF-WORDS
-    url: /nlp/Bag-of-word/
-  - title: LE WORD EMBEDDING
-    url: /nlp/word_embedding/
-  - title: RNNs, LSTMs, GRUs ET ELMO
-    url: /nlp/RNN-LSTM-GRU-ELMO/
-  - title: SEQ2SEQ ET L'ATTENTION
-    url: /nlp/Seq2seq-et-attention/
-  - title: LE TRANSFORMER
-    url: /nlp/Transformer/
+  - title: LES ARCHITECTURES DE BASE EN NLP
+    children: 
+      - title: "LE BAG-OF-WORDS"
+        url: /nlp/Bag-of-word/
+      - title: "LE WORD EMBEDDING"
+        url: /nlp/word_embedding/
+      - title: "RNN, LSTM, GRU ET ELMO"
+        url: /nlp/RNN-LSTM-GRU-ELMO/
+      - title: "SEQ2SEQ ET L'ATTENTION"
+        url: /nlp/Seq2seq-et-attention/
+      - title: "LE TRANSFORMER"
+        url: /nlp/Transformer/
   - title: ARCHITECTURES ISSUES DU TRANSFORMER
     children:
       - title: "BERT"
@@ -67,16 +69,24 @@ sidebar-sample:
         url: /nlp/ALBERT/
       - title: "LE REFORMER"
         url: /nlp/Reformer/
-  - title: "PRÉTRAITEMENT ET TOKENIZERS"
-    url: /nlp/Les-tokenizers/
-  - title: "TACHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
-    url: /nlp/Taches-et-jeux-de-donnees-en-NLP/
-  - title: "L'AUGMENTATION DE DONNÉES EN NLP"
-    url: /nlp/Data-augmentation-in-NLP/
-  - title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
-    url: /nlp/LLM_raisonnement/
-  - title: "UN GUIDE VISUEL SUR LES AGENTS"
-    url: /nlp/LLM_Agents/
+  - title: SUJETS TRANSVERSES
+      children:
+        - title: "PRÉTRAITEMENT ET TOKENIZERS"
+          url: /nlp/Les-tokenizers/
+        - title: "TACHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS DE NLP"
+          url: /nlp/Taches-et-jeux-de-donnees-en-NLP/
+        - title: "L'AUGMENTATION DE DONNÉES EN NLP"
+          url: /nlp/Data-augmentation-in-NLP/
+          - title: "L'ÉVALUATION DES LLM"
+          url: /nlp/Guide-Evaluation-LLM/
+  - title: DU LLM AUX AGENTS
+        children:
+          - title: "UN GUIDE VISUEL SUR LES LLM AVEC RAISONNEMENT"
+            url: /nlp/LLM_raisonnement/
+          - title: "UN GUIDE VISUEL SUR LES HARNAIS D’AGENTS"
+            url: /nlp/Harnais_agents/
+          - title: "UN GUIDE VISUEL SUR LES AGENTS"
+            url: /nlp/LLM_Agents/
     
 sidebar-ssl-images:
   - title: TACHES DE PRETEXTE EN VISION
