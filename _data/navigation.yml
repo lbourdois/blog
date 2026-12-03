@@ -11,38 +11,44 @@ main:
     url: https://lbourdois.github.io/cours/
 
 sidebar-ae:
-  - title: INTRODUCTION AU TRIMMING
-    url: /Trimming/
-  - title: SPARSEUP-FR
-    url: /sparseup-fr/
+  - title: TRAVAUX REALISES A ALPHAEDGE
+    children: 
+      - title: "• INTRODUCTION AU TRIMMING"
+        url: /Trimming/
+      - title: "• SPARSEUP-FR"
+        url: /sparseup-fr/
     
 sidebar-reduction:
-  - title: UN GUIDE VISUEL SUR LA QUANTIFICATION
-    url: /Quantification/
-  - title: INTRODUCTION AU TRIMMING
-    url: /Trimming/
-
+  - title: METHODES DE REDUCTION/ACCELERATION DES MODELES
+    children: 
+      - title: "• LA QUANTIFICATION"
+        url: /Quantification/
+      - title: "• LE TRIMMING"
+        url: /Trimming/
+      - title: "• LES MoE"
+        url: /MoE/
+        
 sidebar-cours:
-  - title: COURS SUR L’APPRENTISSAGE PROFOND (EDITION 2020) DE YANN LE CUN ET ALFREDO CANZIANI
-    url: /projets/cours-dl-nyu/
-  - title: COURS SUR L’APPRENTISSAGE PROFOND (EDITION 2021) DE YANN LE CUN ET ALFREDO CANZIANI
-    url: /projets/cours-dl-21-nyu/
+  - title: COURS SUR L’APPRENTISSAGE PROFOND DE YANN LE CUN ET ALFREDO CANZIANI
+    children: 
+      - title: "• EDITION 2020"
+        url: /projets/cours-dl-nyu/
+      - title: "• EDITION 2021"
+        url: /projets/cours-dl-21-nyu/
     
 sidebar-misc:
   - title: FUITES & DUPLICATIONS DANS LES JEUX DE DONNEES
     url: /LLE/
-  - title: UN GUIDE VISUEL SUR LA QUANTIFICATION
-    url: /Quantification/
-  - title: UN GUIDE VISUEL SUR LE MELANGE D'EXPERTS
-    url: /MoE/
     
 sidebar-ssm:
-  - title: INTRODUCTION AUX SSM ET AU S4
-    url: /ssm/introduction_ssm/
-  - title: LES SSM EN 2022
-    url: /ssm/ssm_en_2022
-  - title: LES SSM EN 2023
-    url: /ssm/ssm_en_2023
+  - title: LES STATE SPACE MODELS
+    children: 
+      - title: "• INTRODUCTION AUX SSM ET AU S4"
+        url: /ssm/introduction_ssm/
+      - title: "• LES SSM EN 2022"
+        url: /ssm/ssm_en_2022
+      - title: "• LES SSM EN 2023"
+        url: /ssm/ssm_en_2023
     
 sidebar-sample:
   - title: LES ARCHITECTURES DE BASE EN NLP
@@ -95,31 +101,31 @@ sidebar-ssl-images:
     url: /ssl-images/SSL-in-vision/
   - title: APPROCHES CONTRASTIVES
     children:
-      - title: "MoCO"
+      - title: "• MoCO"
         url: /ssl-images/MOCO/
-      - title: "PIRL"
+      - title: "• PIRL"
         url: /ssl-images/PIRL/
-      - title: "SimCLR"
+      - title: "• SimCLR"
         url: /ssl-images/SIMCLR/
   - title: APPROCHES CLUSTERING
     children:
-      - title: "DeepCluster "
+      - title: "• DeepCluster "
         url: /ssl-images/DeepCluster/
-      - title: "SeLA"
+      - title: "• SeLA"
         url: /ssl-images/SeLA/
-      - title: "SwaV"
+      - title: "• SwaV"
         url: /ssl-images/SwaV/
   - title: APPROCHES DISTILLATION
     children:
-      - title: "BYOL"
+      - title: "• BYOL"
         url: /ssl-images/BYOL/
-      - title: "SIMSIAM"
+      - title: "• SIMSIAM"
         url: /ssl-images/SIMSIAM/
   - title: APPROCHES REDUCTION DES REDONDANCES
     children:
-      - title: "BARLOW TWINS"
+      - title: "• BARLOW TWINS"
         url: /ssl-images/BARLOW-TWINS/
-      - title: "VICReg"
+      - title: "• VICReg"
         url: /ssl-images/VICREG/
 
 sidebar-ssl-nlp:
@@ -134,7 +140,9 @@ sidebar-ssl-audio:
   - title: AUTOSUPERVISE EN AUDIO
     url: /ssl-images/SSL-in-audio/
     children:
-      - title: "WAV2VEC"
+      - title: "• WAV2VEC"
         url: /ssl-images/WAV2VEC/
+      - title: "• WHISPER"
+        url: /ssl-images/whisper/
   - title: "TACHES ET DATASETS UTILISÉS DANS LES PUBLICATIONS D'AUDIO"
     url: /nlp/Taches-et-jeux-de-donnees-en-audio/
