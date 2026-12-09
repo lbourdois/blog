@@ -2296,9 +2296,6 @@ Cela s'explique sûrement par le fait que le mmBERT small non trimmé score à 8
 
 <div class="notice--success" style="line-height:1.25;">
   <p style="font-size:0.9rem;"><strong>🧠 À retenir</strong></p>
-  <p style="font-size:0.9rem;">
-    À l'issue de ces différentes expérimentations sur le mmBERT, nous retenons que :
-  </p>
   <ul style="font-size:0.9rem; margin-top:0.4rem; margin-bottom:0; padding-left:1.2rem;">
     <strong>Le <em>trimming</em> offre des performances comparables à celles de la distillation, tout en étant nettement moins coûteuse : elle ne nécessite que quelques minutes sur un CPU contre plusieurs jours sur un GPU pour la distillation.</strong> Pour tous les modèles présentés dans cet article, le temps d'exécution nécessaire pour obtenir un modèle monolingue à partir d'un modèle multilingue a varié entre 9 et 22 minutes pour l'ensemble du processus. Cet écart s'explique par la taille du modèle initial utilisé pour l'extraction des <em>tokens</em> ainsi que par le volume de données sur lequel cette extraction est effectuée. Dans le premier cas, un modèle mmBERT doté de 140,5 millions de paramètres est, par exemple, plus rapide qu'un modèle Qwen3.5 comptant 4,539 milliards de paramètres. Lorsqu'une famille de modèles se décline en plusieurs tailles, <strong>il est donc judicieux d'extraire les <em>tokens</em> à partir du plus petit modèle de la famille et de conserver la distribution des <em>tokens</em> les plus fréquents dans un cache. Ce cache peut ensuite être réutilisé pour générer les modèles plus volumineux de la même famille (qui partagent généralement le même <em>tokenizer</em>)</strong>. Dans le cas de mmBERT, il est donc plus efficace d'effectuer l'extraction des <em>tokens</em> sur la version de petite taille plutôt que sur la version de taille « base ». Quant au second facteur, nous vous renvoyons à l'expérience décrite plus haut concernant l'impact du nombre de textes utilisés lors de l'extraction.
   </ul>
