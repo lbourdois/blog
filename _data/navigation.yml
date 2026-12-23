@@ -89,6 +89,8 @@ sidebar-sample:
     children:
       - title: "• LES LLM AVEC RAISONNEMENT"
         url: /nlp/LLM_raisonnement/
+      - title: "• LES TRANSFORMERS BOUCLÉS"
+        url: /nlp/Transformers_boucles/
       - title: "• LES HARNAIS D'AGENTS"
         url: /nlp/Harnais_agents/
       - title: "• LES AGENTS"
