@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 844" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="j4" d="M616,760 L616,1000"/>
+</defs>
+<rect width="1456" height="844" fill="#fff"/>
+<g transform="scale(0.57778)">
+<line x1="1260" y1="70" x2="1260" y2="1385" stroke="#c8c8c8" stroke-width="4" stroke-dasharray="18 16"/>
+<text x="617" y="130" text-anchor="middle" font-size="70" font-weight="700" fill="#111" >Pile peu profonde</text>
+<text x="617" y="203" text-anchor="middle" font-size="46" font-weight="400" fill="#555" font-style="italic">(12 décodeurs uniques)</text>
+<rect x="394" y="318.0" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.0500;0.9400"/></rect>
+<rect x="394" y="354.3" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.0820;0.9400"/></rect>
+<rect x="394" y="390.6" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1140;0.9400"/></rect>
+<rect x="394" y="426.9" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1460;0.9400"/></rect>
+<rect x="394" y="463.2" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1780;0.9400"/></rect>
+<rect x="394" y="499.5" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2100;0.9400"/></rect>
+<rect x="394" y="535.8" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2420;0.9400"/></rect>
+<rect x="394" y="572.0999999999999" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2740;0.9400"/></rect>
+<rect x="394" y="608.4" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3060;0.9400"/></rect>
+<rect x="394" y="644.7" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3380;0.9400"/></rect>
+<rect x="394" y="681.0" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3700;0.9400"/></rect>
+<rect x="394" y="717.3" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.4020;0.9400"/></rect>
+<text x="868" y="755" text-anchor="start" font-size="42" font-weight="700" fill="#666" >Limite de VRAM</text>
+<line x1="166" y1="789" x2="1086" y2="789" stroke="#888" stroke-width="6" stroke-dasharray="20 15"/>
+<line x1="616" y1="818" x2="616" y2="993" stroke="#111" stroke-width="5" marker-end="url(#fl)" />
+<path d="M464,1100 V1028 Q464,1012 480,1012 H752 Q768,1012 768,1028 V1100 Z" fill="#c63d2b"/><text x="616.0" y="1071.84" text-anchor="middle" font-size="44" font-weight="700" fill="#fff">inachevé</text>
+<path d="M900,1250 C915,1150 890,1085 806,1052" fill="none" stroke="#111" stroke-width="5"/>
+<path d="M830,1038 L804,1052 L822,1078" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="617" y="1355" text-anchor="middle" font-size="46" font-weight="400" fill="#111" ><tspan font-weight="700" fill="#c63d2b">Trop peu profonde</tspan> pour un raisonnement poussé</text>
+<text x="1890" y="130" text-anchor="middle" font-size="70" font-weight="700" fill="#111" >Pile profonde</text>
+<text x="1890" y="203" text-anchor="middle" font-size="46" font-weight="400" fill="#555" font-style="italic">(24 décodeurs uniques)</text>
+<rect x="1668" y="318.0" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.0500;0.9400"/></rect>
+<rect x="1668" y="354.3" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.0820;0.9400"/></rect>
+<rect x="1668" y="390.6" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1140;0.9400"/></rect>
+<rect x="1668" y="426.9" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1460;0.9400"/></rect>
+<rect x="1668" y="463.2" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.1780;0.9400"/></rect>
+<rect x="1668" y="499.5" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2100;0.9400"/></rect>
+<rect x="1668" y="535.8" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2420;0.9400"/></rect>
+<rect x="1668" y="572.0999999999999" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.2740;0.9400"/></rect>
+<rect x="1668" y="608.4" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3060;0.9400"/></rect>
+<rect x="1668" y="644.7" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3380;0.9400"/></rect>
+<rect x="1668" y="681.0" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.3700;0.9400"/></rect>
+<rect x="1668" y="717.3" width="444" height="28" rx="0" fill="#fff" stroke="#111" stroke-width="4" ><animate attributeName="fill" dur="13s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde0c2;#fff" keyTimes="0.0000;0.4020;0.9400"/></rect>
+<text x="2137" y="755" text-anchor="start" font-size="42" font-weight="700" fill="#c63d2b" >Limite de VRAM</text>
+<line x1="1426" y1="789" x2="2367" y2="789" stroke="#c63d2b" stroke-width="6" stroke-dasharray="20 15"/>
+<rect x="1668" y="831.0" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.4340"/></rect>
+<rect x="1668" y="867.3" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.4660"/></rect>
+<rect x="1668" y="903.6" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.4980"/></rect>
+<rect x="1668" y="939.9" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.5300"/></rect>
+<rect x="1668" y="976.2" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.5620"/></rect>
+<rect x="1668" y="1012.5" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.5940"/></rect>
+<rect x="1668" y="1048.8" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.6260"/></rect>
+<rect x="1668" y="1085.1" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.6580"/></rect>
+<rect x="1668" y="1121.4" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.6900"/></rect>
+<rect x="1668" y="1157.7" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.7220"/></rect>
+<rect x="1668" y="1194.0" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.7540"/></rect>
+<rect x="1668" y="1230.3" width="444" height="28" rx="0" fill="#f9d5ce" stroke="#c63d2b" stroke-width="4" ><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="1;0.12;1" keyTimes="0.0000;0.0300;0.7860"/></rect>
+<path d="M2195,1272 C2230,1160 2225,1085 2142,1050" fill="none" stroke="#111" stroke-width="5"/>
+<path d="M2166,1036 L2140,1050 L2158,1076" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1890" y="1355" text-anchor="middle" font-size="46" font-weight="400" fill="#111" >Les décodeurs en trop <tspan font-weight="700" fill="#c63d2b">saturent</tspan> la mémoire</text>
+<circle r="14" fill="#d9480f" stroke="#fff" stroke-width="2.5" opacity="0"><animateMotion dur="13s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4340;0.5140;1"><mpath xlink:href="#j4"/></animateMotion><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4340;0.5140"/></circle>
+<rect x="456" y="1004" width="320" height="104" rx="18" fill="none" stroke="#d9480f" stroke-width="8" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.5140;0.9500"/></rect>
+<line x1="1426" y1="789" x2="2367" y2="789" stroke="#c63d2b" stroke-width="12" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4340;0.9500"/></line>
+<rect x="1658" y="821" width="464" height="447.59999999999997" rx="6" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="13s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.8060;0.9500"/></rect>
+</g>
+</svg>

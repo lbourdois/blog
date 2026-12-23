@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 664" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="f1" d="M1076,251 V289"/>
+<path id="f2" d="M1076,359 V397"/>
+</defs>
+<rect width="1456" height="664" fill="#fff"/>
+<line x1="700" y1="37" x2="700" y2="619" stroke="#c8c8c8" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="408" y="59" font-size="36" font-weight="700" fill="#111" text-anchor="middle">KV sélectif par token</text>
+<text x="408" y="97" font-size="24" fill="#555" text-anchor="middle" font-style="italic">(Mixture-of-Recursions)</text>
+<text x="1076" y="59" font-size="36" font-weight="700" fill="#111" text-anchor="middle">KV de la dernière boucle seule</text>
+<text x="1076" y="97" font-size="24" fill="#555" text-anchor="middle" font-style="italic">(NVIDIA Dory1.0-4B)</text>
+<text x="220" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">1</tspan></text>
+<text x="888" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">1</tspan></text>
+<text x="312" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">2</tspan></text>
+<text x="980" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">2</tspan></text>
+<text x="404" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">3</tspan></text>
+<text x="1072" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">3</tspan></text>
+<text x="496" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">4</tspan></text>
+<text x="1164" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">4</tspan></text>
+<text x="588" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">5</tspan></text>
+<text x="1256" y="170" font-size="22" fill="#666" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace">t<tspan font-size="15" dy="4">5</tspan></text>
+<rect x="176" y="185" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0833;0.3333"/></rect>
+<rect x="844" y="185" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0833;0.3333"/></rect>
+<rect x="176" y="293" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3333;0.5833"/></rect>
+<rect x="844" y="293" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3333;0.5833"/></rect>
+<rect x="176" y="401" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5833;0.8333"/></rect>
+<rect x="844" y="401" width="464" height="66" rx="10" fill="none" stroke="#d9480f" stroke-width="4" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5833;0.8333"/></rect>
+<text x="159" y="226" font-size="28" font-weight="700" fill="#111" text-anchor="end">Boucle 1</text>
+<rect x="184" y="192" width="80" height="52" rx="5" fill="#d1d5dd" stroke="#111" stroke-width="3"></rect>
+<rect x="276" y="192" width="80" height="52" rx="5" fill="#9ca3af" stroke="#111" stroke-width="3"></rect>
+<rect x="368" y="192" width="80" height="52" rx="5" fill="#e5e7eb" stroke="#111" stroke-width="3"></rect>
+<rect x="460" y="192" width="80" height="52" rx="5" fill="#b4bac4" stroke="#111" stroke-width="3"></rect>
+<rect x="552" y="192" width="80" height="52" rx="5" fill="#d1d5dd" stroke="#111" stroke-width="3"></rect>
+<text x="159" y="334" font-size="28" font-weight="700" fill="#111" text-anchor="end">Boucle 2</text>
+<rect x="184" y="300" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="276" y="300" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.08;0.08;1;1" keyTimes="0;0.0667;0.0833;0.3667;0.4;1"/><rect x="368" y="300" width="80" height="52" rx="5" fill="#6b9fe4" stroke="#111" stroke-width="3"></rect>
+</g>
+<rect x="460" y="300" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.08;0.08;1;1" keyTimes="0;0.0667;0.0833;0.3667;0.4;1"/><rect x="552" y="300" width="80" height="52" rx="5" fill="#6b9fe4" stroke="#111" stroke-width="3"></rect>
+</g>
+<text x="159" y="442" font-size="28" font-weight="700" fill="#111" text-anchor="end">Boucle 3</text>
+<rect x="184" y="408" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="276" y="408" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="368" y="408" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="460" y="408" width="80" height="52" rx="5" fill="#fafafa" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.08;0.08;1;1" keyTimes="0;0.0667;0.0833;0.6167;0.65;1"/><rect x="552" y="408" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+</g>
+<text x="408" y="547" font-size="27" font-weight="700" fill="#111" text-anchor="middle">Cache creux par boucle</text>
+<text x="400" y="589" font-size="19" fill="#555" text-anchor="middle">KV en plus uniquement pour les tokens des boucles profondes</text>
+<text x="827" y="226" font-size="26" font-weight="700" fill="#999" text-anchor="end">Boucle 1</text>
+<rect x="852" y="192" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="944" y="192" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1036" y="192" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1128" y="192" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1220" y="192" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.0833;0.1167;0.2583;0.325;1"/>
+<rect x="852" y="192" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="944" y="192" width="80" height="52" rx="5" fill="#6b9fe4" stroke="#111" stroke-width="3"></rect>
+<rect x="1036" y="192" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="1128" y="192" width="80" height="52" rx="5" fill="#b9d4f7" stroke="#111" stroke-width="3"></rect>
+<rect x="1220" y="192" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+</g>
+<text x="1320" y="226" font-size="24" fill="#999" text-anchor="start" font-style="italic">abandonné<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#999;#d9480f;#999" keyTimes="0;0.2583;0.3333"/></text>
+<text x="827" y="334" font-size="26" font-weight="700" fill="#999" text-anchor="end">Boucle 2</text>
+<rect x="852" y="300" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="944" y="300" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1036" y="300" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1128" y="300" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<rect x="1220" y="300" width="80" height="52" rx="5" fill="#f3f4f6" stroke="#c8c8c8" stroke-width="2" stroke-dasharray="5 4"></rect>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3667;0.5083;0.575;1"/>
+<rect x="852" y="300" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="944" y="300" width="80" height="52" rx="5" fill="#6b9fe4" stroke="#111" stroke-width="3"></rect>
+<rect x="1036" y="300" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="1128" y="300" width="80" height="52" rx="5" fill="#b9d4f7" stroke="#111" stroke-width="3"></rect>
+<rect x="1220" y="300" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+</g>
+<text x="1320" y="334" font-size="24" fill="#999" text-anchor="start" font-style="italic">abandonné<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#999;#d9480f;#999" keyTimes="0;0.5083;0.5833"/></text>
+<text x="827" y="442" font-size="26" font-weight="700" fill="#111" text-anchor="end">Boucle 3</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.08;0.08;1;1" keyTimes="0;0.0667;0.0833;0.6167;0.65;1"/>
+<rect x="852" y="408" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="944" y="408" width="80" height="52" rx="5" fill="#6b9fe4" stroke="#111" stroke-width="3"></rect>
+<rect x="1036" y="408" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+<rect x="1128" y="408" width="80" height="52" rx="5" fill="#b9d4f7" stroke="#111" stroke-width="3"></rect>
+<rect x="1220" y="408" width="80" height="52" rx="5" fill="#1f4ea8" stroke="#111" stroke-width="3"></rect>
+</g>
+<text x="1320" y="442" font-size="24" font-weight="700" fill="#111" text-anchor="start">conservé</text>
+<line x1="1076" y1="251" x2="1076" y2="289" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+<circle r="7" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.2833;0.3333;1"><mpath xlink:href="#f1"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2833;0.3333"/></circle>
+<line x1="1076" y1="359" x2="1076" y2="397" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+<circle r="7" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5333;0.5833;1"><mpath xlink:href="#f2"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5333;0.5833"/></circle>
+<text x="1076" y="547" font-size="27" font-weight="700" fill="#111" text-anchor="middle">Mémoire KV constante</text>
+<text x="1076" y="589" font-size="23" fill="#555" text-anchor="middle">Caches précédents abandonnés</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 592" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+</defs>
+<rect width="1456" height="592" fill="#fff"/>
+<rect x="12" y="14" width="462" height="560" rx="14" fill="#fff4e6" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.05;0.35"/></rect>
+<rect x="497" y="14" width="462" height="560" rx="14" fill="#fff4e6" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.35;0.65"/></rect>
+<rect x="984" y="14" width="462" height="560" rx="14" fill="#fff4e6" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.65;0.95"/></rect>
+<line x1="484" y1="37" x2="484" y2="554" stroke="#c8c8c8" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="971" y1="37" x2="971" y2="554" stroke="#c8c8c8" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="242" y="68" font-size="36" font-weight="700" fill="#111" text-anchor="middle">Bouclage naïf</text>
+<text x="242" y="107" font-size="25" fill="#555" text-anchor="middle" font-style="italic">(caches complets séparés)</text>
+<text x="727" y="68" font-size="36" font-weight="700" fill="#111" text-anchor="middle">Inkling 2 Mini</text>
+<text x="727" y="107" font-size="25" fill="#555" text-anchor="middle" font-style="italic">(hybride 5:1 par boucle)</text>
+<text x="1213" y="68" font-size="36" font-weight="700" fill="#111" text-anchor="middle">GLM-5.4</text>
+<text x="1213" y="107" font-size="25" fill="#555" text-anchor="middle" font-style="italic">(global partagé + fenêtre)</text>
+<text x="127" y="222" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 1</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.05;0.0667;0.0917;0.1167;1"/>
+<rect x="144" y="192" width="48" height="44" rx="0" fill="#f2f2f2" stroke="#111" stroke-width="2.5"></rect>
+<rect x="192" y="192" width="48" height="44" rx="0" fill="#c8c8c8" stroke="#111" stroke-width="2.5"></rect>
+<rect x="240" y="192" width="48" height="44" rx="0" fill="#e0e0e0" stroke="#111" stroke-width="2.5"></rect>
+<rect x="288" y="192" width="48" height="44" rx="0" fill="#a6a6a6" stroke="#111" stroke-width="2.5"></rect>
+<rect x="336" y="192" width="48" height="44" rx="0" fill="#dcdcdc" stroke="#111" stroke-width="2.5"></rect>
+<rect x="384" y="192" width="48" height="44" rx="0" fill="#b3b3b3" stroke="#111" stroke-width="2.5"></rect>
+<rect x="144" y="192" width="288" height="44" rx="0" fill="none" stroke="#111" stroke-width="3.5"></rect>
+</g>
+<text x="127" y="294" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 2</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.05;0.0667;0.1667;0.1917;1"/>
+<rect x="144" y="264" width="48" height="44" rx="0" fill="#dadada" stroke="#111" stroke-width="2.5"></rect>
+<rect x="192" y="264" width="48" height="44" rx="0" fill="#9e9e9e" stroke="#111" stroke-width="2.5"></rect>
+<rect x="240" y="264" width="48" height="44" rx="0" fill="#f0f0f0" stroke="#111" stroke-width="2.5"></rect>
+<rect x="288" y="264" width="48" height="44" rx="0" fill="#b8b8b8" stroke="#111" stroke-width="2.5"></rect>
+<rect x="336" y="264" width="48" height="44" rx="0" fill="#8c8c8c" stroke="#111" stroke-width="2.5"></rect>
+<rect x="384" y="264" width="48" height="44" rx="0" fill="#d6d6d6" stroke="#111" stroke-width="2.5"></rect>
+<rect x="144" y="264" width="288" height="44" rx="0" fill="none" stroke="#111" stroke-width="3.5"></rect>
+</g>
+<text x="127" y="366" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 3</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.05;0.0667;0.2417;0.2667;1"/>
+<rect x="144" y="336" width="48" height="44" rx="0" fill="#c4c4c4" stroke="#111" stroke-width="2.5"></rect>
+<rect x="192" y="336" width="48" height="44" rx="0" fill="#8a8a8a" stroke="#111" stroke-width="2.5"></rect>
+<rect x="240" y="336" width="48" height="44" rx="0" fill="#dedede" stroke="#111" stroke-width="2.5"></rect>
+<rect x="288" y="336" width="48" height="44" rx="0" fill="#808080" stroke="#111" stroke-width="2.5"></rect>
+<rect x="336" y="336" width="48" height="44" rx="0" fill="#e8e8e8" stroke="#111" stroke-width="2.5"></rect>
+<rect x="384" y="336" width="48" height="44" rx="0" fill="#a8a8a8" stroke="#111" stroke-width="2.5"></rect>
+<rect x="144" y="336" width="288" height="44" rx="0" fill="none" stroke="#111" stroke-width="3.5"></rect>
+</g>
+<text x="242" y="472" font-size="26" font-weight="700" fill="#111" text-anchor="middle">3× la mémoire KV complète</text>
+<text x="242" y="514" font-size="23" fill="#555" text-anchor="middle">Coûteux avec 1 M de contexte</text>
+<text x="613" y="222" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 1</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.35;0.3667;0.3917;0.4167;1"/>
+<rect x="849" y="192" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="849" y="206" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="629" y="222" width="289" height="14" rx="0" fill="#f2c2ef" stroke="#8b1a6b" stroke-width="2.5"></rect>
+</g>
+<text x="613" y="294" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 2</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.35;0.3667;0.4667;0.4917;1"/>
+<rect x="849" y="264" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="849" y="278" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="629" y="294" width="289" height="14" rx="0" fill="#f2c2ef" stroke="#8b1a6b" stroke-width="2.5"></rect>
+</g>
+<text x="613" y="366" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 3</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.35;0.3667;0.5417;0.5667;1"/>
+<rect x="849" y="336" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="849" y="350" width="69" height="9" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2"></rect>
+<rect x="629" y="366" width="289" height="14" rx="0" fill="#f2c2ef" stroke="#8b1a6b" stroke-width="2.5"></rect>
+</g>
+<text x="727" y="472" font-size="26" font-weight="700" fill="#111" text-anchor="middle">Caches séparés, ratio 5:1</text>
+<text x="727" y="514" font-size="22" fill="#555" text-anchor="middle">Seulement 2 couches globales par boucle</text>
+<text x="1098" y="260" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 1</text>
+<text x="1098" y="344" font-size="23" font-weight="700" fill="#333" text-anchor="end">Boucle 2</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.65;0.6667;0.6917;0.7167;1"/>
+<rect x="1115" y="228" width="48" height="44" rx="0" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="2"></rect>
+<rect x="1259" y="228" width="48" height="44" rx="0" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="2"></rect>
+<rect x="1307" y="228" width="48" height="44" rx="0" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="2"></rect>
+<rect x="1163" y="228" width="48" height="44" rx="0" fill="#b0b0b0" stroke="#111" stroke-width="3"></rect>
+<rect x="1172" y="216" width="30" height="12" rx="4" fill="#fff" stroke="#111" stroke-width="2"></rect>
+<rect x="1211" y="228" width="48" height="44" rx="0" fill="#999999" stroke="#111" stroke-width="3"></rect>
+<rect x="1220" y="216" width="30" height="12" rx="4" fill="#fff" stroke="#111" stroke-width="2"></rect>
+<rect x="1355" y="228" width="48" height="44" rx="0" fill="#808080" stroke="#111" stroke-width="3"></rect>
+<rect x="1364" y="216" width="30" height="12" rx="4" fill="#fff" stroke="#111" stroke-width="2"></rect>
+</g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.65;0.6667;0.7667;0.7917;1"/>
+<rect x="1115" y="312" width="48" height="44" rx="0" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="2"></rect>
+<rect x="1259" y="312" width="48" height="44" rx="0" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="2"></rect>
+<rect x="1163" y="312" width="48" height="44" rx="0" fill="#ebebeb" stroke="#666" stroke-width="2.5" stroke-dasharray="5 4"></rect>
+<rect x="1211" y="312" width="48" height="44" rx="0" fill="#ebebeb" stroke="#666" stroke-width="2.5" stroke-dasharray="5 4"></rect>
+</g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0.1;0.1;1;1" keyTimes="0;0.65;0.6667;0.8417;0.8667;1"/>
+<rect x="1307" y="312" width="48" height="44" rx="0" fill="#c8f3c0" stroke="#2e8b23" stroke-width="2.5"></rect>
+<rect x="1355" y="312" width="48" height="44" rx="0" fill="#7dd96a" stroke="#2e8b23" stroke-width="2.5"></rect>
+<rect x="1299" y="303" width="113" height="62" rx="8" fill="none" stroke="#2e8b23" stroke-width="4"></rect>
+</g>
+<text x="1213" y="472" font-size="25" font-weight="700" fill="#111" text-anchor="middle">~1× global + 1 fenêtre locale</text>
+<text x="1213" y="514" font-size="20" fill="#555" text-anchor="middle">La boucle 2 réutilise les indices de la boucle 1</text>
+</svg>

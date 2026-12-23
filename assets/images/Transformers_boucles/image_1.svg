@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 1452" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="jg" d="M345,240 L345,312 L345,372 L345,525 L345,615 L345,722 L345,1273 L625,1273 L777,1273 L777,785 L625,785 L345,785 L345,1273 L625,1273 L777,1273 L777,785 L625,785 L345,785 L345,1273 L345,1343 L345,1465 L345,1555 L345,1585 L345,1630 L345,1651 L345,1712 L345,1805"/>
+<path id="jd" d="M1385,240 L1385,312 L1385,372 L1385,525 L1385,615 L1385,722 L1385,1273 L1665,1273 L1817,1273 L1817,785 L1665,785 L1385,785 L1385,1273 L1385,1343 L1385,1465 L1385,1555 L1385,1585 L1385,1630 L1385,1651 L1385,1712 L1385,1805"/>
+</defs>
+<rect width="1456" height="1452" fill="#fff"/>
+<g transform="scale(0.75362)">
+<line x1="966" y1="40" x2="966" y2="1890" stroke="#c8c8c8" stroke-width="4" stroke-dasharray="16 14"/>
+<text x="345" y="80" text-anchor="middle" font-size="72" font-weight="700" fill="#7b4a15" >Inkling 2 Mini</text>
+<text x="345" y="140" text-anchor="middle" font-size="46" font-weight="500" fill="#222" >(~26 Mds A3 Mds)</text>
+<rect x="15" y="275" width="660" height="1470" rx="0" fill="#f8ecdb" stroke="#b07d3a" stroke-width="4" ></rect>
+<line x1="345" y1="238" x2="345" y2="312" stroke="#111" stroke-width="4" />
+<line x1="345" y1="372" x2="345" y2="512" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="345" y1="597" x2="345" y2="694" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="345" y1="1373" x2="345" y2="1452" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="345" y1="1537" x2="345" y2="1651" stroke="#111" stroke-width="4" />
+<line x1="345" y1="1712" x2="345" y2="1798" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<path d="M47,238 V187 Q47,175 59,175 H175 Q187,175 187,187 V238 Z" fill="#000"/><text x="117" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">Les</text>
+<path d="M199,238 V187 Q199,175 211,175 H327 Q339,175 339,187 V238 Z" fill="#000"/><text x="269" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">modèles</text>
+<path d="M351,238 V187 Q351,175 363,175 H479 Q491,175 491,187 V238 Z" fill="#000"/><text x="421" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">bouclés</text>
+<path d="M503,238 V187 Q503,175 515,175 H631 Q643,175 643,187 V238 Z" fill="#000"/><text x="573" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">pensent</text>
+<rect x="85" y="312" width="520" height="60" rx="14" fill="#777" stroke="#222" stroke-width="4" ></rect>
+<text x="345" y="353" text-anchor="middle" font-size="32" font-weight="700" fill="#fff" >Couche d'embeddings</text>
+<rect x="105.0" y="392" width="32.25" height="33" rx="0" fill="#444" stroke="#222" stroke-width="3" ></rect>
+<rect x="137.25" y="392" width="32.25" height="33" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3" ></rect>
+<rect x="169.5" y="392" width="32.25" height="33" rx="0" fill="#e6e6e6" stroke="#222" stroke-width="3" ></rect>
+<rect x="201.75" y="392" width="32.25" height="33" rx="0" fill="#7a7a7a" stroke="#222" stroke-width="3" ></rect>
+<rect x="280.0" y="392" width="32.25" height="33" rx="0" fill="#aaa" stroke="#222" stroke-width="3" ></rect>
+<rect x="312.25" y="392" width="32.25" height="33" rx="0" fill="#444" stroke="#222" stroke-width="3" ></rect>
+<rect x="344.5" y="392" width="32.25" height="33" rx="0" fill="#ddd" stroke="#222" stroke-width="3" ></rect>
+<rect x="376.75" y="392" width="32.25" height="33" rx="0" fill="#888" stroke="#222" stroke-width="3" ></rect>
+<rect x="455.0" y="392" width="32.25" height="33" rx="0" fill="#ddd" stroke="#222" stroke-width="3" ></rect>
+<rect x="487.25" y="392" width="32.25" height="33" rx="0" fill="#666" stroke="#222" stroke-width="3" ></rect>
+<rect x="519.5" y="392" width="32.25" height="33" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3" ></rect>
+<rect x="551.75" y="392" width="32.25" height="33" rx="0" fill="#333" stroke="#222" stroke-width="3" ></rect>
+<text x="95" y="490" text-anchor="start" font-size="34" font-weight="700" fill="#111" >6x</text>
+<path d="M95,522 Q95,510 107,510 H126.5 Q136.5,510 136.5,500 Q136.5,510 146.5,510 H166 Q178,510 178,522" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="111" y="541" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="103" y="533" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="95" y="525" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="4" ></rect>
+<text x="345" y="573" text-anchor="middle" font-size="34" font-weight="700" fill="#111" >Décodeur</text>
+<text x="82" y="672" text-anchor="start" font-size="34" font-weight="700" fill="#111" >12x</text>
+<path d="M80,704 Q80,692 92,692 H111.0 Q121.0,692 121.0,682 Q121.0,692 131.0,692 H150 Q162,692 162,704" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="82" y="708" width="543" height="665" rx="10" fill="#6b9fe3" stroke="none" stroke-width="0" ></rect>
+<rect x="109" y="736" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="102" y="729" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="95" y="722" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="5" ></rect>
+<line x1="345" y1="722" x2="345" y2="1343" stroke="#111" stroke-width="4" />
+<path d="M345,738 H118 V1008 H318" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<path d="M345,1048 H118 V1297 H318" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<rect x="202" y="753" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="345" y="786" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="202" y="924" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="345" y="957" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="202" y="1067" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="345" y="1100" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="202" y="1215" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="345" y="1248" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<circle cx="345" cy="1008" r="20" fill="#fff" stroke="#111" stroke-width="3.5"/>
+<text x="345" y="1018" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >+</text>
+<circle cx="345" cy="1297" r="20" fill="#fff" stroke="#111" stroke-width="3.5"/>
+<text x="345" y="1307" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >+</text>
+<rect x="138" y="818" width="178" height="87" rx="10" fill="#c9f2c4" stroke="#2e8b2e" stroke-width="3.5" ></rect>
+<text x="227" y="852" text-anchor="middle" font-size="26" font-weight="500" fill="#111" >Attention</text>
+<text x="227" y="886" text-anchor="middle" font-size="28" font-weight="700" fill="#111" >locale</text>
+<rect x="325" y="845" width="40" height="30" fill="#fff"/>
+<text x="345" y="870" text-anchor="middle" font-size="28" font-weight="400" fill="#555" >ou</text>
+<rect x="374" y="818" width="178" height="87" rx="10" fill="#f2c6f0" stroke="#8a2a7a" stroke-width="3.5" ></rect>
+<text x="463" y="852" text-anchor="middle" font-size="26" font-weight="500" fill="#111" >Attention</text>
+<text x="463" y="886" text-anchor="middle" font-size="28" font-weight="700" fill="#111" >globale</text>
+<rect x="138" y="1131" width="414" height="65" rx="10" fill="#ea5548" stroke="#222" stroke-width="3.5" ></rect>
+<text x="345" y="1175" text-anchor="middle" font-size="32" font-weight="700" fill="#fff" >Mélange d'experts</text>
+<path d="M625,1273 H762 Q777,1273 777,1258 V800 Q777,785 762,785 H640" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<rect x="728" y="898" width="100" height="57" rx="11" fill="#1f4ea8" stroke="none" stroke-width="0" ></rect>
+<text x="778" y="940" text-anchor="middle" font-size="36" font-weight="700" fill="#fff" >3x</text>
+<rect x="682" y="1008" width="190" height="96" rx="12" fill="#f3d6b5" stroke="#222" stroke-width="4" ></rect>
+<text x="777" y="1047" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >Portes de</text>
+<text x="777" y="1084" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >rang 64</text>
+<text x="95" y="1430" text-anchor="start" font-size="34" font-weight="700" fill="#111" >6x</text>
+<path d="M95,1462 Q95,1450 107,1450 H126.5 Q136.5,1450 136.5,1440 Q136.5,1450 146.5,1450 H166 Q178,1450 178,1462" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="111" y="1481" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="103" y="1473" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="95" y="1465" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="4" ></rect>
+<text x="345" y="1513" text-anchor="middle" font-size="34" font-weight="700" fill="#111" >Décodeur</text>
+<rect x="202" y="1585" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="345" y="1618" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="159" y="1651" width="371" height="61" rx="14" fill="#777" stroke="#222" stroke-width="4" ></rect>
+<text x="345" y="1694" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" >LM Head</text>
+<path d="M245,1880 V1823 Q245,1813 255,1813 H435 Q445,1813 445,1823 V1880 Z" fill="#7b3fc4"/><text x="345.0" y="1858.74" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">trois fois</text>
+<rect x="79" y="306" width="532" height="72" rx="16" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0510;0.0801"/></rect>
+<rect x="89" y="519" width="530" height="100" rx="6" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0835;0.0972"/></rect>
+<rect x="78" y="704" width="551" height="673" rx="12" fill="none" stroke="#d9480f" stroke-width="8" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1135;0.2403;0.3611;0.5209;0.6417;0.7695"/></rect>
+<rect x="723" y="893" width="110" height="67" rx="14" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0" keyTimes="0.0000;0.2403;0.3611;0.5209;0.6417"/></rect>
+<text x="185" y="672" font-size="28" font-weight="700" fill="#d9480f" opacity="0">Boucle 1/3<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.1135;0.3611"/></text>
+<text x="185" y="672" font-size="28" font-weight="700" fill="#d9480f" opacity="0">Boucle 2/3<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.3611;0.6417"/></text>
+<text x="185" y="672" font-size="28" font-weight="700" fill="#d9480f" opacity="0">Boucle 3/3<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6417;0.7995"/></text>
+<rect x="89" y="1459" width="530" height="100" rx="6" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.7881;0.8019"/></rect>
+<rect x="196" y="1579" width="298" height="57" rx="12" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.7964;0.8233"/></rect>
+<rect x="153" y="1645" width="383" height="73" rx="16" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.8165;0.8358"/></rect>
+<rect x="239" y="1807" width="212" height="79" rx="14" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.8400;0.9500"/></rect>
+<circle r="12" fill="#d9480f" stroke="#fff" stroke-width="2.5" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;0.01373;0.02517;0.05434;0.07150;0.09190;0.19695;0.25033;0.27931;0.37235;0.40133;0.45472;0.54776;0.60114;0.63012;0.72316;0.75214;0.80553;0.89857;0.91192;0.93518;0.95234;0.95806;0.96663;0.97064;0.98227;1.00000;1.00000" keyTimes="0.00000;0.04000;0.05098;0.06013;0.08347;0.09720;0.11352;0.19756;0.24027;0.26345;0.33788;0.36107;0.40378;0.47821;0.52092;0.54410;0.61853;0.64172;0.68442;0.75886;0.76953;0.78814;0.80187;0.80644;0.81331;0.81651;0.82582;0.84000;1.00000"><mpath xlink:href="#jg"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0400;0.8400"/></circle>
+<text x="1385" y="80" text-anchor="middle" font-size="72" font-weight="700" fill="#363a6e" >GLM-5.4</text>
+<text x="1385" y="140" text-anchor="middle" font-size="46" font-weight="500" fill="#222" >(~750 Mds A40 Mds)</text>
+<rect x="1055" y="275" width="660" height="1470" rx="0" fill="#ebe9f5" stroke="#5d5a96" stroke-width="4" ></rect>
+<line x1="1385" y1="238" x2="1385" y2="312" stroke="#111" stroke-width="4" />
+<line x1="1385" y1="372" x2="1385" y2="512" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="1385" y1="597" x2="1385" y2="694" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="1385" y1="1373" x2="1385" y2="1452" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<line x1="1385" y1="1537" x2="1385" y2="1651" stroke="#111" stroke-width="4" />
+<line x1="1385" y1="1712" x2="1385" y2="1798" stroke="#111" stroke-width="4" marker-end="url(#fl)" />
+<path d="M1087,238 V187 Q1087,175 1099,175 H1215 Q1227,175 1227,187 V238 Z" fill="#000"/><text x="1157" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">Les</text>
+<path d="M1239,238 V187 Q1239,175 1251,175 H1367 Q1379,175 1379,187 V238 Z" fill="#000"/><text x="1309" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">modèles</text>
+<path d="M1391,238 V187 Q1391,175 1403,175 H1519 Q1531,175 1531,187 V238 Z" fill="#000"/><text x="1461" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">bouclés</text>
+<path d="M1543,238 V187 Q1543,175 1555,175 H1671 Q1683,175 1683,187 V238 Z" fill="#000"/><text x="1613" y="217" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">pensent</text>
+<rect x="1125" y="312" width="520" height="60" rx="14" fill="#777" stroke="#222" stroke-width="4" ></rect>
+<text x="1385" y="353" text-anchor="middle" font-size="32" font-weight="700" fill="#fff" >Couche d'embeddings</text>
+<rect x="1145.0" y="392" width="32.25" height="33" rx="0" fill="#444" stroke="#222" stroke-width="3" ></rect>
+<rect x="1177.25" y="392" width="32.25" height="33" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3" ></rect>
+<rect x="1209.5" y="392" width="32.25" height="33" rx="0" fill="#e6e6e6" stroke="#222" stroke-width="3" ></rect>
+<rect x="1241.75" y="392" width="32.25" height="33" rx="0" fill="#7a7a7a" stroke="#222" stroke-width="3" ></rect>
+<rect x="1320.0" y="392" width="32.25" height="33" rx="0" fill="#aaa" stroke="#222" stroke-width="3" ></rect>
+<rect x="1352.25" y="392" width="32.25" height="33" rx="0" fill="#444" stroke="#222" stroke-width="3" ></rect>
+<rect x="1384.5" y="392" width="32.25" height="33" rx="0" fill="#ddd" stroke="#222" stroke-width="3" ></rect>
+<rect x="1416.75" y="392" width="32.25" height="33" rx="0" fill="#888" stroke="#222" stroke-width="3" ></rect>
+<rect x="1495.0" y="392" width="32.25" height="33" rx="0" fill="#ddd" stroke="#222" stroke-width="3" ></rect>
+<rect x="1527.25" y="392" width="32.25" height="33" rx="0" fill="#666" stroke="#222" stroke-width="3" ></rect>
+<rect x="1559.5" y="392" width="32.25" height="33" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3" ></rect>
+<rect x="1591.75" y="392" width="32.25" height="33" rx="0" fill="#333" stroke="#222" stroke-width="3" ></rect>
+<text x="1137" y="490" text-anchor="start" font-size="34" font-weight="700" fill="#111" >Prélude</text>
+<path d="M1135,522 Q1135,510 1147,510 H1166.5 Q1176.5,510 1176.5,500 Q1176.5,510 1186.5,510 H1206 Q1218,510 1218,522" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1151" y="541" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="1143" y="533" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="1135" y="525" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="4" ></rect>
+<text x="1385" y="573" text-anchor="middle" font-size="34" font-weight="700" fill="#111" >Décodeur</text>
+<text x="1122" y="672" text-anchor="start" font-size="34" font-weight="700" fill="#111" >28x</text>
+<path d="M1120,704 Q1120,692 1132,692 H1151.0 Q1161.0,692 1161.0,682 Q1161.0,692 1171.0,692 H1190 Q1202,692 1202,704" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1122" y="708" width="543" height="665" rx="10" fill="#6b9fe3" stroke="none" stroke-width="0" ></rect>
+<rect x="1149" y="736" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="1142" y="729" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="1135" y="722" width="502" height="621" rx="0" fill="#fff" stroke="#111" stroke-width="5" ></rect>
+<line x1="1385" y1="722" x2="1385" y2="1343" stroke="#111" stroke-width="4" />
+<path d="M1385,738 H1158 V1008 H1358" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<path d="M1385,1048 H1158 V1297 H1358" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<rect x="1242" y="753" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="1385" y="786" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="1242" y="924" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="1385" y="957" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="1242" y="1067" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="1385" y="1100" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="1242" y="1215" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="1385" y="1248" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<circle cx="1385" cy="1008" r="20" fill="#fff" stroke="#111" stroke-width="3.5"/>
+<text x="1385" y="1018" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >+</text>
+<circle cx="1385" cy="1297" r="20" fill="#fff" stroke="#111" stroke-width="3.5"/>
+<text x="1385" y="1307" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >+</text>
+<rect x="1178" y="818" width="414" height="87" rx="10" fill="#f2c6f0" stroke="#8a2a7a" stroke-width="3.5" ></rect>
+<text x="1385" y="872" text-anchor="middle" font-size="31" font-weight="700" fill="#111" >MLA + attention éparse</text>
+<rect x="1178" y="1131" width="414" height="65" rx="10" fill="#ea5548" stroke="#222" stroke-width="3.5" ></rect>
+<text x="1385" y="1175" text-anchor="middle" font-size="32" font-weight="700" fill="#fff" >Mélange d'experts</text>
+<path d="M1665,1273 H1802 Q1817,1273 1817,1258 V800 Q1817,785 1802,785 H1680" fill="none" stroke="#111" stroke-width="4" marker-end="url(#fl)"/>
+<rect x="1768" y="898" width="100" height="57" rx="11" fill="#1f4ea8" stroke="none" stroke-width="0" ></rect>
+<text x="1818" y="940" text-anchor="middle" font-size="36" font-weight="700" fill="#fff" >2x</text>
+<rect x="1722" y="1008" width="190" height="96" rx="12" fill="#f3d6b5" stroke="#222" stroke-width="4" ></rect>
+<text x="1817" y="1047" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >Portes</text>
+<text x="1817" y="1084" text-anchor="middle" font-size="30" font-weight="700" fill="#111" >par token</text>
+<text x="1137" y="1430" text-anchor="start" font-size="34" font-weight="700" fill="#111" >Coda</text>
+<path d="M1135,1462 Q1135,1450 1147,1450 H1166.5 Q1176.5,1450 1176.5,1440 Q1176.5,1450 1186.5,1450 H1206 Q1218,1450 1218,1462" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1151" y="1481" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="1143" y="1473" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="3.2" ></rect>
+<rect x="1135" y="1465" width="502" height="72" rx="0" fill="#fff" stroke="#111" stroke-width="4" ></rect>
+<text x="1385" y="1513" text-anchor="middle" font-size="34" font-weight="700" fill="#111" >Décodeur</text>
+<rect x="1242" y="1585" width="286" height="45" rx="9" fill="#f1f4c4" stroke="#222" stroke-width="3" ></rect>
+<text x="1385" y="1618" text-anchor="middle" font-size="29" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="1199" y="1651" width="371" height="61" rx="14" fill="#777" stroke="#222" stroke-width="4" ></rect>
+<text x="1385" y="1694" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" >LM Head</text>
+<path d="M1285,1880 V1823 Q1285,1813 1295,1813 H1475 Q1485,1813 1485,1823 V1880 Z" fill="#7b3fc4"/><text x="1385.0" y="1858.74" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">deux fois</text>
+<rect x="1119" y="306" width="532" height="72" rx="16" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0534;0.0845"/></rect>
+<rect x="1129" y="519" width="530" height="100" rx="6" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0929;0.1096"/></rect>
+<rect x="1118" y="704" width="551" height="673" rx="12" fill="none" stroke="#d9480f" stroke-width="8" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;1;0" keyTimes="0.0000;0.1295;0.2837;0.4307;0.5862"/></rect>
+<rect x="1763" y="893" width="110" height="67" rx="14" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2837;0.4307"/></rect>
+<text x="1225" y="672" font-size="28" font-weight="700" fill="#d9480f" opacity="0">Boucle 1/2<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.1295;0.4307"/></text>
+<text x="1225" y="672" font-size="28" font-weight="700" fill="#d9480f" opacity="0">Boucle 2/2<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4307;0.6162"/></text>
+<rect x="1129" y="1459" width="530" height="100" rx="6" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6089;0.6256"/></rect>
+<rect x="1236" y="1579" width="298" height="57" rx="12" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6212;0.6495"/></rect>
+<rect x="1193" y="1645" width="383" height="73" rx="16" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6434;0.6647"/></rect>
+<rect x="1279" y="1807" width="212" height="79" rx="14" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6720;0.9500"/></rect>
+<circle r="12" fill="#d9480f" stroke="#fff" stroke-width="2.5" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;0.02115;0.03877;0.08370;0.11013;0.14156;0.30338;0.38561;0.43025;0.57357;0.61821;0.70044;0.84376;0.86432;0.90015;0.92658;0.93539;0.94860;0.95477;0.97269;1.00000;1.00000" keyTimes="0.00000;0.04000;0.05336;0.06450;0.09290;0.10960;0.12946;0.23173;0.28371;0.31192;0.40250;0.43071;0.48268;0.57326;0.58625;0.60889;0.62560;0.63117;0.63952;0.64342;0.65474;0.67200;1.00000"><mpath xlink:href="#jd"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0400;0.6720"/></circle>
+</g>
+</svg>

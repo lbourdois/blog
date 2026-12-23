@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="pointe" viewBox="0 0 14 14" refX="11" refY="7" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2,1 L12,7 L2,13" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1456" height="584" fill="#fff"/>
+  <g transform="scale(0.56522)">
+    <line x1="1288" y1="65" x2="1288" y2="970" stroke="#bbb" stroke-width="5" stroke-dasharray="22 14"/>
+    <text x="630" y="122" text-anchor="middle" font-size="66" font-weight="700" fill="#111">Boucle 1<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.06;0.36"/></text>
+    <text x="630" y="192" text-anchor="middle" font-size="44" font-style="italic" fill="#555">(construit le contexte global prudemment)</text>
+    <path d="M184,353 V273 Q184,263 194,263 H294 Q304,263 304,273 V353 Z" fill="#000"/>
+    <text x="244.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">Les</text>
+    <path d="M318,353 V273 Q318,263 328,263 H508 Q518,263 518,273 V353 Z" fill="#000"/>
+    <text x="418.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">modèles</text>
+    <path d="M532,353 V273 Q532,263 542,263 H722 Q732,263 732,273 V353 Z" fill="#000"/>
+    <text x="632.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">bouclés</text>
+    <path d="M746,353 V273 Q746,263 756,263 H1066 Q1076,263 1076,273 V353 Z" fill="#000"/>
+    <text x="911.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">réfléchissent</text>
+    <rect x="191" y="404" width="877" height="112" rx="25" fill="#f3d6b8" stroke="#111" stroke-width="6">
+      <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#f3d6b8;#e8b07a;#f3d6b8" keyTimes="0;0.06;0.36"/>
+    </rect>
+    <text x="629" y="476" text-anchor="middle" font-size="44" font-weight="700" fill="#111">Porte de mise à jour par token</text>
+    <rect x="187.0" y="763" width="114" height="55" fill="#faefe3" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="55;55;0;0;55;55" keyTimes="0;0.02;0.05;0.080;0.201;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="763;763;818;818;763;763" keyTimes="0;0.02;0.05;0.080;0.201;1"/>
+    </rect>
+    <rect x="361.0" y="757" width="114" height="61" fill="#faefe3" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="61;61;0;0;61;61" keyTimes="0;0.02;0.05;0.113;0.234;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="757;757;818;818;757;757" keyTimes="0;0.02;0.05;0.113;0.234;1"/>
+    </rect>
+    <rect x="575.0" y="763" width="114" height="55" fill="#faefe3" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="55;55;0;0;55;55" keyTimes="0;0.02;0.05;0.146;0.267;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="763;763;818;818;763;763" keyTimes="0;0.02;0.05;0.146;0.267;1"/>
+    </rect>
+    <rect x="854.0" y="749" width="114" height="69" fill="#f3d6b8" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="69;69;0;0;69;69" keyTimes="0;0.02;0.05;0.179;0.300;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="749;749;818;818;749;749" keyTimes="0;0.02;0.05;0.179;0.300;1"/>
+    </rect>
+    <line x1="198" y1="820" x2="1060" y2="820" stroke="#777" stroke-width="6"/>
+    <text x="630" y="940" text-anchor="middle" font-size="48" fill="#111">Petites mises à jour prudentes</text>
+    <text x="1917" y="122" text-anchor="middle" font-size="66" font-weight="700" fill="#111">Boucle 2<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.4;0.72"/></text>
+    <text x="1917" y="192" text-anchor="middle" font-size="44" font-style="italic" fill="#555">(s'ouvre davantage sur les tokens difficiles)</text>
+    <path d="M1471,353 V273 Q1471,263 1481,263 H1581 Q1591,263 1591,273 V353 Z" fill="#000"/>
+    <text x="1531.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">Les</text>
+    <path d="M1605,353 V273 Q1605,263 1615,263 H1795 Q1805,263 1805,273 V353 Z" fill="#000"/>
+    <text x="1705.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">modèles</text>
+    <path d="M1819,353 V273 Q1819,263 1829,263 H2009 Q2019,263 2019,273 V353 Z" fill="#000"/>
+    <text x="1919.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">bouclés</text>
+    <path d="M2033,353 V273 Q2033,263 2043,263 H2353 Q2363,263 2363,273 V353 Z" fill="#000"/>
+    <text x="2198.0" y="322" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">réfléchissent</text>
+    <rect x="1478" y="404" width="877" height="112" rx="25" fill="#f3d6b8" stroke="#111" stroke-width="6">
+      <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#f3d6b8;#e8b07a;#f3d6b8" keyTimes="0;0.4;0.72"/>
+    </rect>
+    <text x="1916" y="476" text-anchor="middle" font-size="44" font-weight="700" fill="#111">Porte de mise à jour par token</text>
+    <rect x="1474.0" y="763" width="114" height="55" fill="#faefe3" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="55;55;0;0;55;55" keyTimes="0;0.02;0.05;0.420;0.552;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="763;763;818;818;763;763" keyTimes="0;0.02;0.05;0.420;0.552;1"/>
+    </rect>
+    <rect x="1648.0" y="742" width="114" height="76" fill="#f0d3b5" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="76;76;0;0;76;76" keyTimes="0;0.02;0.05;0.456;0.588;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="742;742;818;818;742;742" keyTimes="0;0.02;0.05;0.456;0.588;1"/>
+    </rect>
+    <rect x="1862.0" y="714" width="114" height="104" fill="#e5aa6a" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="104;104;0;0;104;104" keyTimes="0;0.02;0.05;0.492;0.624;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="714;714;818;818;714;714" keyTimes="0;0.02;0.05;0.492;0.624;1"/>
+    </rect>
+    <rect x="2141.0" y="580" width="114" height="238" fill="#c97528" stroke="#111" stroke-width="5">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="238;238;0;0;238;238" keyTimes="0;0.02;0.05;0.528;0.660;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="580;580;818;818;580;580" keyTimes="0;0.02;0.05;0.528;0.660;1"/>
+    </rect>
+    <line x1="1485" y1="820" x2="2347" y2="820" stroke="#777" stroke-width="6"/>
+    <text x="1917" y="940" text-anchor="middle" font-size="48" fill="#111">Une porte indépendante par token</text>
+    <g font-size="42" fill="#111" text-anchor="end">
+      <text x="1885" y="608">La porte s'ouvre <tspan font-weight="700" fill="#a85a14">davantage</tspan></text>
+      <text x="1885" y="665">sur le token difficile</text>
+    </g>
+    <path d="M1915,622 Q2030,610 2120,638" fill="none" stroke="#111" stroke-width="5" marker-end="url(#pointe)"/>
+  </g>
+</svg>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 584" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+    <path id="e1" d="M502,279 V392"/><path id="e2" d="M1217,279 V392"/><path id="e3" d="M2044,279 V392"/>
+    <path id="a1" d="M435,262 H183 V587 H472"/>
+    <path id="m1" d="M502,498 V676"/>
+    <path id="a2" d="M1150,262 H940 V729 H1057"/>
+    <path id="c2" d="M1363,446 H1563 V729 H1363"/>
+    <path id="m3" d="M2044,498 V676"/>
+    <path id="g3" d="M2044,676 V873"/>
+    <path id="s1" d="M502,782 V960"/><path id="s2" d="M1217,782 V960"/><path id="s3" d="M2044,873 V960"/>
+  </defs>
+  <rect width="1456" height="584" fill="#fff"/>
+  <g transform="scale(0.56522)">
+    <g stroke="#bbb" stroke-width="5" stroke-dasharray="22 14"><line x1="856" y1="60" x2="856" y2="970"/><line x1="1718" y1="60" x2="1718" y2="970"/></g>
+    <g font-size="60" font-weight="700" fill="#111" text-anchor="middle">
+      <text x="502" y="122">Ancrage au prélude</text><text x="1217" y="122">Inkling 2 Mini</text><text x="2044" y="122">GLM-5.4</text>
+    </g>
+    <g font-size="40" font-weight="700" fill="#555" text-anchor="middle">
+      <text x="502" y="220">Prélude</text><text x="1217" y="220">Prélude</text><text x="2044" y="220">Entrée</text>
+    </g>
+    <g fill="#6c9fe6"><rect x="305" y="355" width="395" height="535" rx="16"/><rect x="1019" y="355" width="395" height="535" rx="16"/><rect x="1847" y="355" width="395" height="535" rx="16"/></g>
+    <g fill="none" stroke="#111" stroke-width="5">
+      <line x1="502" y1="279" x2="502" y2="372" marker-end="url(#fl)"/>
+      <line x1="1217" y1="279" x2="1217" y2="372" marker-end="url(#fl)"/>
+      <line x1="2044" y1="279" x2="2044" y2="372" marker-end="url(#fl)"/>
+      <path d="M435,262 H183 V587 H452" marker-end="url(#fl)"/>
+      <line x1="502" y1="510" x2="502" y2="557"/>
+      <line x1="502" y1="617" x2="502" y2="654" marker-end="url(#fl)"/>
+      <line x1="502" y1="790" x2="502" y2="960" marker-end="url(#fl)"/>
+      <path d="M1150,262 H940 V729 H1036" marker-end="url(#fl)"/>
+      <path d="M1378,446 H1563 V535" marker-end="url(#fl)"/>
+      <path d="M1563,637 V729 H1400" marker-end="url(#fl)"/>
+      <line x1="1217" y1="790" x2="1217" y2="960" marker-end="url(#fl)"/>
+      <line x1="2044" y1="590" x2="2044" y2="654" marker-end="url(#fl)"/>
+      <line x1="2044" y1="873" x2="2044" y2="960" marker-end="url(#fl)"/>
+      <line x1="2044" y1="510" x2="2044" y2="528"/><line x1="2044" y1="794" x2="2044" y2="811"/>
+    </g>
+    <rect x="435" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="469" y="244" width="34" height="35" fill="#ddd" stroke="#111" stroke-width="5"/>
+    <rect x="503" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="537" y="244" width="34" height="35" fill="#d3d3d3" stroke="#111" stroke-width="5"/>
+    <rect x="1150" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="1184" y="244" width="34" height="35" fill="#ddd" stroke="#111" stroke-width="5"/>
+    <rect x="1218" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="1252" y="244" width="34" height="35" fill="#d3d3d3" stroke="#111" stroke-width="5"/>
+    <rect x="1977" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="2011" y="244" width="34" height="35" fill="#ddd" stroke="#111" stroke-width="5"/>
+    <rect x="2045" y="244" width="34" height="35" fill="#eee" stroke="#111" stroke-width="5"/>
+    <rect x="2079" y="244" width="34" height="35" fill="#d3d3d3" stroke="#111" stroke-width="5"/>
+    <rect x="358" y="408" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="350" y="400" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="342" y="392" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.14;0.3"/></rect>
+    <text x="494" y="460" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <rect x="358" y="692" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="350" y="684" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="342" y="676" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.47;0.62"/></rect>
+    <text x="494" y="744" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <rect x="1073" y="408" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1065" y="400" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1057" y="392" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.14;0.3"/></rect>
+    <text x="1209" y="460" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <rect x="1073" y="692" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1065" y="684" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1057" y="676" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.47;0.62"/></rect>
+    <text x="1209" y="744" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <rect x="1900" y="408" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1892" y="400" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1884" y="392" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.14;0.3"/></rect>
+    <text x="2036" y="460" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <rect x="1900" y="692" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1892" y="684" width="306" height="106" fill="#fff" stroke="#111" stroke-width="4"/>
+    <rect x="1884" y="676" width="306" height="106" fill="#fff" stroke="#111" stroke-width="6"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.47;0.62"/></rect>
+    <text x="2036" y="744" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Décodeur</text>
+    <circle cx="502" cy="587" r="30" fill="#fff" stroke="#111" stroke-width="5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.42;0.5"/></circle>
+    <path d="M488,587 H516 M502,573 V601" stroke="#111" stroke-width="6"/>
+    <g font-size="40" font-weight="700" fill="#555"><text x="728" y="461">B1</text><text x="728" y="744">B2</text></g>
+    <polygon points="1450,545 1515,560 1612,560 1677,545 1677,637 1612,622 1515,622 1450,637" fill="#f3d6b8" stroke="#111" stroke-width="5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#f3d6b8;#e8a868;#f3d6b8" keyTimes="0;0.36;0.47"/></polygon>
+    <text x="1563" y="604" text-anchor="middle" font-size="36" font-weight="700" fill="#111">rang 64</text>
+    <rect x="1862" y="528" width="365" height="62" rx="20" fill="#f3d6b8" stroke="#111" stroke-width="5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#f3d6b8;#e8a868;#f3d6b8" keyTimes="0;0.36;0.48"/></rect>
+    <rect x="1862" y="811" width="365" height="62" rx="20" fill="#f3d6b8" stroke="#111" stroke-width="5"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#f3d6b8;#e8a868;#f3d6b8" keyTimes="0;0.69;0.80"/></rect>
+    <g font-size="30" font-weight="700" fill="#111" text-anchor="middle"><text x="2044" y="570">Porte de mise à jour</text><text x="2044" y="853">Porte de mise à jour</text></g>
+    <g font-size="38" font-weight="700" fill="#555" text-anchor="middle">
+      <text x="2368" y="495">B1<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#d9480f;#555" keyTimes="0;0.36;0.48"/></text>
+      <text x="2368" y="718">B2<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#d9480f;#555" keyTimes="0;0.69;0.80"/></text>
+    </g>
+    <rect x="2299" y="558" width="28" height="0" fill="#faefe3" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;20;20" keyTimes="0;0.37;0.40;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="558;558;538;538" keyTimes="0;0.37;0.40;1"/>
+    </rect>
+    <rect x="2338" y="558" width="28" height="0" fill="#faefe3" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;25;25" keyTimes="0;0.38;0.41;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="558;558;533;533" keyTimes="0;0.38;0.41;1"/>
+    </rect>
+    <rect x="2377" y="558" width="28" height="0" fill="#faefe3" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;20;20" keyTimes="0;0.39;0.42;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="558;558;538;538" keyTimes="0;0.39;0.42;1"/>
+    </rect>
+    <rect x="2416" y="558" width="28" height="0" fill="#f3d6b8" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;32;32" keyTimes="0;0.40;0.43;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="558;558;526;526" keyTimes="0;0.40;0.43;1"/>
+    </rect>
+    <line x1="2285" y1="558" x2="2458" y2="558" stroke="#777" stroke-width="5"/>
+    <rect x="2299" y="852" width="28" height="0" fill="#faefe3" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;20;20" keyTimes="0;0.70;0.73;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="852;852;832;832" keyTimes="0;0.70;0.73;1"/>
+    </rect>
+    <rect x="2338" y="852" width="28" height="0" fill="#f0d3b5" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;30;30" keyTimes="0;0.71;0.74;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="852;852;822;822" keyTimes="0;0.71;0.74;1"/>
+    </rect>
+    <rect x="2377" y="852" width="28" height="0" fill="#e5aa6a" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;45;45" keyTimes="0;0.72;0.75;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="852;852;807;807" keyTimes="0;0.72;0.75;1"/>
+    </rect>
+    <rect x="2416" y="852" width="28" height="0" fill="#c97528" stroke="#111" stroke-width="4">
+      <animate attributeName="height" dur="12s" repeatCount="indefinite" values="0;0;105;105" keyTimes="0;0.73;0.76;1"/>
+      <animate attributeName="y" dur="12s" repeatCount="indefinite" values="852;852;747;747" keyTimes="0;0.73;0.76;1"/>
+    </rect>
+    <line x1="2285" y1="852" x2="2458" y2="852" stroke="#777" stroke-width="5"/>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.14;1" calcMode="linear"><mpath xlink:href="#e1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.14"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.14;1" calcMode="linear"><mpath xlink:href="#e2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.14"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.14;1" calcMode="linear"><mpath xlink:href="#e3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.14"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.3;0.44;1" calcMode="linear"><mpath xlink:href="#a1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.44"/></circle>
+    <circle r="15" fill="#7a3fb8" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.32;0.46;1" calcMode="linear"><mpath xlink:href="#m1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.32;0.46"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.3;0.46;1" calcMode="linear"><mpath xlink:href="#a2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.46"/></circle>
+    <circle r="15" fill="#7a3fb8" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.3;0.46;1" calcMode="linear"><mpath xlink:href="#c2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.46"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.32;0.46;1" calcMode="linear"><mpath xlink:href="#m3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.32;0.46"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.78;0.88;1" calcMode="linear"><mpath xlink:href="#s1"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.78;0.88"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.78;0.88;1" calcMode="linear"><mpath xlink:href="#s2"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.78;0.88"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.78;0.88;1" calcMode="linear"><mpath xlink:href="#s3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.78;0.88"/></circle>
+    <circle r="15" fill="#d9480f" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.58;0.72;1" calcMode="linear"><mpath xlink:href="#g3"/></animateMotion>
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.58;0.72"/></circle>
+  </g>
+</svg>

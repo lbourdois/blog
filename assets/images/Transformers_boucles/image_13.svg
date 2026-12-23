@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 752" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="entree_0" d="M384,182 V222"/>
+<path id="sortie_0" d="M384,309 V351"/>
+<path id="entree_1" d="M576,182 V222"/>
+<path id="sortie_1" d="M576,309 V351"/>
+<path id="entree_2" d="M768,182 V222"/>
+<path id="sortie_2" d="M768,453 V495"/>
+<path id="entree_3" d="M960,182 V222"/>
+<path id="sortie_3" d="M960,453 V495"/>
+<path id="entree_4" d="M1152,182 V222"/>
+<path id="passage_1_2" d="M768,309 V366"/>
+<path id="passage_1_3" d="M960,309 V366"/>
+<path id="passage_1_4" d="M1152,309 V366"/>
+<path id="passage_2_4" d="M1152,453 V510"/>
+<path id="vers_reponse" d="M1152,598 V652"/>
+</defs>
+<rect width="1456" height="752" fill="#fff"/>
+
+<text x="767" y="54" text-anchor="middle" font-size="36" font-weight="700" fill="#111" >Sortie anticipée par token</text>
+<text x="767" y="90" text-anchor="middle" font-size="24" fill="#555" font-style="italic">(boucles plus profondes seulement pour les tokens difficiles)</text>
+<path d="M302,230 H1245 V597 H1070 V453 H686 V309 H302 Z" fill="#6a9fe3" stroke="#6a9fe3" stroke-width="12" stroke-linejoin="round"/>
+<text x="243" y="275" text-anchor="end" font-size="26" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.08;0.24000000000000002"/>Boucle 1</text>
+<text x="243" y="419" text-anchor="end" font-size="26" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.32;0.48"/>Boucle 2</text>
+<text x="243" y="563" text-anchor="end" font-size="26" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.56;0.7000000000000001"/>Boucle 3</text>
+<path d="M309,180 V140 Q309,132 317,132 H451 Q459,132 459,140 V180 Z" fill="#000"/>
+<text x="384" y="163" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Les</text>
+<line x1="384" y1="180" x2="384" y2="221" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1" calcMode="linear"><mpath xlink:href="#entree_0"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<rect x="326.5" y="248" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="322.0" y="243.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="317.5" y="239" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.08;0.2"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.08;0.2"/></rect>
+<text x="384" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="384" y1="309" x2="384" y2="343" stroke="#555" stroke-width="3"/>
+<circle cx="384" cy="351" r="7" fill="#fff" stroke="#555" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#7339bf;#fff" keyTimes="0;0.28;0.95"/></circle>
+<text x="384" y="383" text-anchor="middle" font-size="22" fill="#555"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#7339bf;#555" keyTimes="0;0.28;0.95"/>sortie</text>
+<circle r="7" fill="#7339bf" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.28;1" calcMode="linear"><mpath xlink:href="#sortie_0"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.28"/></circle>
+<path d="M501,180 V140 Q501,132 509,132 H643 Q651,132 651,140 V180 Z" fill="#000"/>
+<text x="576" y="163" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >nouveaux</text>
+<line x1="576" y1="180" x2="576" y2="221" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1" calcMode="linear"><mpath xlink:href="#entree_1"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<rect x="518.5" y="248" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="514.0" y="243.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="509.5" y="239" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.08;0.2"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.08;0.2"/></rect>
+<text x="576" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="576" y1="309" x2="576" y2="343" stroke="#555" stroke-width="3"/>
+<circle cx="576" cy="351" r="7" fill="#fff" stroke="#555" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#7339bf;#fff" keyTimes="0;0.28;0.95"/></circle>
+<text x="576" y="383" text-anchor="middle" font-size="22" fill="#555"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#7339bf;#555" keyTimes="0;0.28;0.95"/>sortie</text>
+<circle r="7" fill="#7339bf" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.28;1" calcMode="linear"><mpath xlink:href="#sortie_1"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.28"/></circle>
+<path d="M693,180 V140 Q693,132 701,132 H835 Q843,132 843,140 V180 Z" fill="#000"/>
+<text x="768" y="163" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >modèles</text>
+<line x1="768" y1="180" x2="768" y2="221" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1" calcMode="linear"><mpath xlink:href="#entree_2"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<rect x="710.5" y="248" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="706.0" y="243.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="701.5" y="239" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.08;0.2"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.08;0.2"/></rect>
+<text x="768" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="768" y1="309" x2="768" y2="365" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.32;1" calcMode="linear"><mpath xlink:href="#passage_1_2"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.32"/></circle>
+<rect x="710.5" y="392" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="706.0" y="387.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="701.5" y="383" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.32;0.44"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.32;0.44"/></rect>
+<text x="768" y="418" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="768" y1="453" x2="768" y2="487" stroke="#555" stroke-width="3"/>
+<circle cx="768" cy="495" r="7" fill="#fff" stroke="#555" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#7339bf;#fff" keyTimes="0;0.52;0.95"/></circle>
+<text x="768" y="527" text-anchor="middle" font-size="22" fill="#555"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#7339bf;#555" keyTimes="0;0.52;0.95"/>sortie</text>
+<circle r="7" fill="#7339bf" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.44;0.52;1" calcMode="linear"><mpath xlink:href="#sortie_2"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.44;0.52"/></circle>
+<path d="M885,180 V140 Q885,132 893,132 H1027 Q1035,132 1035,140 V180 Z" fill="#000"/>
+<text x="960" y="163" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >bouclés</text>
+<line x1="960" y1="180" x2="960" y2="221" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1" calcMode="linear"><mpath xlink:href="#entree_3"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<rect x="902.5" y="248" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="898.0" y="243.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="893.5" y="239" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.08;0.2"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.08;0.2"/></rect>
+<text x="960" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="960" y1="309" x2="960" y2="365" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.32;1" calcMode="linear"><mpath xlink:href="#passage_1_3"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.32"/></circle>
+<rect x="902.5" y="392" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="898.0" y="387.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="893.5" y="383" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.32;0.44"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.32;0.44"/></rect>
+<text x="960" y="418" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="960" y1="453" x2="960" y2="487" stroke="#555" stroke-width="3"/>
+<circle cx="960" cy="495" r="7" fill="#fff" stroke="#555" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#7339bf;#fff" keyTimes="0;0.52;0.95"/></circle>
+<text x="960" y="527" text-anchor="middle" font-size="22" fill="#555"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#555;#7339bf;#555" keyTimes="0;0.52;0.95"/>sortie</text>
+<circle r="7" fill="#7339bf" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.44;0.52;1" calcMode="linear"><mpath xlink:href="#sortie_3"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.44;0.52"/></circle>
+<path d="M1077,180 V140 Q1077,132 1085,132 H1219 Q1227,132 1227,140 V180 Z" fill="#000"/>
+<text x="1152" y="163" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" >réfléchissent</text>
+<line x1="1152" y1="180" x2="1152" y2="221" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.03;0.08;1" calcMode="linear"><mpath xlink:href="#entree_4"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.03;0.08"/></circle>
+<rect x="1094.5" y="248" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1090.0" y="243.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1085.5" y="239" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.08;0.2"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.08;0.2"/></rect>
+<text x="1152" y="274" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="1152" y1="309" x2="1152" y2="365" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.2;0.32;1" calcMode="linear"><mpath xlink:href="#passage_1_4"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.32"/></circle>
+<rect x="1094.5" y="392" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1090.0" y="387.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1085.5" y="383" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.32;0.44"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.32;0.44"/></rect>
+<text x="1152" y="418" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="1152" y1="453" x2="1152" y2="509" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.44;0.56;1" calcMode="linear"><mpath xlink:href="#passage_2_4"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.44;0.56"/></circle>
+<rect x="1094.5" y="536" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1090.0" y="531.5" width="133" height="53" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1085.5" y="527" width="133" height="53" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.56;0.66"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.56;0.66"/></rect>
+<text x="1152" y="562" text-anchor="middle" font-size="21" font-weight="700" fill="#111" >Décodeur</text>
+<line x1="1152" y1="598" x2="1152" y2="650" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<circle r="7" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.68;0.76;1" calcMode="linear"><mpath xlink:href="#vers_reponse"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.68;0.76"/></circle>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.06;0.76"/><path d="M1092,708 V669 Q1092,661 1100,661 H1203 Q1211,661 1211,669 V708 Z" fill="#7339bf"/><text x="1151.5" y="692" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >davantage</text></g>
+<path d="M487,551 Q552,498 568,424" fill="none" stroke="#111" stroke-width="3" marker-end="url(#fl)"/>
+<text x="448" y="596" text-anchor="middle" font-size="25" fill="#111"><tspan font-weight="700">Les tokens faciles</tspan> sortent tôt,</text>
+<text x="448" y="632" text-anchor="middle" font-size="25" fill="#111" >en sautant les boucles plus profondes</text>
+</svg>

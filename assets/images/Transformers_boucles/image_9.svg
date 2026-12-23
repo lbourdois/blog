@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 784" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="chemin_boucle" d="M1224,206 V655"/>
+</defs>
+<rect width="1456" height="784" fill="#fff"/>
+
+<line x1="484" y1="41" x2="484" y2="735" stroke="#aaa" stroke-width="3" stroke-dasharray="12,9"/>
+<line x1="972" y1="41" x2="972" y2="735" stroke="#aaa" stroke-width="3" stroke-dasharray="12,9"/>
+<text x="242" y="76" text-anchor="middle" font-size="35" font-weight="700" fill="#111" >Chaîne de pensée</text>
+<text x="242" y="114" text-anchor="middle" font-size="25" fill="#555" font-style="italic">(tokens visibles)</text>
+<text x="728" y="76" text-anchor="middle" font-size="35" font-weight="700" fill="#111" >Espace latent</text>
+<text x="728" y="114" text-anchor="middle" font-size="25" fill="#555" font-style="italic">(vecteurs continus)</text>
+<text x="1214" y="76" text-anchor="middle" font-size="35" font-weight="700" fill="#111" >Transformer bouclé</text>
+<text x="1214" y="114" text-anchor="middle" font-size="25" fill="#555" font-style="italic">(profondeur partagée)</text>
+<path d="M32,388 V343 Q32,336 39,336 H129 Q136,336 136,343 V388 Z" fill="#000"/>
+<text x="84" y="370" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Prompt</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.05;0.1"/><path d="M147,388 V343 Q147,336 154,336 H237 Q244,336 244,343 V388 Z" fill="#fff" stroke="#000" stroke-width="3"/><text x="195.5" y="370" text-anchor="middle" font-size="20" font-weight="700" fill="#111" >Étape 1</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.05;0.17"/><path d="M256,388 V343 Q256,336 263,336 H346 Q353,336 353,343 V388 Z" fill="#fff" stroke="#000" stroke-width="3"/><text x="304.5" y="370" text-anchor="middle" font-size="20" font-weight="700" fill="#111" >Étape 2</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.05;0.24"/><path d="M364,388 V343 Q364,336 371,336 H457 Q464,336 464,343 V388 Z" fill="#7339bf"/><text x="414" y="370" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" >Réponse</text></g>
+<path d="M147,408 V420 H464 V408" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="8,6"/>
+<text x="306" y="456" text-anchor="middle" font-size="23" fill="#555" >étapes écrites</text>
+<line x1="72" y1="584" x2="404" y2="584" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<text x="242" y="620" text-anchor="middle" font-size="24" font-weight="700" fill="#111" >la séquence s'allonge</text>
+<path d="M524,388 V343 Q524,336 531,336 H621 Q628,336 628,343 V388 Z" fill="#000"/>
+<text x="576" y="370" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Prompt</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.3;0.36"/><rect x="663" y="305.0" width="30" height="28.25" fill="#4a4a4a" stroke="#000" stroke-width="2.5"/><rect x="663" y="333.25" width="30" height="28.25" fill="#dcdcdc" stroke="#000" stroke-width="2.5"/><rect x="663" y="361.5" width="30" height="28.25" fill="#a0a0a0" stroke="#000" stroke-width="2.5"/><rect x="663" y="389.75" width="30" height="28.25" fill="#e8e8e8" stroke="#000" stroke-width="2.5"/></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.3;0.43"/><rect x="743" y="305.0" width="30" height="28.25" fill="#b5b5b5" stroke="#000" stroke-width="2.5"/><rect x="743" y="333.25" width="30" height="28.25" fill="#3a3a3a" stroke="#000" stroke-width="2.5"/><rect x="743" y="361.5" width="30" height="28.25" fill="#dcdcdc" stroke="#000" stroke-width="2.5"/><rect x="743" y="389.75" width="30" height="28.25" fill="#666" stroke="#000" stroke-width="2.5"/></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.3;0.5"/><path d="M812,388 V343 Q812,336 819,336 H917 Q924,336 924,343 V388 Z" fill="#7339bf"/><text x="868" y="370" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Réponse</text></g>
+<path d="M663,429 V440 H773 V429" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="8,6"/>
+<text x="720" y="476" text-anchor="middle" font-size="23" fill="#555" >vecteurs latents</text>
+<line x1="560" y1="584" x2="892" y2="584" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<text x="728" y="620" text-anchor="middle" font-size="24" font-weight="700" fill="#111" >la séquence s'allonge</text>
+<path d="M1169,204 V159 Q1169,152 1176,152 H1273 Q1280,152 1280,159 V204 Z" fill="#000"/>
+<text x="1224.5" y="186" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Prompt</text>
+<line x1="1224" y1="208" x2="1224" y2="246" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<rect x="1091" y="254" width="265" height="341" rx="8" fill="#6a9fe3"/>
+<rect x="1114" y="277" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1109" y="272" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1104" y="267" width="229" height="48" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.585;0.66"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.585;0.66"/></rect>
+<text x="1218" y="300" text-anchor="middle" font-size="22" font-weight="700" fill="#111" >Décodeur</text>
+<text x="1080" y="304" text-anchor="end" font-size="21" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.585;0.66"/>Boucle 1</text>
+<rect x="1114" y="405" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1109" y="400" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1104" y="395" width="229" height="48" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.69;0.765"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.69;0.765"/></rect>
+<text x="1218" y="428" text-anchor="middle" font-size="22" font-weight="700" fill="#111" >Décodeur</text>
+<text x="1080" y="432" text-anchor="end" font-size="21" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.69;0.765"/>Boucle 2</text>
+<rect x="1114" y="533" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1109" y="528" width="229" height="48" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="1104" y="523" width="229" height="48" fill="#fff" stroke="#000" stroke-width="3"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#fde7a6;#fff" keyTimes="0;0.7949999999999999;0.87"/><animate attributeName="stroke-width" dur="12s" repeatCount="indefinite" calcMode="discrete" values="3;5;3" keyTimes="0;0.7949999999999999;0.87"/></rect>
+<text x="1218" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#111" >Décodeur</text>
+<text x="1080" y="560" text-anchor="end" font-size="21" font-weight="700" fill="#111"><animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#1f3f9a;#111" keyTimes="0;0.7949999999999999;0.87"/>Boucle 3</text>
+<line x1="1224" y1="336" x2="1224" y2="374" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<line x1="1224" y1="465" x2="1224" y2="502" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<line x1="1224" y1="594" x2="1224" y2="640" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.15;1" keyTimes="0;0.55;0.92"/><path d="M1169,706 V662 Q1169,655 1176,655 H1273 Q1280,655 1280,662 V706 Z" fill="#7339bf"/><text x="1224.5" y="689" text-anchor="middle" font-size="21" font-weight="700" fill="#fff" >Réponse</text></g>
+<circle r="8" fill="#f5a623" stroke="#111" stroke-width="2" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.55;0.91;1" calcMode="linear"><mpath xlink:href="#chemin_boucle"/></animateMotion><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.55;0.91"/></circle>
+<line x1="1392" y1="268" x2="1392" y2="584" stroke="#000" stroke-width="3.5" marker-end="url(#fl)"/>
+<text transform="translate(1421,428) rotate(-90)" text-anchor="middle" font-size="22" font-weight="700" fill="#111">profondeur</text>
+<text x="1224" y="752" text-anchor="middle" font-size="23" font-weight="700" fill="#1f3f9a" >longueur de séquence fixe</text>
+</svg>

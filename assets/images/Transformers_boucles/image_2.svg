@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 1044" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#111"/></marker>
+<path id="j2" d="M966,126 L966,192 L966,265 L966,472 L966,514 L966,568 L966,588 L966,663 L966,685 L966,739 L966,761 L966,809 L966,850 L966,904 L966,925 L966,1000 L966,1021 L966,1075 L966,1096 L966,1144 L966,1170 L966,1236 L966,1290 L966,1321 L966,1395 L966,1505"/>
+</defs>
+<rect width="1456" height="1044" fill="#fff"/>
+<g transform="scale(0.64198)">
+<rect x="541" y="148" width="862" height="1292" rx="0" fill="#f3f4f6" stroke="#8d93a0" stroke-width="5" ></rect>
+<line x1="966" y1="124" x2="966" y2="192" stroke="#111" stroke-width="5" />
+<line x1="966" y1="265" x2="966" y2="452" stroke="#111" stroke-width="5" marker-end="url(#fl)" />
+<line x1="966" y1="1195" x2="966" y2="1321" stroke="#111" stroke-width="5" />
+<line x1="966" y1="1395" x2="966" y2="1497" stroke="#111" stroke-width="5" marker-end="url(#fl)" />
+<path d="M605,124 V62 Q605,50 617,50 H860 Q872,50 872,62 V124 Z" fill="#000"/><text x="738.5" y="101.4" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">Transformers</text>
+<path d="M887,124 V62 Q887,50 899,50 H1035 Q1047,50 1047,62 V124 Z" fill="#000"/><text x="967.0" y="101.4" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">bouclés</text>
+<path d="M1062,124 V62 Q1062,50 1074,50 H1308 Q1320,50 1320,62 V124 Z" fill="#000"/><text x="1191.0" y="101.4" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">plus</text>
+<rect x="622" y="192" width="687" height="73" rx="16" fill="#777" stroke="#222" stroke-width="5" ></rect>
+<text x="966" y="243" text-anchor="middle" font-size="40" font-weight="700" fill="#fff" >Couche d'embeddings</text>
+<rect x="635.0" y="292" width="37.75" height="38" rx="0" fill="#444" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="672.75" y="292" width="37.75" height="38" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="710.5" y="292" width="37.75" height="38" rx="0" fill="#e6e6e6" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="748.25" y="292" width="37.75" height="38" rx="0" fill="#7a7a7a" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="890.0" y="292" width="37.75" height="38" rx="0" fill="#aaa" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="927.75" y="292" width="37.75" height="38" rx="0" fill="#444" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="965.5" y="292" width="37.75" height="38" rx="0" fill="#ddd" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="1003.25" y="292" width="37.75" height="38" rx="0" fill="#888" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="1146.0" y="292" width="37.75" height="38" rx="0" fill="#ddd" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="1183.75" y="292" width="37.75" height="38" rx="0" fill="#666" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="1221.5" y="292" width="37.75" height="38" rx="0" fill="#c6c6c6" stroke="#222" stroke-width="3.5" ></rect>
+<rect x="1259.25" y="292" width="37.75" height="38" rx="0" fill="#333" stroke="#222" stroke-width="3.5" ></rect>
+<text x="679" y="432" text-anchor="middle" font-size="40" font-weight="700" fill="#111" >Nx</text>
+<path d="M630,470 Q630,458 642,458 H669.0 Q679.0,458 679.0,448 Q679.0,458 689.0,458 H716 Q728,458 728,470" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1300" y="452" text-anchor="end" font-size="38" font-weight="700" fill="#111" >Décodeur</text>
+<rect x="652" y="496" width="674" height="698" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="640" y="484" width="674" height="698" rx="0" fill="#fff" stroke="#111" stroke-width="4.0" ></rect>
+<rect x="628" y="472" width="674" height="698" rx="0" fill="#fff" stroke="#111" stroke-width="5" ></rect>
+<line x1="966" y1="472" x2="966" y2="1170" stroke="#111" stroke-width="5" />
+<path d="M966,495 H660 V785 H936" fill="none" stroke="#111" stroke-width="4.5" marker-end="url(#fl)"/>
+<path d="M966,828 H660 V1120 H936" fill="none" stroke="#111" stroke-width="4.5" marker-end="url(#fl)"/>
+<rect x="785" y="514" width="361" height="54" rx="11" fill="#f1f4c4" stroke="#222" stroke-width="4" ></rect>
+<text x="966" y="553" text-anchor="middle" font-size="35" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="785" y="685" width="361" height="54" rx="11" fill="#f1f4c4" stroke="#222" stroke-width="4" ></rect>
+<text x="966" y="724" text-anchor="middle" font-size="35" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="785" y="850" width="361" height="54" rx="11" fill="#f1f4c4" stroke="#222" stroke-width="4" ></rect>
+<text x="966" y="889" text-anchor="middle" font-size="35" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="785" y="1021" width="361" height="54" rx="11" fill="#f1f4c4" stroke="#222" stroke-width="4" ></rect>
+<text x="966" y="1060" text-anchor="middle" font-size="35" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="747" y="588" width="437" height="75" rx="12" fill="#f2c3ef" stroke="#8a2a7a" stroke-width="4" ></rect>
+<text x="966" y="640" text-anchor="middle" font-size="38" font-weight="700" fill="#111" >Auto-attention</text>
+<rect x="747" y="925" width="437" height="75" rx="12" fill="#c0c4f2" stroke="#333" stroke-width="4" ></rect>
+<text x="966" y="977" text-anchor="middle" font-size="38" font-weight="700" fill="#111" >FFNN</text>
+<circle cx="966" cy="785" r="24" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="966" y="797" text-anchor="middle" font-size="36" font-weight="700" fill="#111" >+</text>
+<circle cx="966" cy="1120" r="24" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="966" y="1132" text-anchor="middle" font-size="36" font-weight="700" fill="#111" >+</text>
+<rect x="785" y="1236" width="361" height="54" rx="11" fill="#f1f4c4" stroke="#222" stroke-width="4" ></rect>
+<text x="966" y="1275" text-anchor="middle" font-size="35" font-weight="500" fill="#111" >RMSNorm</text>
+<rect x="735" y="1321" width="461" height="74" rx="16" fill="#777" stroke="#222" stroke-width="5" ></rect>
+<text x="966" y="1372" text-anchor="middle" font-size="42" font-weight="700" fill="#fff" >LM Head</text>
+<path d="M845,1597 V1530 Q845,1518 857,1518 H1075 Q1087,1518 1087,1530 V1597 Z" fill="#7b3fc4"/><text x="966.0" y="1572.62" text-anchor="middle" font-size="42" font-weight="700" fill="#fff">profonds</text>
+<path d="M1695,678 Q1580,615 1442,662" fill="none" stroke="#111" stroke-width="4"/>
+<path d="M1462,642 L1440,663 L1468,676" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1708" y="692" text-anchor="start" font-size="42" font-weight="400" fill="#111" >Chaque décodeur stocke</text>
+<text x="1708" y="752" text-anchor="start" font-size="42" font-weight="400" fill="#111" >des poids <tspan font-weight="700">uniques</tspan> et</text>
+<text x="1708" y="812" text-anchor="start" font-size="42" font-weight="400" fill="#111" >ne s'exécute qu'<tspan font-weight="700">une fois</tspan></text>
+<rect x="616" y="186" width="699" height="85" rx="18" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0859;0.1556"/></rect>
+<rect x="620" y="464" width="714" height="738" rx="6" fill="none" stroke="#d9480f" stroke-width="8" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2382;0.6178"/></rect>
+<rect x="780" y="509" width="371" height="64" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2510;0.3054"/></rect>
+<rect x="742" y="583" width="447" height="85" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2913;0.3571"/></rect>
+<rect x="780" y="680" width="371" height="64" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.3440;0.3984"/></rect>
+<rect x="937" y="756" width="58" height="58" rx="26" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.3854;0.4365"/></rect>
+<rect x="780" y="845" width="371" height="64" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4338;0.4881"/></rect>
+<rect x="742" y="920" width="447" height="85" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4746;0.5403"/></rect>
+<rect x="780" y="1016" width="371" height="64" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.5268;0.5811"/></rect>
+<rect x="937" y="1091" width="58" height="58" rx="26" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.5676;0.6187"/></rect>
+<rect x="780" y="1231" width="371" height="64" rx="13" fill="none" stroke="#d9480f" stroke-width="6" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6437;0.6981"/></rect>
+<rect x="729" y="1315" width="473" height="86" rx="18" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.6999;0.7602"/></rect>
+<rect x="839" y="1512" width="254" height="91" rx="16" fill="none" stroke="#d9480f" stroke-width="7" opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.8000;0.9500"/></rect>
+<text x="1708" y="812" font-size="42" fill="#d9480f" opacity="0">ne s'exécute qu'<tspan font-weight="700">une fois</tspan><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2382;0.6178"/></text>
+<circle r="13" fill="#d9480f" stroke="#fff" stroke-width="2.5" opacity="0"><animateMotion dur="10s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00000;0.04786;0.10080;0.25091;0.28136;0.32052;0.33503;0.38941;0.40537;0.44453;0.46048;0.49529;0.52502;0.56418;0.57941;0.63379;0.64902;0.68818;0.70341;0.73822;0.75707;0.80493;0.84409;0.86657;0.92023;1.00000;1.00000" keyTimes="0.00000;0.05000;0.08590;0.12560;0.23818;0.26102;0.29039;0.30127;0.34206;0.35402;0.38339;0.39536;0.42146;0.44376;0.47313;0.48455;0.52534;0.53677;0.56613;0.57756;0.60366;0.61780;0.65370;0.68307;0.69993;0.74017;0.80000;1.00000"><mpath xlink:href="#j2"/></animateMotion><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.0500;0.8000"/></circle>
+</g>
+</svg>

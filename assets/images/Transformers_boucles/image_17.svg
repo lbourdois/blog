@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1456 592" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#111"/>
+    </marker>
+    <path id="pp1" d="M155,392 V170 H525 V408"/>
+    <path id="pp2" d="M155,392 V170 H1285 V408"/>
+    <path id="pp3" d="M155,392 V170 H2045 V408"/>
+    <path id="pl1" d="M727,497 H1072"/>
+    <path id="pl2" d="M1487,497 H1832"/>
+    <path id="pl3" d="M2247,497 H2375"/>
+  </defs>
+  <rect width="1456" height="592" fill="#fff"/>
+  <g transform="scale(0.56522)">
+    <!-- titre -->
+    <text x="1288" y="86" text-anchor="middle" font-size="44" fill="#111">Chaque boucle repart du <tspan font-weight="700">Prélude</tspan>, tandis que les sorties de blocs sauvegardées passent latéralement</text>
+
+    <!-- lignes du prélude -->
+    <g fill="none" stroke="#111" stroke-width="5">
+      <path d="M155,392 V170 H2045"/>
+    </g>
+
+    <!-- bloc bleu -->
+    <rect x="290" y="340" width="1988" height="317" rx="16" fill="#6c9fe6"/>
+
+    <!-- flèches horizontales et verticales -->
+    <g stroke="#111" stroke-width="5">
+      <line x1="525" y1="170" x2="525" y2="398" marker-end="url(#fl)"/>
+      <line x1="1285" y1="170" x2="1285" y2="398" marker-end="url(#fl)"/>
+      <line x1="2045" y1="170" x2="2045" y2="398" marker-end="url(#fl)"/>
+
+      <line x1="727" y1="497" x2="1056" y2="497" marker-end="url(#fl)"/>
+      <line x1="1487" y1="497" x2="1816" y2="497" marker-end="url(#fl)"/>
+      <line x1="2247" y1="497" x2="2360" y2="497" marker-end="url(#fl)"/>
+    </g>
+
+    <!-- décodeurs empilés -->
+    <g stroke="#111" fill="#fff">
+      <rect x="341" y="436" width="382" height="135" stroke-width="4"/>
+      <rect x="333" y="428" width="382" height="135" stroke-width="4"/>
+      <rect x="325" y="420" width="382" height="135" stroke-width="5">
+        <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.13;0.27"/>
+      </rect>
+      <rect x="1101" y="436" width="382" height="135" stroke-width="4"/>
+      <rect x="1093" y="428" width="382" height="135" stroke-width="4"/>
+      <rect x="1085" y="420" width="382" height="135" stroke-width="5">
+        <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.45;0.59"/>
+      </rect>
+      <rect x="1861" y="436" width="382" height="135" stroke-width="4"/>
+      <rect x="1853" y="428" width="382" height="135" stroke-width="4"/>
+      <rect x="1845" y="420" width="382" height="135" stroke-width="5">
+        <animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#fff;#ffe3a3;#fff" keyTimes="0;0.75;0.87"/>
+      </rect>
+    </g>
+    <g font-size="42" font-weight="700" fill="#111" text-anchor="middle">
+      <text x="516" y="503">Décodeur</text>
+      <text x="1276" y="503">Décodeur</text>
+      <text x="2036" y="503">Décodeur</text>
+    </g>
+
+    <!-- vecteurs -->
+    <g stroke="#111" stroke-width="5">
+      <rect x="128" y="392" width="55" height="53" fill="#eee"/>
+      <rect x="128" y="445" width="55" height="53" fill="#dadada"/>
+      <rect x="128" y="498" width="55" height="53" fill="#f2f2f2"/>
+      <rect x="128" y="551" width="55" height="53" fill="#d0d0d0"/>
+
+      <rect x="880" y="399" width="50" height="50" fill="#dcdcdc"/>
+      <rect x="880" y="449" width="50" height="50" fill="#b0b0b0"/>
+      <rect x="880" y="499" width="50" height="50" fill="#e6e6e6"/>
+      <rect x="880" y="549" width="50" height="49" fill="#999"/>
+
+      <rect x="1640" y="399" width="50" height="50" fill="#bbb"/>
+      <rect x="1640" y="449" width="50" height="50" fill="#8a8a8a"/>
+      <rect x="1640" y="499" width="50" height="50" fill="#aaa"/>
+      <rect x="1640" y="549" width="50" height="49" fill="#777"/>
+
+      <rect x="2388" y="392" width="55" height="53" fill="#777"/>
+      <rect x="2388" y="445" width="55" height="53" fill="#444"/>
+      <rect x="2388" y="498" width="55" height="53" fill="#666"/>
+      <rect x="2388" y="551" width="55" height="53" fill="#333"/>
+    </g>
+    <!-- surbrillance des sorties sauvegardées -->
+    <g fill="none" stroke="#d9480f" stroke-width="7">
+      <rect x="872" y="391" width="66" height="215" rx="4" opacity="0">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.23;0.46"/>
+      </rect>
+      <rect x="1632" y="391" width="66" height="215" rx="4" opacity="0">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.55;0.76"/>
+      </rect>
+      <rect x="2380" y="384" width="71" height="228" rx="4" opacity="0">
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.9;0.98"/>
+      </rect>
+    </g>
+
+    <!-- annotation -->
+    <circle cx="905" cy="628" r="12" fill="#fff" stroke="#111" stroke-width="5"/>
+    <line x1="905" y1="642" x2="905" y2="850" stroke="#111" stroke-width="5" stroke-dasharray="12 10"/>
+    <text x="905" y="925" text-anchor="middle" font-size="44" font-weight="700" fill="#111">Sorties de blocs sauvegardées</text>
+    <text x="905" y="985" text-anchor="middle" font-size="40" fill="#555">(via Block Attention Residuals)</text>
+
+    <!-- étiquettes -->
+    <text x="155" y="676" text-anchor="middle" font-size="40" font-weight="700" fill="#111">Prélude</text>
+    <text x="2415" y="676" text-anchor="middle" font-size="40" font-weight="700" fill="#555">vers la Coda</text>
+    <g font-size="48" font-weight="700" text-anchor="middle" fill="#111">
+      <text x="525" y="733">Boucle 1<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.04;0.3"/></text>
+      <text x="1285" y="733">Boucle 2<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.34;0.62"/></text>
+      <text x="2045" y="733">Boucle 3<animate attributeName="fill" dur="12s" repeatCount="indefinite" calcMode="discrete" values="#111;#d9480f;#111" keyTimes="0;0.64;0.9"/></text>
+    </g>
+
+    <!-- jetons -->
+    <g fill="#d9480f">
+      <circle r="16" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.04;0.13;1" calcMode="linear"><mpath xlink:href="#pp1"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.04;0.13"/></circle>
+      <circle r="16" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.34;0.45;1" calcMode="linear"><mpath xlink:href="#pp2"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.34;0.45"/></circle>
+      <circle r="16" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.64;0.75;1" calcMode="linear"><mpath xlink:href="#pp3"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.64;0.75"/></circle>
+    </g>
+    <g fill="#7a3fb8">
+      <circle r="14" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.38;0.45;1" calcMode="linear"><mpath xlink:href="#pl1"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.38;0.45"/></circle>
+      <circle r="14" opacity="0"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.68;0.75;1" calcMode="linear"><mpath xlink:href="#pl2"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.68;0.75"/></circle>
+      <circle r="14" opacity="0" fill="#d9480f"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.87;0.91;1" calcMode="linear"><mpath xlink:href="#pl3"/></animateMotion>
+        <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.87;0.91"/></circle>
+    </g>
+  </g>
+</svg>
